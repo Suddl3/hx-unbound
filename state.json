@@ -4551,7 +4551,7 @@
       "sent_at": "2026-11-28T13:04:06Z"
     },
     "wisemandenny/hxtra:pr-opened:228": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:228",
         "repo": "wisemandenny/hxtra",
@@ -4559,7 +4559,9 @@
         "title": "#228 USB monitoring: the Volume knob on the Send jacks, and no pop switching to them",
         "url": "https://github.com/wisemandenny/hxtra/pull/228",
         "at": "2026-11-29T04:30:58Z"
-      }
+      },
+      "message_id": "1576545598381752372",
+      "sent_at": "2026-11-29T10:29:22Z"
     },
     "wisemandenny/hxtra:pr-opened:229": {
       "status": "queued",
