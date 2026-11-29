@@ -4590,7 +4590,7 @@
       "sent_at": "2026-11-29T10:29:27Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:28": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:28",
         "repo": "Suddl3/hx-edit-unbound",
@@ -4598,7 +4598,9 @@
         "title": "#28 Floor: NAM Lite 16 and Lite 14 block support",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/28",
         "at": "2026-11-29T03:35:55Z"
-      }
+      },
+      "message_id": "1576545631650979973",
+      "sent_at": "2026-11-29T10:29:29Z"
     }
   }
 }
