@@ -4577,7 +4577,7 @@
       "sent_at": "2026-11-29T10:29:24Z"
     },
     "wisemandenny/hxtra:pr-opened:230": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:230",
         "repo": "wisemandenny/hxtra",
@@ -4585,7 +4585,9 @@
         "title": "#230 Research: preset-ID bounds, Entry 4's blob count, where DSP code runs, and what removing a model frees",
         "url": "https://github.com/wisemandenny/hxtra/pull/230",
         "at": "2026-11-29T04:42:38Z"
-      }
+      },
+      "message_id": "1576545621458821212",
+      "sent_at": "2026-11-29T10:29:27Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:28": {
       "status": "queued",
