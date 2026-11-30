@@ -4642,7 +4642,7 @@
       "sent_at": "2026-11-30T01:56:42Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:29": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:29",
         "repo": "Suddl3/hx-edit-unbound",
@@ -4650,7 +4650,9 @@
         "title": "#29 Lighter versions in every install: the training tools download on first use",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/29",
         "at": "2026-11-29T23:44:34Z"
-      }
+      },
+      "message_id": "1576778986929913957",
+      "sent_at": "2026-11-30T01:56:45Z"
     },
     "Suddl3/hx-edit-unbound:pr:29": {
       "status": "queued",
