@@ -4603,7 +4603,7 @@
       "sent_at": "2026-11-29T10:29:29Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:36": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:36",
         "repo": "Suddl3/hx-unbound-floor",
@@ -4611,7 +4611,9 @@
         "title": "#36 NAM Lite 16 / 14: layer skipping and two lighter NAM blocks (NAM_LAYERS=1)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/36",
         "at": "2026-11-29T20:56:37Z"
-      }
+      },
+      "message_id": "1576778944370450473",
+      "sent_at": "2026-11-30T01:56:35Z"
     },
     "Suddl3/hx-edit-unbound:pr:28": {
       "status": "queued",
