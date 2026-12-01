@@ -5149,7 +5149,7 @@
       "sent_at": "2026-12-01T19:33:10Z"
     },
     "wisemandenny/hxtra:pr:248": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:248",
         "repo": "wisemandenny/hxtra",
@@ -5157,7 +5157,9 @@
         "title": "#248 Phones block (#224) in the MIDI and Phones blocks box, with next merged",
         "url": "https://github.com/wisemandenny/hxtra/pull/248",
         "at": "2026-12-01T16:39:08Z"
-      }
+      },
+      "message_id": "1577407242368450571",
+      "sent_at": "2026-12-01T19:33:13Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:31": {
       "status": "queued",
