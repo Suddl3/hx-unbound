@@ -5227,7 +5227,7 @@
       "sent_at": "2026-12-01T19:33:30Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:33": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:33",
         "repo": "Suddl3/hx-edit-unbound",
@@ -5235,7 +5235,9 @@
         "title": "#33 Pedal versions: Put on block switches to and from NAM Pedal by itself",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/33",
         "at": "2026-12-01T13:22:56Z"
-      }
+      },
+      "message_id": "1577407329022902305",
+      "sent_at": "2026-12-01T19:33:34Z"
     }
   }
 }
