@@ -4928,7 +4928,7 @@
       "sent_at": "2026-12-01T02:15:50Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:30": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:30",
         "repo": "Suddl3/hx-edit-unbound",
@@ -4936,7 +4936,9 @@
         "title": "#30 Version slots: versions live on the PC, the Floor keeps only what you choose",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/30",
         "at": "2026-12-01T00:48:00Z"
-      }
+      },
+      "message_id": "1577146187809820684",
+      "sent_at": "2026-12-01T02:15:53Z"
     },
     "Suddl3/hx-edit-unbound:pr:30": {
       "status": "queued",
