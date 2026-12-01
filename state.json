@@ -4850,7 +4850,7 @@
       "sent_at": "2026-12-01T02:15:36Z"
     },
     "wisemandenny/hxtra:pr:229": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:229",
         "repo": "wisemandenny/hxtra",
@@ -4858,7 +4858,9 @@
         "title": "#229 Tests: run test_hx_clang_names_the_clang and the worker sys.path test on Windows",
         "url": "https://github.com/wisemandenny/hxtra/pull/229",
         "at": "2026-11-30T23:10:36Z"
-      }
+      },
+      "message_id": "1577146128082669602",
+      "sent_at": "2026-12-01T02:15:38Z"
     },
     "wisemandenny/hxtra:pr:237": {
       "status": "queued",
