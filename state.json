@@ -4967,7 +4967,7 @@
       "sent_at": "2026-12-01T02:15:58Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:37": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:37",
         "repo": "Suddl3/hx-unbound-floor",
@@ -4975,7 +4975,9 @@
         "title": "#37 Floor: IR / NAM slot filter (NAM_IR_FILTER=1)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/37",
         "at": "2026-12-01T12:54:03Z"
-      }
+      },
+      "message_id": "1577407014332665918",
+      "sent_at": "2026-12-01T19:32:19Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:38": {
       "status": "queued",
