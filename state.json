@@ -5045,7 +5045,7 @@
       "sent_at": "2026-12-01T19:32:38Z"
     },
     "wisemandenny/hxtra:pr:244": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:244",
         "repo": "wisemandenny/hxtra",
@@ -5053,7 +5053,9 @@
         "title": "#244 More snapshots: Snapshot BankSel is on Footswitches page 6, after the looper's two settings",
         "url": "https://github.com/wisemandenny/hxtra/pull/244",
         "at": "2026-12-01T04:25:27Z"
-      }
+      },
+      "message_id": "1577407111703568568",
+      "sent_at": "2026-12-01T19:32:42Z"
     },
     "wisemandenny/hxtra:pr-opened:246": {
       "status": "queued",
