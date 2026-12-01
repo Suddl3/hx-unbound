@@ -5084,7 +5084,7 @@
       "sent_at": "2026-12-01T19:32:50Z"
     },
     "wisemandenny/hxtra:pr:223": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:223",
         "repo": "wisemandenny/hxtra",
@@ -5092,7 +5092,9 @@
         "title": "#223 Midi block",
         "url": "https://github.com/wisemandenny/hxtra/pull/223",
         "at": "2026-12-01T04:57:42Z"
-      }
+      },
+      "message_id": "1577407160529190996",
+      "sent_at": "2026-12-01T19:32:54Z"
     },
     "wisemandenny/hxtra:pr-opened:247": {
       "status": "queued",
