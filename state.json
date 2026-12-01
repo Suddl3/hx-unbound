@@ -4889,7 +4889,7 @@
       "sent_at": "2026-12-01T02:15:43Z"
     },
     "wisemandenny/hxtra:pr:225": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:225",
         "repo": "wisemandenny/hxtra",
@@ -4897,7 +4897,9 @@
         "title": "#225 Tuner: name the notes with sharps instead of flats, from a Notes knob\u2026",
         "url": "https://github.com/wisemandenny/hxtra/pull/225",
         "at": "2026-11-30T23:27:46Z"
-      }
+      },
+      "message_id": "1577146157472293025",
+      "sent_at": "2026-12-01T02:15:45Z"
     },
     "wisemandenny/hxtra:pr-opened:243": {
       "status": "queued",
