@@ -5162,7 +5162,7 @@
       "sent_at": "2026-12-01T19:33:13Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:31": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:31",
         "repo": "Suddl3/hx-edit-unbound",
@@ -5170,7 +5170,9 @@
         "title": "#31 Version knobs: keep the knobs when a version switches the block's model; count each slot once",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/31",
         "at": "2026-12-01T03:40:21Z"
-      }
+      },
+      "message_id": "1577407256197202083",
+      "sent_at": "2026-12-01T19:33:16Z"
     },
     "Suddl3/hx-edit-unbound:pr:31": {
       "status": "queued",
