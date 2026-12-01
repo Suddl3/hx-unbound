@@ -5123,7 +5123,7 @@
       "sent_at": "2026-12-01T19:33:02Z"
     },
     "wisemandenny/hxtra:pr:247": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:247",
         "repo": "wisemandenny/hxtra",
@@ -5131,7 +5131,9 @@
         "title": "#247 hx_devtest: find the browser's bold row by pixels when Vision drops a short name",
         "url": "https://github.com/wisemandenny/hxtra/pull/247",
         "at": "2026-12-01T06:06:17Z"
-      }
+      },
+      "message_id": "1577407211703894091",
+      "sent_at": "2026-12-01T19:33:06Z"
     },
     "wisemandenny/hxtra:pr:224": {
       "status": "queued",
