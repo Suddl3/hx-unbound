@@ -4772,7 +4772,7 @@
       "sent_at": "2026-12-01T02:15:22Z"
     },
     "wisemandenny/hxtra:pr:234": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:234",
         "repo": "wisemandenny/hxtra",
@@ -4780,7 +4780,9 @@
         "title": "#234 hx_devtest: read each knob from its own column; read 0,'75 as 0/75",
         "url": "https://github.com/wisemandenny/hxtra/pull/234",
         "at": "2026-11-30T19:07:30Z"
-      }
+      },
+      "message_id": "1577146067802132636",
+      "sent_at": "2026-12-01T02:15:24Z"
     },
     "wisemandenny/hxtra:pr:171": {
       "status": "queued",
