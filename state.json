@@ -5071,7 +5071,7 @@
       "sent_at": "2026-12-01T19:32:46Z"
     },
     "wisemandenny/hxtra:pr:246": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:246",
         "repo": "wisemandenny/hxtra",
@@ -5079,7 +5079,9 @@
         "title": "#246 MIDI block (#223) with next merged, the shared box and the poll early-out",
         "url": "https://github.com/wisemandenny/hxtra/pull/246",
         "at": "2026-12-01T04:57:39Z"
-      }
+      },
+      "message_id": "1577407144549023795",
+      "sent_at": "2026-12-01T19:32:50Z"
     },
     "wisemandenny/hxtra:pr:223": {
       "status": "queued",
