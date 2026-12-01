@@ -4785,7 +4785,7 @@
       "sent_at": "2026-12-01T02:15:24Z"
     },
     "wisemandenny/hxtra:pr:171": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:171",
         "repo": "wisemandenny/hxtra",
@@ -4793,7 +4793,9 @@
         "title": "#171 Looper: clear a stopped loop without hearing it, and a quick double press stops a playing loop",
         "url": "https://github.com/wisemandenny/hxtra/pull/171",
         "at": "2026-11-30T20:20:57Z"
-      }
+      },
+      "message_id": "1577146077352562701",
+      "sent_at": "2026-12-01T02:15:26Z"
     },
     "wisemandenny/hxtra:pr-opened:237": {
       "status": "queued",
