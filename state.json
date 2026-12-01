@@ -4759,7 +4759,7 @@
       "sent_at": "2026-12-01T02:15:19Z"
     },
     "wisemandenny/hxtra:pr:235": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:235",
         "repo": "wisemandenny/hxtra",
@@ -4767,7 +4767,9 @@
         "title": "#235 More snapshots: the preset list shows 4..6 in bank B",
         "url": "https://github.com/wisemandenny/hxtra/pull/235",
         "at": "2026-11-30T19:05:41Z"
-      }
+      },
+      "message_id": "1577146057874477218",
+      "sent_at": "2026-12-01T02:15:22Z"
     },
     "wisemandenny/hxtra:pr:234": {
       "status": "queued",
