@@ -4733,7 +4733,7 @@
       "sent_at": "2026-12-01T02:15:14Z"
     },
     "wisemandenny/hxtra:pr:168": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:168",
         "repo": "wisemandenny/hxtra",
@@ -4741,7 +4741,9 @@
         "title": "#168 More snapshots: hold FS1 or FS2 to pick 1-3 or 4-6, so any snapshot is one change away",
         "url": "https://github.com/wisemandenny/hxtra/pull/168",
         "at": "2026-11-30T18:32:51Z"
-      }
+      },
+      "message_id": "1577146037070602251",
+      "sent_at": "2026-12-01T02:15:17Z"
     },
     "wisemandenny/hxtra:pr-opened:235": {
       "status": "queued",
