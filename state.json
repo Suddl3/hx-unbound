@@ -5019,7 +5019,7 @@
       "sent_at": "2026-12-01T19:32:30Z"
     },
     "Suddl3/hx-unbound-floor:pr:40": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:40",
         "repo": "Suddl3/hx-unbound-floor",
@@ -5027,7 +5027,9 @@
         "title": "#40 Floor Look A: new screens, level meters and a name keyboard, as a build stage",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/40",
         "at": "2026-12-01T19:28:41Z"
-      }
+      },
+      "message_id": "1577407076680859711",
+      "sent_at": "2026-12-01T19:32:34Z"
     },
     "wisemandenny/hxtra:pr:243": {
       "status": "queued",
