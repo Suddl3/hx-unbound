@@ -4811,7 +4811,7 @@
       "sent_at": "2026-12-01T02:15:29Z"
     },
     "wisemandenny/hxtra:pr:175": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:175",
         "repo": "wisemandenny/hxtra",
@@ -4819,7 +4819,9 @@
         "title": "#175 EXP display: EXP 1 and EXP 2 as bars and values on the Home screen",
         "url": "https://github.com/wisemandenny/hxtra/pull/175",
         "at": "2026-11-30T20:50:44Z"
-      }
+      },
+      "message_id": "1577146098118557728",
+      "sent_at": "2026-12-01T02:15:31Z"
     },
     "wisemandenny/hxtra:pr-opened:241": {
       "status": "queued",
