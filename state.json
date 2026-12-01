@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,42 +28,42 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-01T02:14:57Z",
+      "checked_at": "2026-12-01T19:31:52Z",
       "opened_since": "2026-11-17T04:31:07Z"
     }
   },
@@ -4965,6 +4965,237 @@
       },
       "message_id": "1577146208974278667",
       "sent_at": "2026-12-01T02:15:58Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:37": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:37",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#37 Floor: IR / NAM slot filter (NAM_IR_FILTER=1)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/37",
+        "at": "2026-12-01T12:54:03Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:38": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:38",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#38 Floor: on-unit settings for features \u2014 Global Settings > Unbound (DSP meter settings moved in)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/38",
+        "at": "2026-12-01T19:07:30Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:39": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:39",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#39 Floor: IR/NAM filter switch in Global Settings > Unbound",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/39",
+        "at": "2026-12-01T19:07:41Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:40": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:40",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#40 Floor Look A: new screens, level meters and a name keyboard, as a build stage",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/40",
+        "at": "2026-12-01T19:10:57Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:40": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:40",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#40 Floor Look A: new screens, level meters and a name keyboard, as a build stage",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/40",
+        "at": "2026-12-01T19:28:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:243": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:243",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#243 test_exp_display: Footswitch View paints last on the Play view's paints",
+        "url": "https://github.com/wisemandenny/hxtra/pull/243",
+        "at": "2026-12-01T04:25:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:244": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:244",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#244 More snapshots: Snapshot BankSel is on Footswitches page 6, after the looper's two settings",
+        "url": "https://github.com/wisemandenny/hxtra/pull/244",
+        "at": "2026-12-01T04:25:27Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:246": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:246",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#246 MIDI block (#223) with next merged, the shared box and the poll early-out",
+        "url": "https://github.com/wisemandenny/hxtra/pull/246",
+        "at": "2026-12-01T04:36:07Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:246": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:246",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#246 MIDI block (#223) with next merged, the shared box and the poll early-out",
+        "url": "https://github.com/wisemandenny/hxtra/pull/246",
+        "at": "2026-12-01T04:57:39Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:223": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:223",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#223 Midi block",
+        "url": "https://github.com/wisemandenny/hxtra/pull/223",
+        "at": "2026-12-01T04:57:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:247": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:247",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#247 hx_devtest: find the browser's bold row by pixels when Vision drops a short name",
+        "url": "https://github.com/wisemandenny/hxtra/pull/247",
+        "at": "2026-12-01T05:02:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:248": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:248",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#248 Phones block (#224) in the MIDI and Phones blocks box, with next merged",
+        "url": "https://github.com/wisemandenny/hxtra/pull/248",
+        "at": "2026-12-01T05:14:52Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:247": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:247",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#247 hx_devtest: find the browser's bold row by pixels when Vision drops a short name",
+        "url": "https://github.com/wisemandenny/hxtra/pull/247",
+        "at": "2026-12-01T06:06:17Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:224": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:224",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#224 Phones block",
+        "url": "https://github.com/wisemandenny/hxtra/pull/224",
+        "at": "2026-12-01T16:39:05Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:248": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:248",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#248 Phones block (#224) in the MIDI and Phones blocks box, with next merged",
+        "url": "https://github.com/wisemandenny/hxtra/pull/248",
+        "at": "2026-12-01T16:39:08Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:31": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:31",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#31 Version knobs: keep the knobs when a version switches the block's model; count each slot once",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/31",
+        "at": "2026-12-01T03:40:21Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:31": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:31",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#31 Version knobs: keep the knobs when a version switches the block's model; count each slot once",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/31",
+        "at": "2026-12-01T03:54:53Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:32": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:32",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#32 Docs: v0.7.8 in What's new",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/32",
+        "at": "2026-12-01T03:55:42Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:32": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:32",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#32 Docs: v0.7.8 in What's new",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/32",
+        "at": "2026-12-01T04:00:02Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:release:464275366": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:release:464275366",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Release",
+        "title": "HX Edit Unbound v0.7.8: versions live on your PC",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.7.8",
+        "at": "2026-12-01T04:19:05Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:33": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:33",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#33 Pedal versions: Put on block switches to and from NAM Pedal by itself",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/33",
+        "at": "2026-12-01T13:22:56Z"
+      }
     }
   }
 }
