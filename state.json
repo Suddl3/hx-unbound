@@ -4837,7 +4837,7 @@
       "sent_at": "2026-12-01T02:15:34Z"
     },
     "wisemandenny/hxtra:pr:193": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:193",
         "repo": "wisemandenny/hxtra",
@@ -4845,7 +4845,9 @@
         "title": "#193 Footswitch View",
         "url": "https://github.com/wisemandenny/hxtra/pull/193",
         "at": "2026-11-30T23:10:32Z"
-      }
+      },
+      "message_id": "1577146118750347335",
+      "sent_at": "2026-12-01T02:15:36Z"
     },
     "wisemandenny/hxtra:pr:229": {
       "status": "queued",
