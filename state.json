@@ -4824,7 +4824,7 @@
       "sent_at": "2026-12-01T02:15:31Z"
     },
     "wisemandenny/hxtra:pr-opened:241": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:241",
         "repo": "wisemandenny/hxtra",
@@ -4832,7 +4832,9 @@
         "title": "#241 Tuner: Notes Flats/Sharps (#225 with next merged)",
         "url": "https://github.com/wisemandenny/hxtra/pull/241",
         "at": "2026-11-30T23:04:07Z"
-      }
+      },
+      "message_id": "1577146109032140811",
+      "sent_at": "2026-12-01T02:15:34Z"
     },
     "wisemandenny/hxtra:pr:193": {
       "status": "queued",
