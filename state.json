@@ -4798,7 +4798,7 @@
       "sent_at": "2026-12-01T02:15:26Z"
     },
     "wisemandenny/hxtra:pr-opened:237": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:237",
         "repo": "wisemandenny/hxtra",
@@ -4806,7 +4806,9 @@
         "title": "#237 hx_devtest: find the browser's selected line by its bold strokes; wait for snapshot flips",
         "url": "https://github.com/wisemandenny/hxtra/pull/237",
         "at": "2026-11-30T20:38:32Z"
-      }
+      },
+      "message_id": "1577146087393857557",
+      "sent_at": "2026-12-01T02:15:29Z"
     },
     "wisemandenny/hxtra:pr:175": {
       "status": "queued",
