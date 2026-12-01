@@ -5032,7 +5032,7 @@
       "sent_at": "2026-12-01T19:32:34Z"
     },
     "wisemandenny/hxtra:pr:243": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:243",
         "repo": "wisemandenny/hxtra",
@@ -5040,7 +5040,9 @@
         "title": "#243 test_exp_display: Footswitch View paints last on the Play view's paints",
         "url": "https://github.com/wisemandenny/hxtra/pull/243",
         "at": "2026-12-01T04:25:14Z"
-      }
+      },
+      "message_id": "1577407093248626739",
+      "sent_at": "2026-12-01T19:32:38Z"
     },
     "wisemandenny/hxtra:pr:244": {
       "status": "queued",
