@@ -5136,7 +5136,7 @@
       "sent_at": "2026-12-01T19:33:06Z"
     },
     "wisemandenny/hxtra:pr:224": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:224",
         "repo": "wisemandenny/hxtra",
@@ -5144,7 +5144,9 @@
         "title": "#224 Phones block",
         "url": "https://github.com/wisemandenny/hxtra/pull/224",
         "at": "2026-12-01T16:39:05Z"
-      }
+      },
+      "message_id": "1577407228401426463",
+      "sent_at": "2026-12-01T19:33:10Z"
     },
     "wisemandenny/hxtra:pr:248": {
       "status": "queued",
