@@ -5604,7 +5604,7 @@
       "sent_at": "2026-12-02T16:13:49Z"
     },
     "Suddl3/hx-edit-unbound:release:465563215": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:465563215",
         "repo": "Suddl3/hx-edit-unbound",
@@ -5612,7 +5612,9 @@
         "title": "HX Edit Unbound v0.7.9: Pedal versions switch by themselves",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.7.9",
         "at": "2026-12-01T22:52:58Z"
-      }
+      },
+      "message_id": "1577719461946064999",
+      "sent_at": "2026-12-02T16:13:52Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:35": {
       "status": "queued",
