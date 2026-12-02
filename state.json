@@ -5435,7 +5435,7 @@
       "sent_at": "2026-12-02T16:13:06Z"
     },
     "wisemandenny/hxtra:pr:253": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:253",
         "repo": "wisemandenny/hxtra",
@@ -5443,7 +5443,9 @@
         "title": "#253 Label Color: pick the HXtra label colour (closes #144)",
         "url": "https://github.com/wisemandenny/hxtra/pull/253",
         "at": "2026-12-01T23:58:26Z"
-      }
+      },
+      "message_id": "1577719281712632001",
+      "sent_at": "2026-12-02T16:13:09Z"
     },
     "wisemandenny/hxtra:pr-opened:254": {
       "status": "queued",
