@@ -5240,7 +5240,7 @@
       "sent_at": "2026-12-01T19:33:34Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:41": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:41",
         "repo": "Suddl3/hx-unbound-floor",
@@ -5248,7 +5248,9 @@
         "title": "#41 Floor research notes: index, six part notes, address lists; FINDINGS 2026-12-01",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/41",
         "at": "2026-12-01T20:23:17Z"
-      }
+      },
+      "message_id": "1577719080952275038",
+      "sent_at": "2026-12-02T16:12:21Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:42": {
       "status": "queued",
