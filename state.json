@@ -5305,7 +5305,7 @@
       "sent_at": "2026-12-02T16:12:34Z"
     },
     "Suddl3/hx-unbound-floor:release:465845739": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:release:465845739",
         "repo": "Suddl3/hx-unbound-floor",
@@ -5313,7 +5313,9 @@
         "title": "HX Unbound Floor v0.1.0: new screens (preview) + the browser builder",
         "url": "https://github.com/Suddl3/hx-unbound-floor/releases/tag/v0.1.0",
         "at": "2026-12-02T05:13:09Z"
-      }
+      },
+      "message_id": "1577719146697855109",
+      "sent_at": "2026-12-02T16:12:37Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:44": {
       "status": "queued",
