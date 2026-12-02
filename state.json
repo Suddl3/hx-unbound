@@ -5487,7 +5487,7 @@
       "sent_at": "2026-12-02T16:13:19Z"
     },
     "wisemandenny/hxtra:pr-opened:257": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:257",
         "repo": "wisemandenny/hxtra",
@@ -5495,7 +5495,9 @@
         "title": "#257 GR meter: take the Red Squeeze core's output gain out of its reading (#184)",
         "url": "https://github.com/wisemandenny/hxtra/pull/257",
         "at": "2026-12-02T05:28:33Z"
-      }
+      },
+      "message_id": "1577719337744080927",
+      "sent_at": "2026-12-02T16:13:23Z"
     },
     "wisemandenny/hxtra:pr:257": {
       "status": "queued",
