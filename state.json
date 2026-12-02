@@ -5513,7 +5513,7 @@
       "sent_at": "2026-12-02T16:13:26Z"
     },
     "wisemandenny/hxtra:pr:256": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:256",
         "repo": "wisemandenny/hxtra",
@@ -5521,7 +5521,9 @@
         "title": "#256 Main+Snd: a front-of-house Send feed before Global EQ and the Volume knob (#133)",
         "url": "https://github.com/wisemandenny/hxtra/pull/256",
         "at": "2026-12-02T15:19:20Z"
-      }
+      },
+      "message_id": "1577719364294152315",
+      "sent_at": "2026-12-02T16:13:29Z"
     },
     "wisemandenny/hxtra:pr-opened:259": {
       "status": "queued",
