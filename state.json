@@ -5292,7 +5292,7 @@
       "sent_at": "2026-12-02T16:12:30Z"
     },
     "Suddl3/hx-unbound-floor:pr:43": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:43",
         "repo": "Suddl3/hx-unbound-floor",
@@ -5300,7 +5300,9 @@
         "title": "#43 Picture store: keep transfers clear of Look A; hx_ctl in the repo; how to load the pictures",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/43",
         "at": "2026-12-02T05:02:19Z"
-      }
+      },
+      "message_id": "1577719132898459871",
+      "sent_at": "2026-12-02T16:12:34Z"
     },
     "Suddl3/hx-unbound-floor:release:465845739": {
       "status": "queued",
