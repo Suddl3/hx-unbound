@@ -5331,7 +5331,7 @@
       "sent_at": "2026-12-02T16:12:40Z"
     },
     "wisemandenny/hxtra:pr-opened:249": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:249",
         "repo": "wisemandenny/hxtra",
@@ -5339,7 +5339,9 @@
         "title": "#249 Research notes: filter primitives, parameter maps, Mix laws (#200 with next merged)",
         "url": "https://github.com/wisemandenny/hxtra/pull/249",
         "at": "2026-12-01T21:01:50Z"
-      }
+      },
+      "message_id": "1577719174363480126",
+      "sent_at": "2026-12-02T16:12:43Z"
     },
     "wisemandenny/hxtra:pr:249": {
       "status": "queued",
