@@ -5383,7 +5383,7 @@
       "sent_at": "2026-12-02T16:12:53Z"
     },
     "wisemandenny/hxtra:pr-opened:251": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:251",
         "repo": "wisemandenny/hxtra",
@@ -5391,7 +5391,9 @@
         "title": "#251 Entry 2 budget per DSP feature (closes #215)",
         "url": "https://github.com/wisemandenny/hxtra/pull/251",
         "at": "2026-12-01T22:38:34Z"
-      }
+      },
+      "message_id": "1577719226980896972",
+      "sent_at": "2026-12-02T16:12:56Z"
     },
     "wisemandenny/hxtra:pr-opened:252": {
       "status": "queued",
