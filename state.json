@@ -5539,7 +5539,7 @@
       "sent_at": "2026-12-02T16:13:32Z"
     },
     "wisemandenny/hxtra:pr-opened:260": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:260",
         "repo": "wisemandenny/hxtra",
@@ -5547,7 +5547,9 @@
         "title": "#260 More snapshots: a third bank, 7-9 (#252)",
         "url": "https://github.com/wisemandenny/hxtra/pull/260",
         "at": "2026-12-02T15:38:03Z"
-      }
+      },
+      "message_id": "1577719392010117131",
+      "sent_at": "2026-12-02T16:13:35Z"
     },
     "wisemandenny/hxtra:pr-opened:261": {
       "status": "queued",
