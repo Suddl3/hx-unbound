@@ -5370,7 +5370,7 @@
       "sent_at": "2026-12-02T16:12:50Z"
     },
     "wisemandenny/hxtra:pr-opened:250": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:250",
         "repo": "wisemandenny/hxtra",
@@ -5378,7 +5378,9 @@
         "title": "#250 Model Pictures (#213) with next merged",
         "url": "https://github.com/wisemandenny/hxtra/pull/250",
         "at": "2026-12-01T21:39:51Z"
-      }
+      },
+      "message_id": "1577719214494580792",
+      "sent_at": "2026-12-02T16:12:53Z"
     },
     "wisemandenny/hxtra:pr-opened:251": {
       "status": "queued",
