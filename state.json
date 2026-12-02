@@ -5448,7 +5448,7 @@
       "sent_at": "2026-12-02T16:13:09Z"
     },
     "wisemandenny/hxtra:pr-opened:254": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:254",
         "repo": "wisemandenny/hxtra",
@@ -5456,7 +5456,9 @@
         "title": "#254 Entry 2 as a second budget beside Block 3, computed per feature",
         "url": "https://github.com/wisemandenny/hxtra/pull/254",
         "at": "2026-12-02T03:00:18Z"
-      }
+      },
+      "message_id": "1577719294937006193",
+      "sent_at": "2026-12-02T16:13:12Z"
     },
     "wisemandenny/hxtra:pr-opened:255": {
       "status": "queued",
