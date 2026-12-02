@@ -5266,7 +5266,7 @@
       "sent_at": "2026-12-02T16:12:24Z"
     },
     "Suddl3/hx-unbound-floor:pr:42": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:42",
         "repo": "Suddl3/hx-unbound-floor",
@@ -5274,7 +5274,9 @@
         "title": "#42 Builder: Look A (new screens) as a preview toggle",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/42",
         "at": "2026-12-02T01:44:16Z"
-      }
+      },
+      "message_id": "1577719106310906049",
+      "sent_at": "2026-12-02T16:12:27Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:43": {
       "status": "queued",
