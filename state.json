@@ -5903,7 +5903,7 @@
       "sent_at": "2026-12-03T18:16:09Z"
     },
     "wisemandenny/hxtra:pr-opened:269": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:269",
         "repo": "wisemandenny/hxtra",
@@ -5911,7 +5911,9 @@
         "title": "#269 Feature tour: what fits beside 3 NAM blocks, and two words of Hold Sustain's ja/ko card",
         "url": "https://github.com/wisemandenny/hxtra/pull/269",
         "at": "2026-12-03T00:59:32Z"
-      }
+      },
+      "message_id": "1578112639429513419",
+      "sent_at": "2026-12-03T18:16:13Z"
     },
     "wisemandenny/hxtra:pr-opened:270": {
       "status": "queued",
