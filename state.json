@@ -5643,7 +5643,7 @@
       "sent_at": "2026-12-03T18:15:04Z"
     },
     "Suddl3/hx-unbound-floor:pr:44": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:44",
         "repo": "Suddl3/hx-unbound-floor",
@@ -5651,7 +5651,9 @@
         "title": "#44 Pictures: Look A's Focus View geometry, and real-gear packs",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/44",
         "at": "2026-12-02T19:25:18Z"
-      }
+      },
+      "message_id": "1578112367622103063",
+      "sent_at": "2026-12-03T18:15:08Z"
     },
     "Suddl3/hx-unbound-floor:pr:45": {
       "status": "queued",
