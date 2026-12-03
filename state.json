@@ -5825,7 +5825,7 @@
       "sent_at": "2026-12-03T18:15:50Z"
     },
     "wisemandenny/hxtra:pr-opened:266": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:266",
         "repo": "wisemandenny/hxtra",
@@ -5833,7 +5833,9 @@
         "title": "#266 Phones Monitor Dry and Input: the guitar inputs or path A's Input block on the phones (#190)",
         "url": "https://github.com/wisemandenny/hxtra/pull/266",
         "at": "2026-12-02T21:53:31Z"
-      }
+      },
+      "message_id": "1578112557124948075",
+      "sent_at": "2026-12-03T18:15:53Z"
     },
     "wisemandenny/hxtra:pr:265": {
       "status": "queued",
