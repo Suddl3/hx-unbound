@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,42 +28,42 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-02T16:12:05Z",
+      "checked_at": "2026-12-03T18:14:48Z",
       "opened_since": "2026-11-17T04:31:07Z"
     }
   },
@@ -5628,6 +5628,336 @@
       },
       "message_id": "1577719475233624168",
       "sent_at": "2026-12-02T16:13:55Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:45": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:45",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#45 Send to Floor: every picture once, then looks in seconds",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/45",
+        "at": "2026-12-02T19:17:59Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:44": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:44",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#44 Pictures: Look A's Focus View geometry, and real-gear packs",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/44",
+        "at": "2026-12-02T19:25:18Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:45": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:45",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#45 Send to Floor: every picture once, then looks in seconds",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/45",
+        "at": "2026-12-02T19:34:15Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:37": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:37",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#37 Floor: IR / NAM slot filter (NAM_IR_FILTER=1)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/37",
+        "at": "2026-12-03T06:03:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:259": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:259",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#259 HX Stomp XL part 2: display and tempo features (#255)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/259",
+        "at": "2026-12-02T16:13:51Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:255": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:255",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#255 feat: add HX Stomp XL display and tempo features",
+        "url": "https://github.com/wisemandenny/hxtra/pull/255",
+        "at": "2026-12-02T16:13:54Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:262": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:262",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#262 GR meter: a 24-segment Edit view meter with a dB readout (#212)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/262",
+        "at": "2026-12-02T16:23:32Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:261": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:261",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#261 Hold Sustain: a freeze block (#258)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/261",
+        "at": "2026-12-02T18:44:45Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:262": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:262",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#262 GR meter: a 24-segment Edit view meter with a dB readout (#212)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/262",
+        "at": "2026-12-02T20:29:45Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:212": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:212",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#212 Northern audio effects",
+        "url": "https://github.com/wisemandenny/hxtra/pull/212",
+        "at": "2026-12-02T20:29:47Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:263": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:263",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#263 GR meter notes: Segment Size and Show dB verified on the unit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/263",
+        "at": "2026-12-02T20:30:28Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:263": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:263",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#263 GR meter notes: Segment Size and Show dB verified on the unit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/263",
+        "at": "2026-12-02T20:42:38Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:264": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:264",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#264 README: Known issue for HX Edit and snapshots 4\u20136 (#203, #164)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/264",
+        "at": "2026-12-02T20:58:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:264": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:264",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#264 README: Known issue for HX Edit and snapshots 4\u20136 (#203, #164)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/264",
+        "at": "2026-12-02T21:12:37Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:265": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:265",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#265 Volume Controls: Off (the VOLUME knob does nothing, phones and Main at unity)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/265",
+        "at": "2026-12-02T21:25:35Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:266": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:266",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#266 Phones Monitor Dry and Input: the guitar inputs or path A's Input block on the phones (#190)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/266",
+        "at": "2026-12-02T21:53:31Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:265": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:265",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#265 Volume Controls: Off (the VOLUME knob does nothing, phones and Main at unity)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/265",
+        "at": "2026-12-02T22:18:22Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:266": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:266",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#266 Phones Monitor Dry and Input: the guitar inputs or path A's Input block on the phones (#190)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/266",
+        "at": "2026-12-02T23:11:09Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:267": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:267",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#267 README: Known issue for Path A Out after an over-limit preset (#227)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/267",
+        "at": "2026-12-02T23:13:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:267": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:267",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#267 README: Known issue for Path A Out after an over-limit preset (#227)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/267",
+        "at": "2026-12-02T23:25:44Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:268": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:268",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#268 feat: add XL footswitch and preset features",
+        "url": "https://github.com/wisemandenny/hxtra/pull/268",
+        "at": "2026-12-02T23:57:05Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:269": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:269",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#269 Feature tour: what fits beside 3 NAM blocks, and two words of Hold Sustain's ja/ko card",
+        "url": "https://github.com/wisemandenny/hxtra/pull/269",
+        "at": "2026-12-03T00:59:32Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:270": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:270",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#270 More blocks: up to 16 blocks on two rows, serial or parallel",
+        "url": "https://github.com/wisemandenny/hxtra/pull/270",
+        "at": "2026-12-03T14:00:52Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:269": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:269",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#269 Feature tour: what fits beside 3 NAM blocks, and two words of Hold Sustain's ja/ko card",
+        "url": "https://github.com/wisemandenny/hxtra/pull/269",
+        "at": "2026-12-03T14:47:19Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:271": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:271",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#271 HX Stomp XL: build and run notes, stale XL comments",
+        "url": "https://github.com/wisemandenny/hxtra/pull/271",
+        "at": "2026-12-03T15:02:45Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:271": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:271",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#271 HX Stomp XL: build and run notes, stale XL comments",
+        "url": "https://github.com/wisemandenny/hxtra/pull/271",
+        "at": "2026-12-03T15:42:29Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:36": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:36",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#36 Send to Floor, instant looks and the real-gear download",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/36",
+        "at": "2026-12-02T19:18:03Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:36": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:36",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#36 Send to Floor, instant looks and the real-gear download",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/36",
+        "at": "2026-12-02T19:25:37Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:35": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:35",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#35 Real gear names: optional real-gear art pack; setup installs Pillow",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/35",
+        "at": "2026-12-02T19:25:39Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:37": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:37",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#37 Floor look: Art packs",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/37",
+        "at": "2026-12-02T22:43:26Z"
+      }
     }
   }
 }
