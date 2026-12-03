@@ -5656,7 +5656,7 @@
       "sent_at": "2026-12-03T18:15:08Z"
     },
     "Suddl3/hx-unbound-floor:pr:45": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:45",
         "repo": "Suddl3/hx-unbound-floor",
@@ -5664,7 +5664,9 @@
         "title": "#45 Send to Floor: every picture once, then looks in seconds",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/45",
         "at": "2026-12-02T19:34:15Z"
-      }
+      },
+      "message_id": "1578112382511743057",
+      "sent_at": "2026-12-03T18:15:11Z"
     },
     "Suddl3/hx-unbound-floor:pr:37": {
       "status": "queued",
