@@ -5838,7 +5838,7 @@
       "sent_at": "2026-12-03T18:15:53Z"
     },
     "wisemandenny/hxtra:pr:265": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:265",
         "repo": "wisemandenny/hxtra",
@@ -5846,7 +5846,9 @@
         "title": "#265 Volume Controls: Off (the VOLUME knob does nothing, phones and Main at unity)",
         "url": "https://github.com/wisemandenny/hxtra/pull/265",
         "at": "2026-12-02T22:18:22Z"
-      }
+      },
+      "message_id": "1578112572425638090",
+      "sent_at": "2026-12-03T18:15:57Z"
     },
     "wisemandenny/hxtra:pr:266": {
       "status": "queued",
