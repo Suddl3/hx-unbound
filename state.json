@@ -5695,7 +5695,7 @@
       "sent_at": "2026-12-03T18:15:18Z"
     },
     "wisemandenny/hxtra:pr:255": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:255",
         "repo": "wisemandenny/hxtra",
@@ -5703,7 +5703,9 @@
         "title": "#255 feat: add HX Stomp XL display and tempo features",
         "url": "https://github.com/wisemandenny/hxtra/pull/255",
         "at": "2026-12-02T16:13:54Z"
-      }
+      },
+      "message_id": "1578112423091503155",
+      "sent_at": "2026-12-03T18:15:21Z"
     },
     "wisemandenny/hxtra:pr-opened:262": {
       "status": "queued",
