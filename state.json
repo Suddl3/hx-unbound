@@ -5721,7 +5721,7 @@
       "sent_at": "2026-12-03T18:15:25Z"
     },
     "wisemandenny/hxtra:pr:261": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:261",
         "repo": "wisemandenny/hxtra",
@@ -5729,7 +5729,9 @@
         "title": "#261 Hold Sustain: a freeze block (#258)",
         "url": "https://github.com/wisemandenny/hxtra/pull/261",
         "at": "2026-12-02T18:44:45Z"
-      }
+      },
+      "message_id": "1578112452782981171",
+      "sent_at": "2026-12-03T18:15:28Z"
     },
     "wisemandenny/hxtra:pr:262": {
       "status": "queued",
