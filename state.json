@@ -5760,7 +5760,7 @@
       "sent_at": "2026-12-03T18:15:35Z"
     },
     "wisemandenny/hxtra:pr-opened:263": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:263",
         "repo": "wisemandenny/hxtra",
@@ -5768,7 +5768,9 @@
         "title": "#263 GR meter notes: Segment Size and Show dB verified on the unit",
         "url": "https://github.com/wisemandenny/hxtra/pull/263",
         "at": "2026-12-02T20:30:28Z"
-      }
+      },
+      "message_id": "1578112491068858389",
+      "sent_at": "2026-12-03T18:15:37Z"
     },
     "wisemandenny/hxtra:pr:263": {
       "status": "queued",
