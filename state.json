@@ -5955,7 +5955,7 @@
       "sent_at": "2026-12-03T18:16:22Z"
     },
     "wisemandenny/hxtra:pr:271": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:271",
         "repo": "wisemandenny/hxtra",
@@ -5963,7 +5963,9 @@
         "title": "#271 HX Stomp XL: build and run notes, stale XL comments",
         "url": "https://github.com/wisemandenny/hxtra/pull/271",
         "at": "2026-12-03T15:42:29Z"
-      }
+      },
+      "message_id": "1578112691636015165",
+      "sent_at": "2026-12-03T18:16:25Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:36": {
       "status": "queued",
