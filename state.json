@@ -5682,7 +5682,7 @@
       "sent_at": "2026-12-03T18:15:15Z"
     },
     "wisemandenny/hxtra:pr:259": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:259",
         "repo": "wisemandenny/hxtra",
@@ -5690,7 +5690,9 @@
         "title": "#259 HX Stomp XL part 2: display and tempo features (#255)",
         "url": "https://github.com/wisemandenny/hxtra/pull/259",
         "at": "2026-12-02T16:13:51Z"
-      }
+      },
+      "message_id": "1578112410496270347",
+      "sent_at": "2026-12-03T18:15:18Z"
     },
     "wisemandenny/hxtra:pr:255": {
       "status": "queued",
