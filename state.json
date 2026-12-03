@@ -5877,7 +5877,7 @@
       "sent_at": "2026-12-03T18:16:03Z"
     },
     "wisemandenny/hxtra:pr:267": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:267",
         "repo": "wisemandenny/hxtra",
@@ -5885,7 +5885,9 @@
         "title": "#267 README: Known issue for Path A Out after an over-limit preset (#227)",
         "url": "https://github.com/wisemandenny/hxtra/pull/267",
         "at": "2026-12-02T23:25:44Z"
-      }
+      },
+      "message_id": "1578112613186011289",
+      "sent_at": "2026-12-03T18:16:07Z"
     },
     "wisemandenny/hxtra:pr-opened:268": {
       "status": "queued",
