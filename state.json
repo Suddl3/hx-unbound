@@ -5994,7 +5994,7 @@
       "sent_at": "2026-12-03T18:16:31Z"
     },
     "Suddl3/hx-edit-unbound:pr:35": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:35",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6002,7 +6002,9 @@
         "title": "#35 Real gear names: optional real-gear art pack; setup installs Pillow",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/35",
         "at": "2026-12-02T19:25:39Z"
-      }
+      },
+      "message_id": "1578112732337672287",
+      "sent_at": "2026-12-03T18:16:35Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:37": {
       "status": "queued",
