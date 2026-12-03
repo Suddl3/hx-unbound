@@ -5708,7 +5708,7 @@
       "sent_at": "2026-12-03T18:15:21Z"
     },
     "wisemandenny/hxtra:pr-opened:262": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:262",
         "repo": "wisemandenny/hxtra",
@@ -5716,7 +5716,9 @@
         "title": "#262 GR meter: a 24-segment Edit view meter with a dB readout (#212)",
         "url": "https://github.com/wisemandenny/hxtra/pull/262",
         "at": "2026-12-02T16:23:32Z"
-      }
+      },
+      "message_id": "1578112438392590537",
+      "sent_at": "2026-12-03T18:15:25Z"
     },
     "wisemandenny/hxtra:pr:261": {
       "status": "queued",
