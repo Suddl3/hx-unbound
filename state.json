@@ -5786,7 +5786,7 @@
       "sent_at": "2026-12-03T18:15:40Z"
     },
     "wisemandenny/hxtra:pr-opened:264": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:264",
         "repo": "wisemandenny/hxtra",
@@ -5794,7 +5794,9 @@
         "title": "#264 README: Known issue for HX Edit and snapshots 4\u20136 (#203, #164)",
         "url": "https://github.com/wisemandenny/hxtra/pull/264",
         "at": "2026-12-02T20:58:14Z"
-      }
+      },
+      "message_id": "1578112516792520925",
+      "sent_at": "2026-12-03T18:15:44Z"
     },
     "wisemandenny/hxtra:pr:264": {
       "status": "queued",
