@@ -5890,7 +5890,7 @@
       "sent_at": "2026-12-03T18:16:07Z"
     },
     "wisemandenny/hxtra:pr-opened:268": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:268",
         "repo": "wisemandenny/hxtra",
@@ -5898,7 +5898,9 @@
         "title": "#268 feat: add XL footswitch and preset features",
         "url": "https://github.com/wisemandenny/hxtra/pull/268",
         "at": "2026-12-02T23:57:05Z"
-      }
+      },
+      "message_id": "1578112625303093350",
+      "sent_at": "2026-12-03T18:16:09Z"
     },
     "wisemandenny/hxtra:pr-opened:269": {
       "status": "queued",
