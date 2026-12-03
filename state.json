@@ -5981,7 +5981,7 @@
       "sent_at": "2026-12-03T18:16:28Z"
     },
     "Suddl3/hx-edit-unbound:pr:36": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:36",
         "repo": "Suddl3/hx-edit-unbound",
@@ -5989,7 +5989,9 @@
         "title": "#36 Send to Floor, instant looks and the real-gear download",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/36",
         "at": "2026-12-02T19:25:37Z"
-      }
+      },
+      "message_id": "1578112716998967299",
+      "sent_at": "2026-12-03T18:16:31Z"
     },
     "Suddl3/hx-edit-unbound:pr:35": {
       "status": "queued",
