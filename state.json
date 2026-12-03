@@ -5747,7 +5747,7 @@
       "sent_at": "2026-12-03T18:15:31Z"
     },
     "wisemandenny/hxtra:pr:212": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:212",
         "repo": "wisemandenny/hxtra",
@@ -5755,7 +5755,9 @@
         "title": "#212 Northern audio effects",
         "url": "https://github.com/wisemandenny/hxtra/pull/212",
         "at": "2026-12-02T20:29:47Z"
-      }
+      },
+      "message_id": "1578112478926340147",
+      "sent_at": "2026-12-03T18:15:35Z"
     },
     "wisemandenny/hxtra:pr-opened:263": {
       "status": "queued",
