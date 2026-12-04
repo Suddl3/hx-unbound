@@ -6072,7 +6072,7 @@
       "sent_at": "2026-12-04T09:45:10Z"
     },
     "wisemandenny/hxtra:pr-opened:275": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:275",
         "repo": "wisemandenny/hxtra",
