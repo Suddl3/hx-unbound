@@ -6085,7 +6085,7 @@
       "sent_at": "2026-12-04T09:45:13Z"
     },
     "Suddl3/hx-unbound-floor:pr:47": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:47",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6093,7 +6093,9 @@
         "title": "#47 Art packs: a manifest on the Floor, read by an identify query",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/47",
         "at": "2026-12-04T14:58:35Z"
-      }
+      },
+      "message_id": "1578488366071287862",
+      "sent_at": "2026-12-04T19:09:13Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:48": {
       "status": "queued",
