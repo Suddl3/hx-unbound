@@ -6137,7 +6137,7 @@
       "sent_at": "2026-12-04T19:09:23Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:38": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:38",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6145,7 +6145,9 @@
         "title": "#38 Floor look preview: skip an old small capture folder",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/38",
         "at": "2026-12-04T16:08:56Z"
-      }
+      },
+      "message_id": "1578488422991925324",
+      "sent_at": "2026-12-04T19:09:27Z"
     },
     "Suddl3/hx-edit-unbound:pr:38": {
       "status": "queued",
