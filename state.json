@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,42 +28,42 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-03T18:14:48Z",
+      "checked_at": "2026-12-04T09:44:45Z",
       "opened_since": "2026-11-17T04:31:07Z"
     }
   },
@@ -6018,6 +6018,61 @@
       },
       "message_id": "1578112745503588526",
       "sent_at": "2026-12-03T18:16:38Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:46": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:46",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#46 floor: NAM_TABLES_SDRAM - NAM model tables in SDRAM instead of the seg0 cave (off by default)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/46",
+        "at": "2026-12-03T18:36:39Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:46": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:46",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#46 floor: NAM_TABLES_SDRAM - NAM model tables in SDRAM instead of the seg0 cave (off by default)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/46",
+        "at": "2026-12-03T23:41:56Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:47": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:47",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#47 Art packs: a manifest on the Floor, read by an identify query",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/47",
+        "at": "2026-12-04T00:15:08Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:273": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:273",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#273 WIP - USB In 3/4 Trim: an Ins/Outs row that sets USB 3/4 playback's level on the Send jacks (#242)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/273",
+        "at": "2026-12-03T19:39:48Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:275": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:275",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#275 Main+Snd: the stock writers read 18 words, two past their 16",
+        "url": "https://github.com/wisemandenny/hxtra/pull/275",
+        "at": "2026-12-04T00:58:12Z"
+      }
     }
   }
 }
