@@ -6163,7 +6163,7 @@
       "sent_at": "2026-12-04T19:09:30Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:39": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:39",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6171,7 +6171,9 @@
         "title": "#39 Art packs: every capture picture on the Floor; a slot's picture is a look",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/39",
         "at": "2026-12-04T17:19:09Z"
-      }
+      },
+      "message_id": "1578488452721152062",
+      "sent_at": "2026-12-04T19:09:34Z"
     }
   }
 }
