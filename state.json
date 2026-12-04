@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,42 +28,42 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-04T09:44:45Z",
+      "checked_at": "2026-12-04T19:08:50Z",
       "opened_since": "2026-11-17T04:31:07Z"
     }
   },
@@ -6083,6 +6083,83 @@
       },
       "message_id": "1578346431024988254",
       "sent_at": "2026-12-04T09:45:13Z"
+    },
+    "Suddl3/hx-unbound-floor:pr:47": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:47",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#47 Art packs: a manifest on the Floor, read by an identify query",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/47",
+        "at": "2026-12-04T14:58:35Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:48": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:48",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#48 Capture set: every capture picture in a send, slot links by a look",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/48",
+        "at": "2026-12-04T17:17:35Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:48": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:48",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#48 Capture set: every capture picture in a send, slot links by a look",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/48",
+        "at": "2026-12-04T17:55:52Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:37": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:37",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#37 Floor look: Art packs",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/37",
+        "at": "2026-12-04T14:58:51Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:38": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:38",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#38 Floor look preview: skip an old small capture folder",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/38",
+        "at": "2026-12-04T16:08:56Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:38": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:38",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#38 Floor look preview: skip an old small capture folder",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/38",
+        "at": "2026-12-04T16:23:55Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:39": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:39",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#39 Art packs: every capture picture on the Floor; a slot's picture is a look",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/39",
+        "at": "2026-12-04T17:19:09Z"
+      }
     }
   }
 }
