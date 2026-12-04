@@ -6020,7 +6020,7 @@
       "sent_at": "2026-12-03T18:16:38Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:46": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:46",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6028,7 +6028,9 @@
         "title": "#46 floor: NAM_TABLES_SDRAM - NAM model tables in SDRAM instead of the seg0 cave (off by default)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/46",
         "at": "2026-12-03T18:36:39Z"
-      }
+      },
+      "message_id": "1578346376524464201",
+      "sent_at": "2026-12-04T09:45:02Z"
     },
     "Suddl3/hx-unbound-floor:pr:46": {
       "status": "queued",
