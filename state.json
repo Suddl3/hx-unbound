@@ -6098,7 +6098,7 @@
       "sent_at": "2026-12-04T19:09:13Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:48": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:48",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6106,7 +6106,9 @@
         "title": "#48 Capture set: every capture picture in a send, slot links by a look",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/48",
         "at": "2026-12-04T17:17:35Z"
-      }
+      },
+      "message_id": "1578488381774495886",
+      "sent_at": "2026-12-04T19:09:17Z"
     },
     "Suddl3/hx-unbound-floor:pr:48": {
       "status": "queued",
