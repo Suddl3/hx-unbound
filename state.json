@@ -6293,7 +6293,7 @@
       "sent_at": "2026-12-05T10:47:05Z"
     },
     "Suddl3/hx-edit-unbound:pr:41": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:41",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6301,7 +6301,9 @@
         "title": "#41 Send to Floor: fixes from the review of #39 (forgotten slots keep their pictures, older Floor tools refused, partial looks, set cell)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/41",
         "at": "2026-12-05T02:10:12Z"
-      }
+      },
+      "message_id": "1578724402973909056",
+      "sent_at": "2026-12-05T10:47:09Z"
     }
   }
 }
