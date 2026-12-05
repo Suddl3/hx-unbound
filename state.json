@@ -6228,7 +6228,7 @@
       "sent_at": "2026-12-05T01:51:45Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:40": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:40",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6236,7 +6236,9 @@
         "title": "#40 Art packs: a capture's pending picture link is normal, not a warning",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/40",
         "at": "2026-12-04T22:37:13Z"
-      }
+      },
+      "message_id": "1578589678804672513",
+      "sent_at": "2026-12-05T01:51:48Z"
     },
     "Suddl3/hx-edit-unbound:pr:40": {
       "status": "queued",
