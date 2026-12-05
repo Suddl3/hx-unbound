@@ -6189,7 +6189,7 @@
       "sent_at": "2026-12-05T01:51:34Z"
     },
     "wisemandenny/hxtra:pr:275": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:275",
         "repo": "wisemandenny/hxtra",
@@ -6197,7 +6197,9 @@
         "title": "#275 Main+Snd: the stock writers read 18 words, two past their 16",
         "url": "https://github.com/wisemandenny/hxtra/pull/275",
         "at": "2026-12-05T01:00:41Z"
-      }
+      },
+      "message_id": "1578589636786131037",
+      "sent_at": "2026-12-05T01:51:38Z"
     },
     "wisemandenny/hxtra:pr:268": {
       "status": "queued",
