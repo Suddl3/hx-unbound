@@ -6202,7 +6202,7 @@
       "sent_at": "2026-12-05T01:51:38Z"
     },
     "wisemandenny/hxtra:pr:268": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:268",
         "repo": "wisemandenny/hxtra",
@@ -6210,7 +6210,9 @@
         "title": "#268 feat: add XL footswitch and preset features",
         "url": "https://github.com/wisemandenny/hxtra/pull/268",
         "at": "2026-12-05T01:04:22Z"
-      }
+      },
+      "message_id": "1578589649809580153",
+      "sent_at": "2026-12-05T01:51:41Z"
     },
     "Suddl3/hx-edit-unbound:pr:39": {
       "status": "queued",
