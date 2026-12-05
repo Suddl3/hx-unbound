@@ -6267,7 +6267,7 @@
       "sent_at": "2026-12-05T10:47:00Z"
     },
     "Suddl3/hx-unbound-floor:pr:50": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:50",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6275,7 +6275,9 @@
         "title": "#50 Capture set: fixes from the review of #48 (looks change only listed slots, cut-off looks, back-fill, index checks)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/50",
         "at": "2026-12-05T02:10:02Z"
-      }
+      },
+      "message_id": "1578724378244423803",
+      "sent_at": "2026-12-05T10:47:03Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:41": {
       "status": "queued",
