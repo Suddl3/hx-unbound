@@ -6332,7 +6332,7 @@
       "sent_at": "2026-12-05T19:17:40Z"
     },
     "wisemandenny/hxtra:pr-opened:281": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:281",
         "repo": "wisemandenny/hxtra",
@@ -6340,7 +6340,9 @@
         "title": "#281 feat: add XL web builder and DSP integration",
         "url": "https://github.com/wisemandenny/hxtra/pull/281",
         "at": "2026-12-05T18:41:11Z"
-      }
+      },
+      "message_id": "1578852892306186364",
+      "sent_at": "2026-12-05T19:17:43Z"
     },
     "crmne/tonepush:release:470507568": {
       "status": "queued",
