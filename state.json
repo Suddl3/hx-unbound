@@ -6332,7 +6332,7 @@
       "sent_at": "2026-12-05T19:17:40Z"
     },
     "wisemandenny/hxtra:pr-opened:281": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:281",
         "repo": "wisemandenny/hxtra",
