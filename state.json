@@ -6371,7 +6371,7 @@
       "sent_at": "2026-12-06T01:43:45Z"
     },
     "wisemandenny/hxtra:pr-opened:282": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:282",
         "repo": "wisemandenny/hxtra",
@@ -6379,7 +6379,9 @@
         "title": "#282 Metronome and Hold Sustain start off, and snapshots leave them alone",
         "url": "https://github.com/wisemandenny/hxtra/pull/282",
         "at": "2026-12-06T10:14:48Z"
-      }
+      },
+      "message_id": "1579081832723390475",
+      "sent_at": "2026-12-06T10:27:27Z"
     }
   }
 }
