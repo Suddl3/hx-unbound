@@ -6696,7 +6696,7 @@
       "sent_at": "2026-12-07T11:39:26Z"
     },
     "Suddl3/hx-edit-unbound:pr:48": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:48",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6704,7 +6704,9 @@
         "title": "#48 Docs: what is on main since v0.8.0",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/48",
         "at": "2026-12-07T02:25:48Z"
-      }
+      },
+      "message_id": "1579462353894776985",
+      "sent_at": "2026-12-07T11:39:30Z"
     },
     "crmne/tonepush:pr-opened:129": {
       "status": "queued",
