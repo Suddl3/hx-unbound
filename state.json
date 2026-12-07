@@ -6540,7 +6540,7 @@
       "sent_at": "2026-12-07T01:54:30Z"
     },
     "Suddl3/hx-edit-unbound:pr:42": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:42",
         "repo": "Suddl3/hx-edit-unbound",
