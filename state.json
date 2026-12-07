@@ -6618,7 +6618,7 @@
       "sent_at": "2026-12-07T01:54:54Z"
     },
     "crmne/tonepush:release:471486474": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "crmne/tonepush:release:471486474",
         "repo": "crmne/tonepush",
