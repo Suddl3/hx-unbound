@@ -6670,7 +6670,7 @@
       "sent_at": "2026-12-07T11:39:19Z"
     },
     "Suddl3/hx-edit-unbound:pr:47": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:47",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6678,7 +6678,9 @@
         "title": "#47 Workbench: a capture dropped on a block of another engine is one undo step",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/47",
         "at": "2026-12-07T02:21:57Z"
-      }
+      },
+      "message_id": "1579462323196797009",
+      "sent_at": "2026-12-07T11:39:22Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:48": {
       "status": "queued",
