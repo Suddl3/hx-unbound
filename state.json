@@ -6501,7 +6501,7 @@
       "sent_at": "2026-12-07T01:54:18Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:43": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:43",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6509,7 +6509,9 @@
         "title": "#43 Design note: share the Floor's USB link with HX Edit",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/43",
         "at": "2026-12-06T22:59:43Z"
-      }
+      },
+      "message_id": "1579315098986610719",
+      "sent_at": "2026-12-07T01:54:21Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:44": {
       "status": "queued",
