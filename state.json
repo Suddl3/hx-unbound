@@ -6709,7 +6709,7 @@
       "sent_at": "2026-12-07T11:39:30Z"
     },
     "crmne/tonepush:pr-opened:129": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:129",
         "repo": "crmne/tonepush",
@@ -6717,7 +6717,9 @@
         "title": "#129 Update weekly dependency updates",
         "url": "https://github.com/crmne/tonepush/pull/129",
         "at": "2026-12-07T01:56:54Z"
-      }
+      },
+      "message_id": "1579462370357674148",
+      "sent_at": "2026-12-07T11:39:34Z"
     },
     "crmne/tonepush:pr:129": {
       "status": "queued",
