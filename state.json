@@ -6618,7 +6618,7 @@
       "sent_at": "2026-12-07T01:54:54Z"
     },
     "crmne/tonepush:release:471486474": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:release:471486474",
         "repo": "crmne/tonepush",
@@ -6626,7 +6626,9 @@
         "title": "TonePush 0.13.0",
         "url": "https://github.com/crmne/tonepush/releases/tag/v0.13.0",
         "at": "2026-12-06T19:49:51Z"
-      }
+      },
+      "message_id": "1579315250887528459",
+      "sent_at": "2026-12-07T01:54:58Z"
     }
   }
 }
