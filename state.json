@@ -6436,7 +6436,7 @@
       "sent_at": "2026-12-06T19:19:07Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:51": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:51",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6444,7 +6444,9 @@
         "title": "#51 Build guard: refuse a NAM cost below what the block measures",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/51",
         "at": "2026-12-06T23:44:30Z"
-      }
+      },
+      "message_id": "1579315011430649960",
+      "sent_at": "2026-12-07T01:54:01Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:52": {
       "status": "queued",
