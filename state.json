@@ -6475,7 +6475,7 @@
       "sent_at": "2026-12-07T01:54:10Z"
     },
     "Suddl3/hx-unbound-floor:pr:52": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:52",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6483,7 +6483,9 @@
         "title": "#52 Firmware map: one checked reference of the Floor 3.80.0 as our builds see it",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/52",
         "at": "2026-12-07T00:00:44Z"
-      }
+      },
+      "message_id": "1579315067089059871",
+      "sent_at": "2026-12-07T01:54:14Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:42": {
       "status": "queued",
