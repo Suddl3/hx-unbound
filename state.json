@@ -6527,7 +6527,7 @@
       "sent_at": "2026-12-07T01:54:25Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:45": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:45",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6535,7 +6535,9 @@
         "title": "#45 Map of the HX Edit.exe addresses the scripts use, with a test",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/45",
         "at": "2026-12-06T23:02:54Z"
-      }
+      },
+      "message_id": "1579315133866442795",
+      "sent_at": "2026-12-07T01:54:30Z"
     },
     "Suddl3/hx-edit-unbound:pr:42": {
       "status": "queued",
