@@ -6540,7 +6540,7 @@
       "sent_at": "2026-12-07T01:54:30Z"
     },
     "Suddl3/hx-edit-unbound:pr:42": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:42",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6548,7 +6548,9 @@
         "title": "#42 First send: an honest time, the restart said upfront, the .live.json in plain words",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/42",
         "at": "2026-12-06T23:09:03Z"
-      }
+      },
+      "message_id": "1579315149326516295",
+      "sent_at": "2026-12-07T01:54:33Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:46": {
       "status": "queued",
