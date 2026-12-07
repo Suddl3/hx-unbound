@@ -6644,7 +6644,7 @@
       "sent_at": "2026-12-07T11:39:11Z"
     },
     "wisemandenny/hxtra:pr-opened:287": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:287",
         "repo": "wisemandenny/hxtra",
@@ -6652,7 +6652,9 @@
         "title": "#287 m4cache: build the page's combinations on several cores at once (build.py --work)",
         "url": "https://github.com/wisemandenny/hxtra/pull/287",
         "at": "2026-12-07T06:12:44Z"
-      }
+      },
+      "message_id": "1579462291634655393",
+      "sent_at": "2026-12-07T11:39:15Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:47": {
       "status": "queued",
