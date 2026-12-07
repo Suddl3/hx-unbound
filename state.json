@@ -6579,7 +6579,7 @@
       "sent_at": "2026-12-07T01:54:41Z"
     },
     "Suddl3/hx-edit-unbound:release:471619171": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:471619171",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6587,7 +6587,9 @@
         "title": "HX Edit Unbound v0.8.0: Art packs: every picture on your Floor",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.8.0",
         "at": "2026-12-06T23:14:11Z"
-      }
+      },
+      "message_id": "1579315200484450327",
+      "sent_at": "2026-12-07T01:54:46Z"
     },
     "Suddl3/hx-edit-unbound:pr:45": {
       "status": "queued",
