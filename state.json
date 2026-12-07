@@ -6605,7 +6605,7 @@
       "sent_at": "2026-12-07T01:54:51Z"
     },
     "Suddl3/hx-edit-unbound:pr:44": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:44",
         "repo": "Suddl3/hx-edit-unbound",
@@ -6613,7 +6613,9 @@
         "title": "#44 Editor leftovers: capture names, versions on drag, undo after a Levels scan, small windows, unsaved dot after restart",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/44",
         "at": "2026-12-06T23:54:41Z"
-      }
+      },
+      "message_id": "1579315235511210027",
+      "sent_at": "2026-12-07T01:54:54Z"
     },
     "crmne/tonepush:release:471486474": {
       "status": "queued",
