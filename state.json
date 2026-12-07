@@ -6631,7 +6631,7 @@
       "sent_at": "2026-12-07T01:54:58Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:53": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:53",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6639,7 +6639,9 @@
         "title": "#53 NAM_BRIDGE_PORT: a second editor port (0x03F1) for the link bridge (spike, off by default)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/53",
         "at": "2026-12-07T02:31:19Z"
-      }
+      },
+      "message_id": "1579462272739188839",
+      "sent_at": "2026-12-07T11:39:11Z"
     },
     "wisemandenny/hxtra:pr-opened:287": {
       "status": "queued",
