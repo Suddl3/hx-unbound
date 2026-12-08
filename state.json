@@ -7346,7 +7346,7 @@
       "sent_at": "2026-12-08T02:09:25Z"
     },
     "Suddl3/hx-edit-unbound:release:472648629": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:472648629",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7354,7 +7354,9 @@
         "title": "HX Edit Unbound v0.8.1: drops and swaps are one Undo",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.8.1",
         "at": "2026-12-07T17:20:17Z"
-      }
+      },
+      "message_id": "1579681302829867009",
+      "sent_at": "2026-12-08T02:09:31Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:51": {
       "status": "queued",
