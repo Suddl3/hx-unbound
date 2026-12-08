@@ -7203,7 +7203,7 @@
       "sent_at": "2026-12-08T02:08:38Z"
     },
     "wisemandenny/hxtra:pr-opened:309": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:309",
         "repo": "wisemandenny/hxtra",
@@ -7211,7 +7211,9 @@
         "title": "#309 Tests: run in parallel with pytest-xdist",
         "url": "https://github.com/wisemandenny/hxtra/pull/309",
         "at": "2026-12-08T00:13:51Z"
-      }
+      },
+      "message_id": "1579681105551032382",
+      "sent_at": "2026-12-08T02:08:44Z"
     },
     "wisemandenny/hxtra:pr:308": {
       "status": "queued",
