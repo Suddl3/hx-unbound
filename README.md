@@ -14,7 +14,8 @@ Find device-specific NAM work, editors, capture tools, and the research behind t
 
 - **NAM on your device:** start with the firmware projects for your exact hardware in the directory.
 - **Editors and capture libraries:** [HX Edit Unbound](https://github.com/Suddl3/hx-edit-unbound) is the maintained editor for the Helix Floor. The directory lists the other editor projects.
-- **Contribute research or code:** follow the relevant project's own contribution process; shared questions can be discussed in the community.
+- **Contribute code, docs or testing:** [CONTRIBUTING.md](CONTRIBUTING.md) says how to find and pick up open work in the HX Unbound repositories, for you or a coding agent. Other projects keep their own contribution process; shared questions can be discussed in the community.
+- **Own a unit and happy to test?** Add yourself to the [gear roster](ROSTER.md).
 
 Each project keeps its own maintainers, direction, repositories, and licensing. A directory listing is a reference, not a claim that its maintainers have joined or endorsed HX Unbound. Credit and contributions belong with the original projects.
 
