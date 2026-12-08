@@ -7385,7 +7385,7 @@
       "sent_at": "2026-12-08T02:09:42Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:53": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:53",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7393,7 +7393,9 @@
         "title": "#53 Floor look: never ask for a .live.json; plain words when pictures are missing",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/53",
         "at": "2026-12-07T23:06:00Z"
-      }
+      },
+      "message_id": "1579681364792574046",
+      "sent_at": "2026-12-08T02:09:46Z"
     },
     "crmne/tonepush:pr-opened:130": {
       "status": "queued",
