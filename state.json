@@ -7255,7 +7255,7 @@
       "sent_at": "2026-12-08T02:08:56Z"
     },
     "wisemandenny/hxtra:pr:310": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:310",
         "repo": "wisemandenny/hxtra",
@@ -7263,7 +7263,9 @@
         "title": "#310 CI: the upstream NAM tests in a job of their own",
         "url": "https://github.com/wisemandenny/hxtra/pull/310",
         "at": "2026-12-08T00:50:37Z"
-      }
+      },
+      "message_id": "1579681173959999630",
+      "sent_at": "2026-12-08T02:09:01Z"
     },
     "wisemandenny/hxtra:pr:281": {
       "status": "queued",
