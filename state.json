@@ -7099,7 +7099,7 @@
       "sent_at": "2026-12-08T02:08:05Z"
     },
     "wisemandenny/hxtra:pr:290": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr:290",
         "repo": "wisemandenny/hxtra",
