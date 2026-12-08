@@ -6748,7 +6748,7 @@
       "sent_at": "2026-12-08T02:06:15Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:55": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:55",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6756,7 +6756,9 @@
         "title": "#55 Link bridge 2/3: floor_look.py through HX Edit (link field, bridge whys, contract 3)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/55",
         "at": "2026-12-07T19:01:13Z"
-      }
+      },
+      "message_id": "1579680492796780558",
+      "sent_at": "2026-12-08T02:06:18Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:56": {
       "status": "queued",
