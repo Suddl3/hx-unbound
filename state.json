@@ -7099,7 +7099,7 @@
       "sent_at": "2026-12-08T02:08:05Z"
     },
     "wisemandenny/hxtra:pr:290": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:290",
         "repo": "wisemandenny/hxtra",
@@ -7107,7 +7107,9 @@
         "title": "#290 Block 3 room: Gate SC and GR control code in unused stock primitives, no CTRL_80 beside the Phones block",
         "url": "https://github.com/wisemandenny/hxtra/pull/290",
         "at": "2026-12-07T22:11:46Z"
-      }
+      },
+      "message_id": "1579680955826835537",
+      "sent_at": "2026-12-08T02:08:09Z"
     },
     "wisemandenny/hxtra:pr:304": {
       "status": "queued",
