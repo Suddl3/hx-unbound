@@ -6826,7 +6826,7 @@
       "sent_at": "2026-12-08T02:06:38Z"
     },
     "wisemandenny/hxtra:pr:278": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:278",
         "repo": "wisemandenny/hxtra",
@@ -6834,7 +6834,9 @@
         "title": "#278 README: a preset with a block the build leaves out opens empty (#277)",
         "url": "https://github.com/wisemandenny/hxtra/pull/278",
         "at": "2026-12-07T15:55:28Z"
-      }
+      },
+      "message_id": "1579680593245896765",
+      "sent_at": "2026-12-08T02:06:42Z"
     },
     "wisemandenny/hxtra:pr:279": {
       "status": "queued",
