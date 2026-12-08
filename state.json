@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,42 +28,42 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-07T11:38:47Z",
+      "checked_at": "2026-12-08T02:05:52Z",
       "opened_since": "2026-11-17T04:31:07Z"
     }
   },
@@ -6733,6 +6733,578 @@
       },
       "message_id": "1579462389340835862",
       "sent_at": "2026-12-07T11:39:38Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:54": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:54",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#54 Link bridge 1/3: hx_ctl through HX Edit's pipe (HX_LINK, bridge port 0x03F1)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/54",
+        "at": "2026-12-07T18:52:14Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:55": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:55",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#55 Link bridge 2/3: floor_look.py through HX Edit (link field, bridge whys, contract 3)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/55",
+        "at": "2026-12-07T19:01:13Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:56": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:56",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#56 Link bridge 3/3: paced writes (--pace, HX_LINK_PACE)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/56",
+        "at": "2026-12-07T19:12:08Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:58": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:58",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#58 Focus View backgrounds: NAM blocks take the Amp scene",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/58",
+        "at": "2026-12-07T22:40:17Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:59": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:59",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#59 Floor tools find the firmware's addresses on the Floor: no .live.json",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/59",
+        "at": "2026-12-07T23:05:34Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:60": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:60",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#60 Identify query reports the live addresses (\"la\", ver 2): needs Dragon's review",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/60",
+        "at": "2026-12-07T23:25:37Z"
+      }
+    },
+    "scottlynn73/hx-effects-nam-lite:release:473009651": {
+      "status": "queued",
+      "event": {
+        "key": "scottlynn73/hx-effects-nam-lite:release:473009651",
+        "repo": "scottlynn73/hx-effects-nam-lite",
+        "kind": "Release",
+        "title": "HX Effects: NAM, Amps and Effects v1.4.0",
+        "url": "https://github.com/scottlynn73/hx-effects-nam-lite/releases/tag/v1.4.0",
+        "at": "2026-12-07T23:11:25Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:278": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:278",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#278 README: a preset with a block the build leaves out opens empty (#277)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/278",
+        "at": "2026-12-07T15:55:28Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:279": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:279",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#279 Docs: the app graph's one Split and one Join, and blob 1's size cap (blob 1 can change at its size)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/279",
+        "at": "2026-12-07T16:02:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:290": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:290",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#290 Block 3 room: Gate SC and GR control code in unused stock primitives, no CTRL_80 beside the Phones block",
+        "url": "https://github.com/wisemandenny/hxtra/pull/290",
+        "at": "2026-12-07T16:26:58Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:291": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:291",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#291 CI: firmware tests for #282",
+        "url": "https://github.com/wisemandenny/hxtra/pull/291",
+        "at": "2026-12-07T16:34:10Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:292": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:292",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#292 CI: firmware tests for #284",
+        "url": "https://github.com/wisemandenny/hxtra/pull/292",
+        "at": "2026-12-07T16:34:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:293": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:293",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#293 CI: firmware tests for #287",
+        "url": "https://github.com/wisemandenny/hxtra/pull/293",
+        "at": "2026-12-07T16:34:18Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:294": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:294",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#294 Fix test_exp_display after the HX Stomp More Snapshots module split",
+        "url": "https://github.com/wisemandenny/hxtra/pull/294",
+        "at": "2026-12-07T16:52:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:295": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:295",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#295 More Snapshots: HX Stomp module back at more_snapshots.s, XL at more_snapshots_xl.s",
+        "url": "https://github.com/wisemandenny/hxtra/pull/295",
+        "at": "2026-12-07T17:11:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:296": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:296",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#296 Footswitch View: the breathing line, BPM display, EXP display and GR meter ask for no paints while the screen shows",
+        "url": "https://github.com/wisemandenny/hxtra/pull/296",
+        "at": "2026-12-07T17:37:54Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:295": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:295",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#295 More Snapshots: HX Stomp module back at more_snapshots.s, XL at more_snapshots_xl.s",
+        "url": "https://github.com/wisemandenny/hxtra/pull/295",
+        "at": "2026-12-07T18:03:40Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:287": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:287",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#287 m4cache: build the page's combinations on several cores at once (build.py --work)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/287",
+        "at": "2026-12-07T18:04:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:293": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:293",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#293 CI: firmware tests for #287",
+        "url": "https://github.com/wisemandenny/hxtra/pull/293",
+        "at": "2026-12-07T18:04:04Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:300": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:300",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#300 CI: firmware tests for #296",
+        "url": "https://github.com/wisemandenny/hxtra/pull/300",
+        "at": "2026-12-07T18:09:19Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:301": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:301",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#301 Name every assembly file after its feature; the HX Stomp / XL naming rule, documented and tested",
+        "url": "https://github.com/wisemandenny/hxtra/pull/301",
+        "at": "2026-12-07T18:09:29Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:302": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:302",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#302 More Snapshots XL: drop the HX Stomp-only code left in more_snapshots_xl.s",
+        "url": "https://github.com/wisemandenny/hxtra/pull/302",
+        "at": "2026-12-07T18:12:44Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:301": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:301",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#301 Name every assembly file after its feature; the HX Stomp / XL naming rule, documented and tested",
+        "url": "https://github.com/wisemandenny/hxtra/pull/301",
+        "at": "2026-12-07T18:47:30Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:303": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:303",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#303 Phones block: send to the phones only in HP Block mode",
+        "url": "https://github.com/wisemandenny/hxtra/pull/303",
+        "at": "2026-12-07T19:18:10Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:304": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:304",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#304 README: stock HX Edit drops the Metronome block",
+        "url": "https://github.com/wisemandenny/hxtra/pull/304",
+        "at": "2026-12-07T19:20:11Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:305": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:305",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#305 m4cache: the follow-ups from #287",
+        "url": "https://github.com/wisemandenny/hxtra/pull/305",
+        "at": "2026-12-07T19:33:44Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:284": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:284",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#284 Long press: a Command Center Tap, or Snpsht or Looper on Prs/Hld, keeps its footswitch stock",
+        "url": "https://github.com/wisemandenny/hxtra/pull/284",
+        "at": "2026-12-07T21:29:31Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:292": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:292",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#292 CI: firmware tests for #284",
+        "url": "https://github.com/wisemandenny/hxtra/pull/292",
+        "at": "2026-12-07T21:29:33Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:290": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:290",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#290 Block 3 room: Gate SC and GR control code in unused stock primitives, no CTRL_80 beside the Phones block",
+        "url": "https://github.com/wisemandenny/hxtra/pull/290",
+        "at": "2026-12-07T22:11:46Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:304": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:304",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#304 README: stock HX Edit drops the Metronome block",
+        "url": "https://github.com/wisemandenny/hxtra/pull/304",
+        "at": "2026-12-07T22:50:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:305": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:305",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#305 m4cache: the follow-ups from #287",
+        "url": "https://github.com/wisemandenny/hxtra/pull/305",
+        "at": "2026-12-07T23:01:22Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:282": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:282",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#282 Metronome and Hold Sustain start off, and snapshots leave them alone",
+        "url": "https://github.com/wisemandenny/hxtra/pull/282",
+        "at": "2026-12-07T23:08:04Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:291": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:291",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#291 CI: firmware tests for #282",
+        "url": "https://github.com/wisemandenny/hxtra/pull/291",
+        "at": "2026-12-07T23:08:07Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:302": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:302",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#302 More Snapshots XL: drop the HX Stomp-only code left in more_snapshots_xl.s",
+        "url": "https://github.com/wisemandenny/hxtra/pull/302",
+        "at": "2026-12-07T23:08:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:307": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:307",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#307 CI: firmware tests for #281",
+        "url": "https://github.com/wisemandenny/hxtra/pull/307",
+        "at": "2026-12-07T23:15:05Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:308": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:308",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#308 CI: run the tests in parallel jobs",
+        "url": "https://github.com/wisemandenny/hxtra/pull/308",
+        "at": "2026-12-08T00:13:25Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:309": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:309",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#309 Tests: run in parallel with pytest-xdist",
+        "url": "https://github.com/wisemandenny/hxtra/pull/309",
+        "at": "2026-12-08T00:13:51Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:308": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:308",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#308 CI: run the tests in parallel jobs",
+        "url": "https://github.com/wisemandenny/hxtra/pull/308",
+        "at": "2026-12-08T00:27:43Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:309": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:309",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#309 Tests: run in parallel with pytest-xdist",
+        "url": "https://github.com/wisemandenny/hxtra/pull/309",
+        "at": "2026-12-08T00:38:35Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:310": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:310",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#310 CI: the upstream NAM tests in a job of their own",
+        "url": "https://github.com/wisemandenny/hxtra/pull/310",
+        "at": "2026-12-08T00:41:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:310": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:310",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#310 CI: the upstream NAM tests in a job of their own",
+        "url": "https://github.com/wisemandenny/hxtra/pull/310",
+        "at": "2026-12-08T00:50:37Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:281": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:281",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#281 feat: add XL web builder and DSP integration",
+        "url": "https://github.com/wisemandenny/hxtra/pull/281",
+        "at": "2026-12-08T01:20:20Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:307": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:307",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#307 CI: firmware tests for #281",
+        "url": "https://github.com/wisemandenny/hxtra/pull/307",
+        "at": "2026-12-08T01:20:22Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:49": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:49",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#49 A block dropped between two blocks is one Undo",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/49",
+        "at": "2026-12-07T15:49:47Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:49": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:49",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#49 A block dropped between two blocks is one Undo",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/49",
+        "at": "2026-12-07T15:55:30Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:50": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:50",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#50 Docs: v0.8.1 in What's new",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/50",
+        "at": "2026-12-07T17:17:52Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:50": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:50",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#50 Docs: v0.8.1 in What's new",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/50",
+        "at": "2026-12-07T17:20:07Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:release:472648629": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:release:472648629",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Release",
+        "title": "HX Edit Unbound v0.8.1: drops and swaps are one Undo",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.8.1",
+        "at": "2026-12-07T17:20:17Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:51": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:51",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#51 Link bridge: share the Floor's link with HX Edit open (editor side, off by default)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/51",
+        "at": "2026-12-07T18:49:51Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:52": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:52",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#52 Mac build runs again: hooks found by symbol name, three Floor fixes",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/52",
+        "at": "2026-12-07T20:40:28Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:53": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:53",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#53 Floor look: never ask for a .live.json; plain words when pictures are missing",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/53",
+        "at": "2026-12-07T23:06:00Z"
+      }
+    },
+    "crmne/tonepush:pr-opened:130": {
+      "status": "queued",
+      "event": {
+        "key": "crmne/tonepush:pr-opened:130",
+        "repo": "crmne/tonepush",
+        "kind": "Pull request opened",
+        "title": "#130 Update Rust crate serde_json to v1.0.157 [SECURITY]",
+        "url": "https://github.com/crmne/tonepush/pull/130",
+        "at": "2026-12-07T23:37:01Z"
+      }
     }
   }
 }
