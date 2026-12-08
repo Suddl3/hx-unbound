@@ -6,14 +6,14 @@
 
 A community connecting independent projects that expand what Line 6 HX and Helix hardware can do.
 
-**Looking for the editor?** The independent editor and NAM capture librarian has moved to [HX Unbound Editor](https://github.com/Suddl3/hx-unbound-editor). This repository is now the community hub.
+**Looking for the editor?** The current editor is [HX Edit Unbound](https://github.com/Suddl3/hx-edit-unbound): Line 6's own HX Edit for the Helix Floor with a NAM capture library, TONE3000 browsing and more built over it. This repository is the community hub.
 
 Find device-specific NAM work, editors, capture tools, and the research behind them in the [project directory](PROJECTS.md).
 
 ## Find your starting point
 
 - **NAM on your device:** start with the firmware projects for your exact hardware in the directory.
-- **Editors and capture libraries:** compare the independent editor and HX Edit integration projects.
+- **Editors and capture libraries:** [HX Edit Unbound](https://github.com/Suddl3/hx-edit-unbound) is the maintained editor for the Helix Floor. The directory lists the other editor projects.
 - **Contribute research or code:** follow the relevant project's own contribution process; shared questions can be discussed in the community.
 
 Each project keeps its own maintainers, direction, repositories, and licensing. A directory listing is a reference, not a claim that its maintainers have joined or endorsed HX Unbound. Credit and contributions belong with the original projects.
@@ -36,11 +36,11 @@ HX Unbound is independent of Line 6 and Yamaha Guitar Group.
 
 ## Existing editor checkouts
 
-If you cloned this address when it contained the editor, update that checkout's remote before fetching or pushing:
+This address once held the earlier HX Unbound Editor, a from-scratch editor that is now paused and not maintained ([HX Edit Unbound](https://github.com/Suddl3/hx-edit-unbound) is the current editor). If you cloned this address back then, update that checkout's remote before fetching or pushing:
 
 ```sh
 git remote set-url origin https://github.com/Suddl3/hx-unbound-editor.git
 git remote -v
 ```
 
-The editor's history remains in the renamed repository. This hub has its own history; do not pull it into an existing editor checkout.
+The earlier editor's history remains in the renamed repository. This hub has its own history; do not pull it into an existing editor checkout.

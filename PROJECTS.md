@@ -24,7 +24,7 @@ Repositories in the three project tables below are automatically monitored in Di
 | Project | Repository owner | Purpose and current scope |
 | --- | --- | --- |
 | [HX Edit Unbound](https://github.com/Suddl3/hx-edit-unbound) | Suddl3 | Line 6's HX Edit 3.82 with HX Unbound's additions for the Helix Floor and HX Unbound Floor: a NAM capture library, TONE3000 browsing and previews, capture artwork, a DSP meter and Level presets. Began as a fork of HX Edit NAM (below) and is now its own project. Windows source build; a test build exercised on one Floor. |
-| [HX Unbound Editor](https://github.com/Suddl3/hx-unbound-editor) | Suddl3 | Independent preset editor and capture librarian. Public Windows source preview; development targets original Floor 3.80. Starts offline, with experimental device access opt-in. The published preview disables device capture/IR transfers and verified named NAM selection. A separate project within the broader HX Unbound community. |
+| [HX Unbound Editor](https://github.com/Suddl3/hx-unbound-editor) | Suddl3 | **Paused: not maintained since November 2026. Use HX Edit Unbound (above) instead.** An earlier preset editor and capture librarian built from scratch, independent of HX Edit. Published as a Windows source preview for the original Floor on 3.80; kept as a reference. |
 | [HX Edit NAM](https://github.com/andreidevs/hx-edit-nam) | andreidevs | Adds NAM browsing/import/conversion and TONE3000 integration around a local HX Edit 3.82 installation. Current documentation targets Helix LT with its NAM firmware and offers Windows x64 and macOS Apple Silicon releases. HX Edit Unbound (above) began as a fork of it. |
 
 NAM Studio currently lives inside **andreidevs/helix-lt-nam**; it is not listed as a separate repository.
@@ -58,7 +58,7 @@ These projects are relevant to the ecosystem. Their inclusion does not imply Dis
 - The Stomp NAM project is a foundation for the Floor, LT, HX Effects, and HXtra work. Each device/revision still needs its own compatibility evidence.
 - The LT port explicitly builds on the Floor implementation.
 - HX Unbound Floor builds on the Floor port the way HXtra builds on the Stomp project. Fixes to the Floor's NAM kernel belong with the Floor port first.
-- HX Edit NAM and HX Edit Unbound build on HX Edit itself; the HX Unbound editor is independent of it. They approach desktop editing differently. Shared capture conversion, compatibility findings, and test cases may be useful across both.
+- HX Edit NAM and HX Edit Unbound build on HX Edit itself. The HX Unbound Editor was built from scratch, independent of HX Edit, and is now paused. Its capture conversion, compatibility findings, and test cases may still be useful to the others.
 - TonePush provides shared transport components used by downstream editors. A transport fix should be compared with current upstream work before being reimplemented.
 - HX Effects support exists both upstream and in scottlynn73's project. Preserve both provenance and the distinction between their implementations.
 
