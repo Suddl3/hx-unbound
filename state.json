@@ -6800,7 +6800,7 @@
       "sent_at": "2026-12-08T02:06:30Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:60": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:60",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6808,7 +6808,9 @@
         "title": "#60 Identify query reports the live addresses (\"la\", ver 2): needs Dragon's review",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/60",
         "at": "2026-12-07T23:25:37Z"
-      }
+      },
+      "message_id": "1579680558303154200",
+      "sent_at": "2026-12-08T02:06:34Z"
     },
     "scottlynn73/hx-effects-nam-lite:release:473009651": {
       "status": "queued",
