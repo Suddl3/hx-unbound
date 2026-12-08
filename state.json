@@ -6839,7 +6839,7 @@
       "sent_at": "2026-12-08T02:06:42Z"
     },
     "wisemandenny/hxtra:pr:279": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:279",
         "repo": "wisemandenny/hxtra",
@@ -6847,7 +6847,9 @@
         "title": "#279 Docs: the app graph's one Split and one Join, and blob 1's size cap (blob 1 can change at its size)",
         "url": "https://github.com/wisemandenny/hxtra/pull/279",
         "at": "2026-12-07T16:02:06Z"
-      }
+      },
+      "message_id": "1579680611772403813",
+      "sent_at": "2026-12-08T02:06:47Z"
     },
     "wisemandenny/hxtra:pr-opened:290": {
       "status": "queued",
