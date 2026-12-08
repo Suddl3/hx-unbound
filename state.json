@@ -7047,7 +7047,7 @@
       "sent_at": "2026-12-08T02:07:48Z"
     },
     "wisemandenny/hxtra:pr-opened:304": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:304",
         "repo": "wisemandenny/hxtra",
@@ -7055,7 +7055,9 @@
         "title": "#304 README: stock HX Edit drops the Metronome block",
         "url": "https://github.com/wisemandenny/hxtra/pull/304",
         "at": "2026-12-07T19:20:11Z"
-      }
+      },
+      "message_id": "1579680884703895593",
+      "sent_at": "2026-12-08T02:07:52Z"
     },
     "wisemandenny/hxtra:pr-opened:305": {
       "status": "queued",
