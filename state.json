@@ -7450,7 +7450,7 @@
       "sent_at": "2026-12-08T13:17:44Z"
     },
     "wisemandenny/hxtra:pr-opened:315": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:315",
         "repo": "wisemandenny/hxtra",
@@ -7458,7 +7458,9 @@
         "title": "#315 Docs: Long press's Command Center check, run on the unit",
         "url": "https://github.com/wisemandenny/hxtra/pull/315",
         "at": "2026-12-08T08:02:24Z"
-      }
+      },
+      "message_id": "1579849481845997671",
+      "sent_at": "2026-12-08T13:17:48Z"
     },
     "crmne/tonepush:pr:130": {
       "status": "queued",
