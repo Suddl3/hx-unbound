@@ -6904,7 +6904,7 @@
       "sent_at": "2026-12-08T02:07:02Z"
     },
     "wisemandenny/hxtra:pr-opened:294": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:294",
         "repo": "wisemandenny/hxtra",
@@ -6912,7 +6912,9 @@
         "title": "#294 Fix test_exp_display after the HX Stomp More Snapshots module split",
         "url": "https://github.com/wisemandenny/hxtra/pull/294",
         "at": "2026-12-07T16:52:06Z"
-      }
+      },
+      "message_id": "1579680694370701483",
+      "sent_at": "2026-12-08T02:07:06Z"
     },
     "wisemandenny/hxtra:pr-opened:295": {
       "status": "queued",
