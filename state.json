@@ -7463,7 +7463,7 @@
       "sent_at": "2026-12-08T13:17:48Z"
     },
     "crmne/tonepush:pr:130": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr:130",
         "repo": "crmne/tonepush",
@@ -7471,7 +7471,9 @@
         "title": "#130 Update Rust crate serde_json to v1.0.157 [SECURITY]",
         "url": "https://github.com/crmne/tonepush/pull/130",
         "at": "2026-12-08T04:53:58Z"
-      }
+      },
+      "message_id": "1579849501034811513",
+      "sent_at": "2026-12-08T13:17:53Z"
     }
   }
 }
