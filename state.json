@@ -7008,7 +7008,7 @@
       "sent_at": "2026-12-08T02:07:35Z"
     },
     "wisemandenny/hxtra:pr-opened:302": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:302",
         "repo": "wisemandenny/hxtra",
@@ -7016,7 +7016,9 @@
         "title": "#302 More Snapshots XL: drop the HX Stomp-only code left in more_snapshots_xl.s",
         "url": "https://github.com/wisemandenny/hxtra/pull/302",
         "at": "2026-12-07T18:12:44Z"
-      }
+      },
+      "message_id": "1579680830635253944",
+      "sent_at": "2026-12-08T02:07:39Z"
     },
     "wisemandenny/hxtra:pr:301": {
       "status": "queued",
