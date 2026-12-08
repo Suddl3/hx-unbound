@@ -7411,7 +7411,7 @@
       "sent_at": "2026-12-08T02:09:51Z"
     },
     "wisemandenny/hxtra:pr-opened:311": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:311",
         "repo": "wisemandenny/hxtra",
@@ -7419,7 +7419,9 @@
         "title": "#311 feat: add breathing line thickness and xl usb controls",
         "url": "https://github.com/wisemandenny/hxtra/pull/311",
         "at": "2026-12-08T03:56:46Z"
-      }
+      },
+      "message_id": "1579849435054084240",
+      "sent_at": "2026-12-08T13:17:37Z"
     },
     "wisemandenny/hxtra:pr-opened:312": {
       "status": "queued",
