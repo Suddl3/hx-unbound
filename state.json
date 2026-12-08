@@ -7307,7 +7307,7 @@
       "sent_at": "2026-12-08T02:09:13Z"
     },
     "Suddl3/hx-edit-unbound:pr:49": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:49",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7315,7 +7315,9 @@
         "title": "#49 A block dropped between two blocks is one Undo",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/49",
         "at": "2026-12-07T15:55:30Z"
-      }
+      },
+      "message_id": "1579681242096467970",
+      "sent_at": "2026-12-08T02:09:17Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:50": {
       "status": "queued",
