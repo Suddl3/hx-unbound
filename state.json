@@ -6774,7 +6774,7 @@
       "sent_at": "2026-12-08T02:06:22Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:58": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:58",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6782,7 +6782,9 @@
         "title": "#58 Focus View backgrounds: NAM blocks take the Amp scene",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/58",
         "at": "2026-12-07T22:40:17Z"
-      }
+      },
+      "message_id": "1579680526330109975",
+      "sent_at": "2026-12-08T02:06:26Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:59": {
       "status": "queued",
