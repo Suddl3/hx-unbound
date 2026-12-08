@@ -6982,7 +6982,7 @@
       "sent_at": "2026-12-08T02:07:27Z"
     },
     "wisemandenny/hxtra:pr-opened:300": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:300",
         "repo": "wisemandenny/hxtra",
@@ -6990,7 +6990,9 @@
         "title": "#300 CI: firmware tests for #296",
         "url": "https://github.com/wisemandenny/hxtra/pull/300",
         "at": "2026-12-07T18:09:19Z"
-      }
+      },
+      "message_id": "1579680795612815412",
+      "sent_at": "2026-12-08T02:07:30Z"
     },
     "wisemandenny/hxtra:pr-opened:301": {
       "status": "queued",
