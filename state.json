@@ -7021,7 +7021,7 @@
       "sent_at": "2026-12-08T02:07:39Z"
     },
     "wisemandenny/hxtra:pr:301": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:301",
         "repo": "wisemandenny/hxtra",
@@ -7029,7 +7029,9 @@
         "title": "#301 Name every assembly file after its feature; the HX Stomp / XL naming rule, documented and tested",
         "url": "https://github.com/wisemandenny/hxtra/pull/301",
         "at": "2026-12-07T18:47:30Z"
-      }
+      },
+      "message_id": "1579680848326688970",
+      "sent_at": "2026-12-08T02:07:43Z"
     },
     "wisemandenny/hxtra:pr-opened:303": {
       "status": "queued",
