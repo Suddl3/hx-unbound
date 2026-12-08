@@ -7359,7 +7359,7 @@
       "sent_at": "2026-12-08T02:09:31Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:51": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:51",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7367,7 +7367,9 @@
         "title": "#51 Link bridge: share the Floor's link with HX Edit open (editor side, off by default)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/51",
         "at": "2026-12-07T18:49:51Z"
-      }
+      },
+      "message_id": "1579681326339063810",
+      "sent_at": "2026-12-08T02:09:37Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:52": {
       "status": "queued",
