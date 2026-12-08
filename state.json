@@ -7060,7 +7060,7 @@
       "sent_at": "2026-12-08T02:07:52Z"
     },
     "wisemandenny/hxtra:pr-opened:305": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:305",
         "repo": "wisemandenny/hxtra",
@@ -7068,7 +7068,9 @@
         "title": "#305 m4cache: the follow-ups from #287",
         "url": "https://github.com/wisemandenny/hxtra/pull/305",
         "at": "2026-12-07T19:33:44Z"
-      }
+      },
+      "message_id": "1579680906325786685",
+      "sent_at": "2026-12-08T02:07:57Z"
     },
     "wisemandenny/hxtra:pr:284": {
       "status": "queued",
