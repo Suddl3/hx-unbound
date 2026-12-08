@@ -7372,7 +7372,7 @@
       "sent_at": "2026-12-08T02:09:37Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:52": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:52",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7380,7 +7380,9 @@
         "title": "#52 Mac build runs again: hooks found by symbol name, three Floor fixes",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/52",
         "at": "2026-12-07T20:40:28Z"
-      }
+      },
+      "message_id": "1579681347037958175",
+      "sent_at": "2026-12-08T02:09:42Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:53": {
       "status": "queued",
