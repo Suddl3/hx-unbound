@@ -6735,7 +6735,7 @@
       "sent_at": "2026-12-07T11:39:38Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:54": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:54",
         "repo": "Suddl3/hx-unbound-floor",
@@ -6743,7 +6743,9 @@
         "title": "#54 Link bridge 1/3: hx_ctl through HX Edit's pipe (HX_LINK, bridge port 0x03F1)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/54",
         "at": "2026-12-07T18:52:14Z"
-      }
+      },
+      "message_id": "1579680474480119923",
+      "sent_at": "2026-12-08T02:06:15Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:55": {
       "status": "queued",
