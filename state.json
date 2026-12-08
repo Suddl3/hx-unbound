@@ -7216,7 +7216,7 @@
       "sent_at": "2026-12-08T02:08:44Z"
     },
     "wisemandenny/hxtra:pr:308": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:308",
         "repo": "wisemandenny/hxtra",
@@ -7224,7 +7224,9 @@
         "title": "#308 CI: run the tests in parallel jobs",
         "url": "https://github.com/wisemandenny/hxtra/pull/308",
         "at": "2026-12-08T00:27:43Z"
-      }
+      },
+      "message_id": "1579681121313235005",
+      "sent_at": "2026-12-08T02:08:48Z"
     },
     "wisemandenny/hxtra:pr:309": {
       "status": "queued",
