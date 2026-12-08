@@ -6917,7 +6917,7 @@
       "sent_at": "2026-12-08T02:07:06Z"
     },
     "wisemandenny/hxtra:pr-opened:295": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:295",
         "repo": "wisemandenny/hxtra",
@@ -6925,7 +6925,9 @@
         "title": "#295 More Snapshots: HX Stomp module back at more_snapshots.s, XL at more_snapshots_xl.s",
         "url": "https://github.com/wisemandenny/hxtra/pull/295",
         "at": "2026-12-07T17:11:49Z"
-      }
+      },
+      "message_id": "1579680711714021460",
+      "sent_at": "2026-12-08T02:07:11Z"
     },
     "wisemandenny/hxtra:pr-opened:296": {
       "status": "queued",
