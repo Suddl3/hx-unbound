@@ -7871,7 +7871,7 @@
       "sent_at": "2026-12-09T12:50:34Z"
     },
     "Suddl3/hx-edit-unbound:release:474749246": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:474749246",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7879,7 +7879,9 @@
         "title": "HX Edit Unbound v0.8.2: Amp+Cab in the block picker",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.8.2",
         "at": "2026-12-09T06:02:55Z"
-      }
+      },
+      "message_id": "1580205031318093926",
+      "sent_at": "2026-12-09T12:50:38Z"
     }
   }
 }
