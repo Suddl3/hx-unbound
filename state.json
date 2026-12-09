@@ -7715,7 +7715,7 @@
       "sent_at": "2026-12-09T00:47:09Z"
     },
     "allansomensi/openhx:pr:15": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "allansomensi/openhx:pr:15",
         "repo": "allansomensi/openhx",
