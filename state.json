@@ -7767,7 +7767,7 @@
       "sent_at": "2026-12-09T12:50:07Z"
     },
     "Suddl3/hx-unbound-floor:pr:66": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:66",
         "repo": "Suddl3/hx-unbound-floor",
@@ -7775,7 +7775,9 @@
         "title": "#66 DSP_OPT: drop the Non-Linear pair (it froze the Floor), and check every jump",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/66",
         "at": "2026-12-09T06:06:57Z"
-      }
+      },
+      "message_id": "1580204917975679037",
+      "sent_at": "2026-12-09T12:50:11Z"
     },
     "wisemandenny/hxtra:pr-opened:325": {
       "status": "queued",
