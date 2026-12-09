@@ -7728,7 +7728,7 @@
       "sent_at": "2026-12-09T00:47:13Z"
     },
     "allansomensi/openhx:release:473873910": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "allansomensi/openhx:release:473873910",
         "repo": "allansomensi/openhx",
@@ -7736,7 +7736,9 @@
         "title": "v0.3.0",
         "url": "https://github.com/allansomensi/openhx/releases/tag/v0.3.0",
         "at": "2026-12-08T14:41:43Z"
-      }
+      },
+      "message_id": "1580022996863557663",
+      "sent_at": "2026-12-09T00:47:18Z"
     },
     "allansomensi/openhx:pr-opened:19": {
       "status": "queued",
