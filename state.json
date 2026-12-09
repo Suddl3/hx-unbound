@@ -7481,7 +7481,7 @@
       "sent_at": "2026-12-08T13:17:53Z"
     },
     "andreidevs/helix-lt-nam:pr-opened:1": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "andreidevs/helix-lt-nam:pr-opened:1",
         "repo": "andreidevs/helix-lt-nam",
@@ -7489,7 +7489,9 @@
         "title": "#1 hx_ctl: support Dual-DSP presets (sec[1][22]) and NAM layers defaults",
         "url": "https://github.com/andreidevs/helix-lt-nam/pull/1",
         "at": "2026-12-09T00:01:51Z"
-      }
+      },
+      "message_id": "1580022664372691076",
+      "sent_at": "2026-12-09T00:45:59Z"
     },
     "wisemandenny/hxtra:pr:315": {
       "status": "queued",
