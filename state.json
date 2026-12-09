@@ -7650,7 +7650,7 @@
       "sent_at": "2026-12-09T00:46:49Z"
     },
     "wisemandenny/hxtra:pr:312": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:312",
         "repo": "wisemandenny/hxtra",
@@ -7658,7 +7658,9 @@
         "title": "#312 More snapshots: a Command Center change reaches the waiting bank, and a save in bank B sends no commands",
         "url": "https://github.com/wisemandenny/hxtra/pull/312",
         "at": "2026-12-08T22:01:11Z"
-      }
+      },
+      "message_id": "1580022892819914903",
+      "sent_at": "2026-12-09T00:46:53Z"
     },
     "wisemandenny/hxtra:pr:316": {
       "status": "queued",
