@@ -7715,7 +7715,7 @@
       "sent_at": "2026-12-09T00:47:09Z"
     },
     "allansomensi/openhx:pr:15": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "allansomensi/openhx:pr:15",
         "repo": "allansomensi/openhx",
@@ -7723,7 +7723,9 @@
         "title": "#15 fix(core): report USB permission errors instead of \"device not found\"",
         "url": "https://github.com/allansomensi/openhx/pull/15",
         "at": "2026-12-08T14:06:59Z"
-      }
+      },
+      "message_id": "1580022979952377937",
+      "sent_at": "2026-12-09T00:47:13Z"
     },
     "allansomensi/openhx:release:473873910": {
       "status": "queued",
