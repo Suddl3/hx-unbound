@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,43 +28,48 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-08T13:17:21Z",
+      "checked_at": "2026-12-09T00:45:32Z",
       "opened_since": "2026-11-17T04:31:07Z"
+    },
+    "Nekoshin00/helix-rack-nam-lite": {
+      "since": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T00:45:32Z",
+      "opened_since": "2026-12-09T00:45:32Z"
     }
   },
   "events": {
@@ -7474,6 +7479,237 @@
       },
       "message_id": "1579849501034811513",
       "sent_at": "2026-12-08T13:17:53Z"
+    },
+    "andreidevs/helix-lt-nam:pr-opened:1": {
+      "status": "queued",
+      "event": {
+        "key": "andreidevs/helix-lt-nam:pr-opened:1",
+        "repo": "andreidevs/helix-lt-nam",
+        "kind": "Pull request opened",
+        "title": "#1 hx_ctl: support Dual-DSP presets (sec[1][22]) and NAM layers defaults",
+        "url": "https://github.com/andreidevs/helix-lt-nam/pull/1",
+        "at": "2026-12-09T00:01:51Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:315": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:315",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#315 Docs: Long press's Command Center check, run on the unit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/315",
+        "at": "2026-12-08T15:43:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:303": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:303",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#303 Phones block: send to the phones only in HP Block mode",
+        "url": "https://github.com/wisemandenny/hxtra/pull/303",
+        "at": "2026-12-08T15:49:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:316": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:316",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#316 CI: firmware tests for #312",
+        "url": "https://github.com/wisemandenny/hxtra/pull/316",
+        "at": "2026-12-08T15:54:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:317": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:317",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#317 CI: firmware tests for #314",
+        "url": "https://github.com/wisemandenny/hxtra/pull/317",
+        "at": "2026-12-08T15:58:24Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:318": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:318",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#318 CI: firmware tests for #311",
+        "url": "https://github.com/wisemandenny/hxtra/pull/318",
+        "at": "2026-12-08T16:21:57Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:319": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:319",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#319 Setlists: eight setlists of 126 presets, with names, a setlist list on the Upper Knob and USB command 0x64",
+        "url": "https://github.com/wisemandenny/hxtra/pull/319",
+        "at": "2026-12-08T18:37:26Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:314": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:314",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#314 Footswitch View: a Command Center command's tile shows its preset number or its name",
+        "url": "https://github.com/wisemandenny/hxtra/pull/314",
+        "at": "2026-12-08T20:20:04Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:317": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:317",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#317 CI: firmware tests for #314",
+        "url": "https://github.com/wisemandenny/hxtra/pull/317",
+        "at": "2026-12-08T20:20:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:311": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:311",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#311 feat: add breathing line thickness and xl usb controls",
+        "url": "https://github.com/wisemandenny/hxtra/pull/311",
+        "at": "2026-12-08T21:11:12Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:318": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:318",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#318 CI: firmware tests for #311",
+        "url": "https://github.com/wisemandenny/hxtra/pull/318",
+        "at": "2026-12-08T21:11:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:322": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:322",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#322 Footswitch View: wait for the panel to leave a buffer before painting it",
+        "url": "https://github.com/wisemandenny/hxtra/pull/322",
+        "at": "2026-12-08T21:42:21Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:322": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:322",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#322 Footswitch View: wait for the panel to leave a buffer before painting it",
+        "url": "https://github.com/wisemandenny/hxtra/pull/322",
+        "at": "2026-12-08T21:49:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:312": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:312",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#312 More snapshots: a Command Center change reaches the waiting bank, and a save in bank B sends no commands",
+        "url": "https://github.com/wisemandenny/hxtra/pull/312",
+        "at": "2026-12-08T22:01:11Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:316": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:316",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#316 CI: firmware tests for #312",
+        "url": "https://github.com/wisemandenny/hxtra/pull/316",
+        "at": "2026-12-08T22:01:13Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:323": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:323",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#323 More Snapshots: bank B snapshots keep their own sound without an edit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/323",
+        "at": "2026-12-08T22:06:28Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:59": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:59",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#59 docs: add an editor contribution guide",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/59",
+        "at": "2026-12-08T15:35:26Z"
+      }
+    },
+    "allansomensi/openhx:pr:13": {
+      "status": "queued",
+      "event": {
+        "key": "allansomensi/openhx:pr:13",
+        "repo": "allansomensi/openhx",
+        "kind": "Merged pull request",
+        "title": "#13 fix(core): take a preset's slot from its array position",
+        "url": "https://github.com/allansomensi/openhx/pull/13",
+        "at": "2026-12-08T13:57:44Z"
+      }
+    },
+    "allansomensi/openhx:pr:15": {
+      "status": "queued",
+      "event": {
+        "key": "allansomensi/openhx:pr:15",
+        "repo": "allansomensi/openhx",
+        "kind": "Merged pull request",
+        "title": "#15 fix(core): report USB permission errors instead of \"device not found\"",
+        "url": "https://github.com/allansomensi/openhx/pull/15",
+        "at": "2026-12-08T14:06:59Z"
+      }
+    },
+    "allansomensi/openhx:release:473873910": {
+      "status": "queued",
+      "event": {
+        "key": "allansomensi/openhx:release:473873910",
+        "repo": "allansomensi/openhx",
+        "kind": "Release",
+        "title": "v0.3.0",
+        "url": "https://github.com/allansomensi/openhx/releases/tag/v0.3.0",
+        "at": "2026-12-08T14:41:43Z"
+      }
+    },
+    "allansomensi/openhx:pr-opened:19": {
+      "status": "queued",
+      "event": {
+        "key": "allansomensi/openhx:pr-opened:19",
+        "repo": "allansomensi/openhx",
+        "kind": "Draft pull request opened",
+        "title": "#19 feat: edit the active preset's blocks",
+        "url": "https://github.com/allansomensi/openhx/pull/19",
+        "at": "2026-12-08T15:55:53Z"
+      }
     }
   }
 }
