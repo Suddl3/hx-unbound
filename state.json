@@ -7624,7 +7624,7 @@
       "sent_at": "2026-12-09T00:46:41Z"
     },
     "wisemandenny/hxtra:pr-opened:322": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:322",
         "repo": "wisemandenny/hxtra",
@@ -7632,7 +7632,9 @@
         "title": "#322 Footswitch View: wait for the panel to leave a buffer before painting it",
         "url": "https://github.com/wisemandenny/hxtra/pull/322",
         "at": "2026-12-08T21:42:21Z"
-      }
+      },
+      "message_id": "1580022860640952341",
+      "sent_at": "2026-12-09T00:46:45Z"
     },
     "wisemandenny/hxtra:pr:322": {
       "status": "queued",
