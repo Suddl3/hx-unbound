@@ -7793,7 +7793,7 @@
       "sent_at": "2026-12-09T12:50:14Z"
     },
     "wisemandenny/hxtra:pr-opened:326": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:326",
         "repo": "wisemandenny/hxtra",
@@ -7801,7 +7801,9 @@
         "title": "#326 Footswitch View: a command's name tile is the icons' grey, not line 1's old colour",
         "url": "https://github.com/wisemandenny/hxtra/pull/326",
         "at": "2026-12-09T10:14:45Z"
-      }
+      },
+      "message_id": "1580204945653899315",
+      "sent_at": "2026-12-09T12:50:17Z"
     },
     "wisemandenny/hxtra:pr-opened:329": {
       "status": "queued",
