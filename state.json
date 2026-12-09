@@ -7559,7 +7559,7 @@
       "sent_at": "2026-12-09T00:46:20Z"
     },
     "wisemandenny/hxtra:pr-opened:319": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:319",
         "repo": "wisemandenny/hxtra",
@@ -7567,7 +7567,9 @@
         "title": "#319 Setlists: eight setlists of 126 presets, with names, a setlist list on the Upper Knob and USB command 0x64",
         "url": "https://github.com/wisemandenny/hxtra/pull/319",
         "at": "2026-12-08T18:37:26Z"
-      }
+      },
+      "message_id": "1580022773953331373",
+      "sent_at": "2026-12-09T00:46:24Z"
     },
     "wisemandenny/hxtra:pr:314": {
       "status": "queued",
