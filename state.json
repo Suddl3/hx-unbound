@@ -7702,7 +7702,7 @@
       "sent_at": "2026-12-09T00:47:05Z"
     },
     "allansomensi/openhx:pr:13": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "allansomensi/openhx:pr:13",
         "repo": "allansomensi/openhx",
@@ -7710,7 +7710,9 @@
         "title": "#13 fix(core): take a preset's slot from its array position",
         "url": "https://github.com/allansomensi/openhx/pull/13",
         "at": "2026-12-08T13:57:44Z"
-      }
+      },
+      "message_id": "1580022962638164114",
+      "sent_at": "2026-12-09T00:47:09Z"
     },
     "allansomensi/openhx:pr:15": {
       "status": "queued",
