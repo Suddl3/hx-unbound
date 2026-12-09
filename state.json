@@ -7572,7 +7572,7 @@
       "sent_at": "2026-12-09T00:46:24Z"
     },
     "wisemandenny/hxtra:pr:314": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:314",
         "repo": "wisemandenny/hxtra",
@@ -7580,7 +7580,9 @@
         "title": "#314 Footswitch View: a Command Center command's tile shows its preset number or its name",
         "url": "https://github.com/wisemandenny/hxtra/pull/314",
         "at": "2026-12-08T20:20:04Z"
-      }
+      },
+      "message_id": "1580022789937828008",
+      "sent_at": "2026-12-09T00:46:28Z"
     },
     "wisemandenny/hxtra:pr:317": {
       "status": "queued",
