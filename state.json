@@ -7676,7 +7676,7 @@
       "sent_at": "2026-12-09T00:46:57Z"
     },
     "wisemandenny/hxtra:pr-opened:323": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:323",
         "repo": "wisemandenny/hxtra",
@@ -7684,7 +7684,9 @@
         "title": "#323 More Snapshots: bank B snapshots keep their own sound without an edit",
         "url": "https://github.com/wisemandenny/hxtra/pull/323",
         "at": "2026-12-08T22:06:28Z"
-      }
+      },
+      "message_id": "1580022926265290836",
+      "sent_at": "2026-12-09T00:47:01Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:59": {
       "status": "queued",
