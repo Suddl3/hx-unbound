@@ -7689,7 +7689,7 @@
       "sent_at": "2026-12-09T00:47:01Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:59": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:59",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7697,7 +7697,9 @@
         "title": "#59 docs: add an editor contribution guide",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/59",
         "at": "2026-12-08T15:35:26Z"
-      }
+      },
+      "message_id": "1580022945345183795",
+      "sent_at": "2026-12-09T00:47:05Z"
     },
     "allansomensi/openhx:pr:13": {
       "status": "queued",
