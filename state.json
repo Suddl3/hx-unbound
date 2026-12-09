@@ -7845,7 +7845,7 @@
       "sent_at": "2026-12-09T12:50:28Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:61": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:61",
         "repo": "Suddl3/hx-edit-unbound",
@@ -7853,7 +7853,9 @@
         "title": "#61 Docs: v0.8.2 in What's new",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/61",
         "at": "2026-12-09T06:00:29Z"
-      }
+      },
+      "message_id": "1580205003711451217",
+      "sent_at": "2026-12-09T12:50:31Z"
     },
     "Suddl3/hx-edit-unbound:pr:61": {
       "status": "queued",
