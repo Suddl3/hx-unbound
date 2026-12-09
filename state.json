@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-09T00:45:32Z",
+      "checked_at": "2026-12-09T12:49:49Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -7752,6 +7752,116 @@
       },
       "message_id": "1580023014718972016",
       "sent_at": "2026-12-09T00:47:22Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:66": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:66",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#66 DSP_OPT: drop the Non-Linear pair (it froze the Floor), and check every jump",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/66",
+        "at": "2026-12-09T03:38:21Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:66": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:66",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#66 DSP_OPT: drop the Non-Linear pair (it froze the Floor), and check every jump",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/66",
+        "at": "2026-12-09T06:06:57Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:325": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:325",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#325 Set edit buffer: keep snapshots 4\u20136 unless the buffer carries key 0x64",
+        "url": "https://github.com/wisemandenny/hxtra/pull/325",
+        "at": "2026-12-09T07:19:28Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:326": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:326",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#326 Footswitch View: a command's name tile is the icons' grey, not line 1's old colour",
+        "url": "https://github.com/wisemandenny/hxtra/pull/326",
+        "at": "2026-12-09T10:14:45Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:329": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:329",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#329 More snapshots: a preset saved in 4\u20136 opens there",
+        "url": "https://github.com/wisemandenny/hxtra/pull/329",
+        "at": "2026-12-09T10:44:28Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:60": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:60",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#60 Picker: Amp+Cab category, picks add the amp with its cab",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/60",
+        "at": "2026-12-09T05:57:08Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:60": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:60",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#60 Picker: Amp+Cab category, picks add the amp with its cab",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/60",
+        "at": "2026-12-09T06:00:01Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:61": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:61",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#61 Docs: v0.8.2 in What's new",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/61",
+        "at": "2026-12-09T06:00:29Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:61": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:61",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#61 Docs: v0.8.2 in What's new",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/61",
+        "at": "2026-12-09T06:02:43Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:release:474749246": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:release:474749246",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Release",
+        "title": "HX Edit Unbound v0.8.2: Amp+Cab in the block picker",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.8.2",
+        "at": "2026-12-09T06:02:55Z"
+      }
     }
   }
 }
