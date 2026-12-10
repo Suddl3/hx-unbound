@@ -7936,7 +7936,7 @@
       "sent_at": "2026-12-10T04:12:35Z"
     },
     "wisemandenny/hxtra:pr-opened:334": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:334",
         "repo": "wisemandenny/hxtra",
@@ -7944,7 +7944,9 @@
         "title": "#334 CI: firmware tests for #326",
         "url": "https://github.com/wisemandenny/hxtra/pull/334",
         "at": "2026-12-09T22:59:05Z"
-      }
+      },
+      "message_id": "1580437066657824799",
+      "sent_at": "2026-12-10T04:12:39Z"
     },
     "wisemandenny/hxtra:pr-opened:335": {
       "status": "queued",
