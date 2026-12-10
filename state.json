@@ -8001,7 +8001,7 @@
       "sent_at": "2026-12-10T19:45:38Z"
     },
     "wisemandenny/hxtra:pr-opened:338": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:338",
         "repo": "wisemandenny/hxtra",
@@ -8009,7 +8009,9 @@
         "title": "#338 feat: add breathing line view selection and fix GR overlap",
         "url": "https://github.com/wisemandenny/hxtra/pull/338",
         "at": "2026-12-10T05:43:46Z"
-      }
+      },
+      "message_id": "1580671874348613707",
+      "sent_at": "2026-12-10T19:45:42Z"
     },
     "wisemandenny/hxtra:pr-opened:339": {
       "status": "queued",
