@@ -8014,7 +8014,7 @@
       "sent_at": "2026-12-10T19:45:42Z"
     },
     "wisemandenny/hxtra:pr-opened:339": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:339",
         "repo": "wisemandenny/hxtra",
@@ -8022,7 +8022,9 @@
         "title": "#339 WIP - Stomp banks: more stomp switches in Stomp mode, FS1\u2013FS5's taps and holds on a bank's virtual footswitches",
         "url": "https://github.com/wisemandenny/hxtra/pull/339",
         "at": "2026-12-10T07:36:37Z"
-      }
+      },
+      "message_id": "1580671891381686293",
+      "sent_at": "2026-12-10T19:45:46Z"
     },
     "wisemandenny/hxtra:pr-opened:343": {
       "status": "queued",
