@@ -8040,7 +8040,7 @@
       "sent_at": "2026-12-10T19:45:51Z"
     },
     "wisemandenny/hxtra:pr-opened:344": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:344",
         "repo": "wisemandenny/hxtra",
@@ -8048,7 +8048,9 @@
         "title": "#344 build_info: editor command 0x50, what this build has",
         "url": "https://github.com/wisemandenny/hxtra/pull/344",
         "at": "2026-12-10T14:21:21Z"
-      }
+      },
+      "message_id": "1580671928048287919",
+      "sent_at": "2026-12-10T19:45:55Z"
     },
     "wisemandenny/hxtra:pr-opened:345": {
       "status": "queued",
