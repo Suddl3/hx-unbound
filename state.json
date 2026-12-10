@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-09T12:49:49Z",
+      "checked_at": "2026-12-10T04:11:54Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -7882,6 +7882,94 @@
       },
       "message_id": "1580205031318093926",
       "sent_at": "2026-12-09T12:50:38Z"
+    },
+    "wisemandenny/hxtra:pr-opened:331": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:331",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#331 MIDI block: send again after every load, the same preset's too",
+        "url": "https://github.com/wisemandenny/hxtra/pull/331",
+        "at": "2026-12-09T22:24:22Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:323": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:323",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#323 More Snapshots: bank B snapshots keep their own sound without an edit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/323",
+        "at": "2026-12-09T22:48:43Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:332": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:332",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#332 CI: firmware tests for #270",
+        "url": "https://github.com/wisemandenny/hxtra/pull/332",
+        "at": "2026-12-09T22:55:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:333": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:333",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#333 CI: firmware tests for #273",
+        "url": "https://github.com/wisemandenny/hxtra/pull/333",
+        "at": "2026-12-09T22:55:17Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:334": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:334",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#334 CI: firmware tests for #326",
+        "url": "https://github.com/wisemandenny/hxtra/pull/334",
+        "at": "2026-12-09T22:59:05Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:335": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:335",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#335 CI: firmware tests for #331",
+        "url": "https://github.com/wisemandenny/hxtra/pull/335",
+        "at": "2026-12-09T22:59:07Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:336": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:336",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#336 Widen the virtual setting IDs to 0xcc..0xff",
+        "url": "https://github.com/wisemandenny/hxtra/pull/336",
+        "at": "2026-12-10T01:22:16Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:337": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:337",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#337 Docs: the Command Center on virtual footswitches, in 4\u20136, with Preset LED Color and EXP Display; #312's nits",
+        "url": "https://github.com/wisemandenny/hxtra/pull/337",
+        "at": "2026-12-10T03:11:38Z"
+      }
     }
   }
 }
