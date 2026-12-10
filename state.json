@@ -8079,7 +8079,7 @@
       "sent_at": "2026-12-10T19:46:03Z"
     },
     "wisemandenny/hxtra:pr-opened:348": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:348",
         "repo": "wisemandenny/hxtra",
@@ -8087,7 +8087,9 @@
         "title": "#348 Save Fix: a preset saved from HX Edit no longer comes back one byte short",
         "url": "https://github.com/wisemandenny/hxtra/pull/348",
         "at": "2026-12-10T19:42:39Z"
-      }
+      },
+      "message_id": "1580671984285786226",
+      "sent_at": "2026-12-10T19:46:08Z"
     }
   }
 }
