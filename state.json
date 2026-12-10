@@ -7975,7 +7975,7 @@
       "sent_at": "2026-12-10T04:12:49Z"
     },
     "wisemandenny/hxtra:pr-opened:337": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:337",
         "repo": "wisemandenny/hxtra",
@@ -7983,7 +7983,9 @@
         "title": "#337 Docs: the Command Center on virtual footswitches, in 4\u20136, with Preset LED Color and EXP Display; #312's nits",
         "url": "https://github.com/wisemandenny/hxtra/pull/337",
         "at": "2026-12-10T03:11:38Z"
-      }
+      },
+      "message_id": "1580437125898436670",
+      "sent_at": "2026-12-10T04:12:54Z"
     }
   }
 }
