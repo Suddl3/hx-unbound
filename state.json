@@ -8287,7 +8287,7 @@
       "sent_at": "2026-12-12T04:15:53Z"
     },
     "crmne/tonepush:pr-opened:133": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:133",
         "repo": "crmne/tonepush",
@@ -8295,7 +8295,9 @@
         "title": "#133 Route an HX Stomp's input by the three names and numbers its own menu has",
         "url": "https://github.com/crmne/tonepush/pull/133",
         "at": "2026-12-12T00:11:59Z"
-      }
+      },
+      "message_id": "1581162665160478771",
+      "sent_at": "2026-12-12T04:15:56Z"
     }
   }
 }
