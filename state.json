@@ -8235,7 +8235,7 @@
       "sent_at": "2026-12-12T04:15:40Z"
     },
     "wisemandenny/hxtra:pr-opened:356": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:356",
         "repo": "wisemandenny/hxtra",
@@ -8243,7 +8243,9 @@
         "title": "#356 BPM Display: Dot Position without Both",
         "url": "https://github.com/wisemandenny/hxtra/pull/356",
         "at": "2026-12-11T18:16:19Z"
-      }
+      },
+      "message_id": "1581162612916490342",
+      "sent_at": "2026-12-12T04:15:44Z"
     },
     "wisemandenny/hxtra:pr:348": {
       "status": "queued",
