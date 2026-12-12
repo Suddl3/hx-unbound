@@ -8170,7 +8170,7 @@
       "sent_at": "2026-12-12T04:15:22Z"
     },
     "wisemandenny/hxtra:pr:296": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:296",
         "repo": "wisemandenny/hxtra",
@@ -8178,7 +8178,9 @@
         "title": "#296 Footswitch View: the breathing line, BPM display, EXP display and GR meter ask for no paints while the screen shows",
         "url": "https://github.com/wisemandenny/hxtra/pull/296",
         "at": "2026-12-11T15:18:36Z"
-      }
+      },
+      "message_id": "1581162539180490839",
+      "sent_at": "2026-12-12T04:15:26Z"
     },
     "wisemandenny/hxtra:pr:300": {
       "status": "queued",
