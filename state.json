@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-12T04:14:49Z",
+      "checked_at": "2026-12-12T19:48:08Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -8298,6 +8298,94 @@
       },
       "message_id": "1581162665160478771",
       "sent_at": "2026-12-12T04:15:56Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:70": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:70",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#70 docs: update the editor pairing guide",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/70",
+        "at": "2026-12-12T15:25:53Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:358": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:358",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#358 Docs: More Snapshots Hold keeps the footswitches on MIDI bank changes; FS pairs verified",
+        "url": "https://github.com/wisemandenny/hxtra/pull/358",
+        "at": "2026-12-12T18:23:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:358": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:358",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#358 Docs: More Snapshots Hold keeps the footswitches on MIDI bank changes; FS pairs verified",
+        "url": "https://github.com/wisemandenny/hxtra/pull/358",
+        "at": "2026-12-12T18:29:09Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:359": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:359",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#359 CI: firmware tests for #331",
+        "url": "https://github.com/wisemandenny/hxtra/pull/359",
+        "at": "2026-12-12T19:40:30Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:331": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:331",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#331 MIDI block: send again after every load, the same preset's too",
+        "url": "https://github.com/wisemandenny/hxtra/pull/331",
+        "at": "2026-12-12T19:47:28Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:359": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:359",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#359 CI: firmware tests for #331",
+        "url": "https://github.com/wisemandenny/hxtra/pull/359",
+        "at": "2026-12-12T19:47:30Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:62": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:62",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#62 Platform seams: HX Edit's native calls behind a Windows adapter (groundwork for macOS)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/62",
+        "at": "2026-12-12T08:02:22Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:63": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:63",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#63 HX Edit Unbound on macOS (Apple Silicon)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/63",
+        "at": "2026-12-12T08:28:14Z"
+      }
     }
   }
 }
