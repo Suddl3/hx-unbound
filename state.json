@@ -8222,7 +8222,7 @@
       "sent_at": "2026-12-12T04:15:36Z"
     },
     "wisemandenny/hxtra:pr-opened:355": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:355",
         "repo": "wisemandenny/hxtra",
