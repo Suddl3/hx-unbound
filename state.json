@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-11T10:17:43Z",
+      "checked_at": "2026-12-12T04:14:49Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -8103,6 +8103,171 @@
       },
       "message_id": "1580891401049219174",
       "sent_at": "2026-12-11T10:18:01Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:69": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:69",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#69 Run Floor script checks in CI",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/69",
+        "at": "2026-12-11T19:35:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:352": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:352",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#352 GR meter from the compressors' own gain events, a bar for each compressor",
+        "url": "https://github.com/wisemandenny/hxtra/pull/352",
+        "at": "2026-12-11T11:16:56Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:326": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:326",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#326 Footswitch View: a command's name tile is the icons' grey, not line 1's old colour",
+        "url": "https://github.com/wisemandenny/hxtra/pull/326",
+        "at": "2026-12-11T15:11:15Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:334": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:334",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#334 CI: firmware tests for #326",
+        "url": "https://github.com/wisemandenny/hxtra/pull/334",
+        "at": "2026-12-11T15:11:17Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:350": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:350",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#350 hx_ctl.py presets: number the librarian list by position (fixes #239)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/350",
+        "at": "2026-12-11T15:14:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:296": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:296",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#296 Footswitch View: the breathing line, BPM display, EXP display and GR meter ask for no paints while the screen shows",
+        "url": "https://github.com/wisemandenny/hxtra/pull/296",
+        "at": "2026-12-11T15:18:36Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:300": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:300",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#300 CI: firmware tests for #296",
+        "url": "https://github.com/wisemandenny/hxtra/pull/300",
+        "at": "2026-12-11T15:18:40Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:353": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:353",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#353 CI: firmware tests for #343",
+        "url": "https://github.com/wisemandenny/hxtra/pull/353",
+        "at": "2026-12-11T15:31:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:354": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:354",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#354 CI: firmware tests for #319",
+        "url": "https://github.com/wisemandenny/hxtra/pull/354",
+        "at": "2026-12-11T15:32:36Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:355": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:355",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#355 CI: firmware tests for #348",
+        "url": "https://github.com/wisemandenny/hxtra/pull/355",
+        "at": "2026-12-11T18:10:09Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:356": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:356",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#356 BPM Display: Dot Position without Both",
+        "url": "https://github.com/wisemandenny/hxtra/pull/356",
+        "at": "2026-12-11T18:16:19Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:348": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:348",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#348 Save Fix: a preset saved from HX Edit no longer comes back one byte short",
+        "url": "https://github.com/wisemandenny/hxtra/pull/348",
+        "at": "2026-12-11T18:18:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:355": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:355",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#355 CI: firmware tests for #348",
+        "url": "https://github.com/wisemandenny/hxtra/pull/355",
+        "at": "2026-12-11T18:18:08Z"
+      }
+    },
+    "crmne/tonepush:pr-opened:132": {
+      "status": "queued",
+      "event": {
+        "key": "crmne/tonepush:pr-opened:132",
+        "repo": "crmne/tonepush",
+        "kind": "Pull request opened",
+        "title": "#132 Move blocks, the split and the Mixer with the requests HX Edit sends",
+        "url": "https://github.com/crmne/tonepush/pull/132",
+        "at": "2026-12-12T00:11:53Z"
+      }
+    },
+    "crmne/tonepush:pr-opened:133": {
+      "status": "queued",
+      "event": {
+        "key": "crmne/tonepush:pr-opened:133",
+        "repo": "crmne/tonepush",
+        "kind": "Pull request opened",
+        "title": "#133 Route an HX Stomp's input by the three names and numbers its own menu has",
+        "url": "https://github.com/crmne/tonepush/pull/133",
+        "at": "2026-12-12T00:11:59Z"
+      }
     }
   }
 }
