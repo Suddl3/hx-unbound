@@ -8118,7 +8118,7 @@
       "sent_at": "2026-12-12T04:15:09Z"
     },
     "wisemandenny/hxtra:pr-opened:352": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:352",
         "repo": "wisemandenny/hxtra",
@@ -8126,7 +8126,9 @@
         "title": "#352 GR meter from the compressors' own gain events, a bar for each compressor",
         "url": "https://github.com/wisemandenny/hxtra/pull/352",
         "at": "2026-12-11T11:16:56Z"
-      }
+      },
+      "message_id": "1581162483337404448",
+      "sent_at": "2026-12-12T04:15:12Z"
     },
     "wisemandenny/hxtra:pr:326": {
       "status": "queued",
