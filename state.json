@@ -8157,7 +8157,7 @@
       "sent_at": "2026-12-12T04:15:19Z"
     },
     "wisemandenny/hxtra:pr:350": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:350",
         "repo": "wisemandenny/hxtra",
@@ -8165,7 +8165,9 @@
         "title": "#350 hx_ctl.py presets: number the librarian list by position (fixes #239)",
         "url": "https://github.com/wisemandenny/hxtra/pull/350",
         "at": "2026-12-11T15:14:02Z"
-      }
+      },
+      "message_id": "1581162524882247731",
+      "sent_at": "2026-12-12T04:15:22Z"
     },
     "wisemandenny/hxtra:pr:296": {
       "status": "queued",
