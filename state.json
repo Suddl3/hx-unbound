@@ -8495,7 +8495,7 @@
       "sent_at": "2026-12-13T08:38:41Z"
     },
     "wisemandenny/hxtra:pr-opened:364": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:364",
         "repo": "wisemandenny/hxtra",
@@ -8503,7 +8503,9 @@
         "title": "#364 More snapshots: a save in 4\u20136 writes the footswitch rings of 1\u20133's blocks",
         "url": "https://github.com/wisemandenny/hxtra/pull/364",
         "at": "2026-12-13T08:29:03Z"
-      }
+      },
+      "message_id": "1581591197741355079",
+      "sent_at": "2026-12-13T08:38:46Z"
     }
   }
 }
