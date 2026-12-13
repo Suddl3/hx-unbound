@@ -8352,7 +8352,7 @@
       "sent_at": "2026-12-13T08:37:52Z"
     },
     "wisemandenny/hxtra:pr:331": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:331",
         "repo": "wisemandenny/hxtra",
@@ -8360,7 +8360,9 @@
         "title": "#331 MIDI block: send again after every load, the same preset's too",
         "url": "https://github.com/wisemandenny/hxtra/pull/331",
         "at": "2026-12-12T19:47:28Z"
-      }
+      },
+      "message_id": "1581590993604706305",
+      "sent_at": "2026-12-13T08:37:57Z"
     },
     "wisemandenny/hxtra:pr:359": {
       "status": "queued",
