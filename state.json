@@ -8404,7 +8404,7 @@
       "sent_at": "2026-12-13T08:38:09Z"
     },
     "wisemandenny/hxtra:pr:329": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:329",
         "repo": "wisemandenny/hxtra",
@@ -8412,7 +8412,9 @@
         "title": "#329 More snapshots: a preset saved in 4\u20136 opens there",
         "url": "https://github.com/wisemandenny/hxtra/pull/329",
         "at": "2026-12-12T19:57:51Z"
-      }
+      },
+      "message_id": "1581591062319734905",
+      "sent_at": "2026-12-13T08:38:13Z"
     },
     "wisemandenny/hxtra:pr:345": {
       "status": "queued",
