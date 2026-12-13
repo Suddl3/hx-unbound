@@ -8456,7 +8456,7 @@
       "sent_at": "2026-12-13T08:38:27Z"
     },
     "wisemandenny/hxtra:pr:360": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr:360",
         "repo": "wisemandenny/hxtra",
