@@ -8326,7 +8326,7 @@
       "sent_at": "2026-12-12T19:48:32Z"
     },
     "wisemandenny/hxtra:pr:358": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:358",
         "repo": "wisemandenny/hxtra",
@@ -8334,7 +8334,9 @@
         "title": "#358 Docs: More Snapshots Hold keeps the footswitches on MIDI bank changes; FS pairs verified",
         "url": "https://github.com/wisemandenny/hxtra/pull/358",
         "at": "2026-12-12T18:29:09Z"
-      }
+      },
+      "message_id": "1581590953238462628",
+      "sent_at": "2026-12-13T08:37:48Z"
     },
     "wisemandenny/hxtra:pr-opened:359": {
       "status": "queued",
