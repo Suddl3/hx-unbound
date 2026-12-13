@@ -8378,7 +8378,7 @@
       "sent_at": "2026-12-13T08:38:00Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:62": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:62",
         "repo": "Suddl3/hx-edit-unbound",
@@ -8386,7 +8386,9 @@
         "title": "#62 Platform seams: HX Edit's native calls behind a Windows adapter (groundwork for macOS)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/62",
         "at": "2026-12-12T08:02:22Z"
-      }
+      },
+      "message_id": "1581591026639052921",
+      "sent_at": "2026-12-13T08:38:05Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:63": {
       "status": "queued",
