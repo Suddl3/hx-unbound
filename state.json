@@ -8391,7 +8391,7 @@
       "sent_at": "2026-12-13T08:38:05Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:63": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:63",
         "repo": "Suddl3/hx-edit-unbound",
@@ -8399,7 +8399,9 @@
         "title": "#63 HX Edit Unbound on macOS (Apple Silicon)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/63",
         "at": "2026-12-12T08:28:14Z"
-      }
+      },
+      "message_id": "1581591042728263681",
+      "sent_at": "2026-12-13T08:38:09Z"
     },
     "wisemandenny/hxtra:pr:329": {
       "status": "queued",
