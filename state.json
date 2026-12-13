@@ -8443,7 +8443,7 @@
       "sent_at": "2026-12-13T08:38:20Z"
     },
     "wisemandenny/hxtra:pr:337": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr:337",
         "repo": "wisemandenny/hxtra",
