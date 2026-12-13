@@ -8430,7 +8430,7 @@
       "sent_at": "2026-12-13T08:38:17Z"
     },
     "wisemandenny/hxtra:pr-opened:360": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:360",
         "repo": "wisemandenny/hxtra",
