@@ -8586,7 +8586,7 @@
       "sent_at": "2026-12-14T15:42:58Z"
     },
     "Suddl3/hx-unbound-floor:pr:73": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:73",
         "repo": "Suddl3/hx-unbound-floor",
@@ -8594,7 +8594,9 @@
         "title": "#73 Live look (preview): bridge port and per-block looks behind one builder toggle",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/73",
         "at": "2026-12-14T05:32:59Z"
-      }
+      },
+      "message_id": "1582060352760320001",
+      "sent_at": "2026-12-14T15:43:01Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:74": {
       "status": "queued",
