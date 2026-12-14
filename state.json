@@ -8677,7 +8677,7 @@
       "sent_at": "2026-12-14T15:43:22Z"
     },
     "crmne/tonepush:pr-opened:135": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "crmne/tonepush:pr-opened:135",
         "repo": "crmne/tonepush",
