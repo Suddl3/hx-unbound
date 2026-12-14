@@ -8547,7 +8547,7 @@
       "sent_at": "2026-12-14T00:59:52Z"
     },
     "wisemandenny/hxtra:pr-opened:365": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:365",
         "repo": "wisemandenny/hxtra",
@@ -8555,7 +8555,9 @@
         "title": "#365 WIP - Tap Fine Tune: after a tap, FS1 and FS2 step the tempo to whole BPMs",
         "url": "https://github.com/wisemandenny/hxtra/pull/365",
         "at": "2026-12-13T13:01:58Z"
-      }
+      },
+      "message_id": "1581838119030759465",
+      "sent_at": "2026-12-14T00:59:57Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:65": {
       "status": "queued",
