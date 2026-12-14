@@ -8521,7 +8521,7 @@
       "sent_at": "2026-12-14T00:59:45Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:72": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:72",
         "repo": "Suddl3/hx-unbound-floor",
@@ -8529,7 +8529,9 @@
         "title": "#72 Builder: rebuild the reference MD5s, and fail tests when they go stale",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/72",
         "at": "2026-12-13T23:12:07Z"
-      }
+      },
+      "message_id": "1581838085350494349",
+      "sent_at": "2026-12-14T00:59:49Z"
     },
     "Suddl3/hx-unbound-floor:pr:72": {
       "status": "queued",
