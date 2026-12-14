@@ -8677,7 +8677,7 @@
       "sent_at": "2026-12-14T15:43:22Z"
     },
     "crmne/tonepush:pr-opened:135": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:135",
         "repo": "crmne/tonepush",
@@ -8685,7 +8685,9 @@
         "title": "#135 Update fastframe to v0.20.0",
         "url": "https://github.com/crmne/tonepush/pull/135",
         "at": "2026-12-14T02:43:53Z"
-      }
+      },
+      "message_id": "1582060457261269076",
+      "sent_at": "2026-12-14T15:43:26Z"
     },
     "crmne/tonepush:pr-opened:136": {
       "status": "queued",
