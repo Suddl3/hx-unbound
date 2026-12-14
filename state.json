@@ -8599,7 +8599,7 @@
       "sent_at": "2026-12-14T15:43:01Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:74": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:74",
         "repo": "Suddl3/hx-unbound-floor",
@@ -8607,7 +8607,9 @@
         "title": "#74 Live look tools: link bridge, live looks and per-block looks for the Floor tools",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/74",
         "at": "2026-12-14T05:33:21Z"
-      }
+      },
+      "message_id": "1582060366534549545",
+      "sent_at": "2026-12-14T15:43:04Z"
     },
     "Suddl3/hx-unbound-floor:pr:74": {
       "status": "queued",
