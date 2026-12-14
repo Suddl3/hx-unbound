@@ -8560,7 +8560,7 @@
       "sent_at": "2026-12-14T00:59:57Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:65": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:65",
         "repo": "Suddl3/hx-edit-unbound",
@@ -8568,7 +8568,9 @@
         "title": "#65 NAM store support: captures in the Floor's NAM store, and the NAM A2 Full",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/65",
         "at": "2026-12-13T20:50:12Z"
-      }
+      },
+      "message_id": "1581838137930293440",
+      "sent_at": "2026-12-14T01:00:01Z"
     }
   }
 }
