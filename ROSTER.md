@@ -12,6 +12,9 @@ Being on this list means you are happy to be asked. It does not oblige you to an
 |---|---|---|---|---|---|
 | [Suddl3](https://github.com/Suddl3) | Helix Floor | HX Unbound Floor test builds | both | | Maintainer |
 | [savedadodo](https://github.com/savedadodo) | Helix Floor | HX Unbound Floor test builds | both | | Maintainer |
+| [Jester27](https://github.com/Jester27) | Helix LT | helix-lt-nam (first release) | test | macOS (Intel) | |
+| [cjhines7](https://github.com/cjhines7) | Helix LT | helix-lt-nam, four NAM blocks (2026-11-12) | both | Windows 10 and 11 | |
+| [ardanazeduardo-dotcom](https://github.com/ardanazeduardo-dotcom) | Helix LT | helix-lt-nam (NAM A2 Lite) | test | | Uses HX Edit Unbound with it |
 | *example-handle* | *Helix LT* | *stock 3.80.0* | *test* | *Windows 11* | *Example row: replace it with your own* |
 
 Units we are looking for, with what exists for each today:
@@ -19,7 +22,7 @@ Units we are looking for, with what exists for each today:
 | Unit | NAM firmware that exists | People listed |
 |---|---|---|
 | Helix Floor | [HX Unbound Floor](https://github.com/Suddl3/hx-unbound-floor), [helix-floor-nam-lite](https://github.com/savedadodo/helix-floor-nam-lite/tree/helix-floor) | 2 |
-| Helix LT | [helix-lt-nam](https://github.com/andreidevs/helix-lt-nam) | 0 |
+| Helix LT | [helix-lt-nam](https://github.com/andreidevs/helix-lt-nam) | 3 |
 | Helix Rack | [helix-rack-nam-lite](https://github.com/Nekoshin00/helix-rack-nam-lite) | 0 |
 | HX Stomp | [hx-stomp-nam-lite](https://github.com/nocaseguy/hx-stomp-nam-lite), [HXtra](https://github.com/wisemandenny/hxtra) | 0 |
 | HX Stomp XL | [hx-stomp-nam-lite](https://github.com/nocaseguy/hx-stomp-nam-lite) | 0 |
