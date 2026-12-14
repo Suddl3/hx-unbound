@@ -8690,7 +8690,7 @@
       "sent_at": "2026-12-14T15:43:26Z"
     },
     "crmne/tonepush:pr-opened:136": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:136",
         "repo": "crmne/tonepush",
@@ -8698,7 +8698,9 @@
         "title": "#136 Update weekly dependency updates",
         "url": "https://github.com/crmne/tonepush/pull/136",
         "at": "2026-12-14T02:44:12Z"
-      }
+      },
+      "message_id": "1582060474403528786",
+      "sent_at": "2026-12-14T15:43:30Z"
     }
   }
 }
