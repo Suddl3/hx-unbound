@@ -8625,7 +8625,7 @@
       "sent_at": "2026-12-14T15:43:08Z"
     },
     "scottlynn73/hx-effects-nam-lite:pr:6": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "scottlynn73/hx-effects-nam-lite:pr:6",
         "repo": "scottlynn73/hx-effects-nam-lite",
@@ -8633,7 +8633,9 @@
         "title": "#6 Preset builder live editing",
         "url": "https://github.com/scottlynn73/hx-effects-nam-lite/pull/6",
         "at": "2026-12-14T15:20:20Z"
-      }
+      },
+      "message_id": "1582060396032958467",
+      "sent_at": "2026-12-14T15:43:11Z"
     },
     "scottlynn73/hx-effects-nam-lite:release:481862457": {
       "status": "queued",
