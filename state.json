@@ -9132,7 +9132,7 @@
       "sent_at": "2026-12-15T12:45:01Z"
     },
     "wisemandenny/hxtra:pr:375": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:375",
         "repo": "wisemandenny/hxtra",
@@ -9140,7 +9140,9 @@
         "title": "#375 More Snapshots: a save in bank A brings the waiting bank in step (HX Stomp and HX Stomp XL)",
         "url": "https://github.com/wisemandenny/hxtra/pull/375",
         "at": "2026-12-15T01:31:46Z"
-      }
+      },
+      "message_id": "1582377959598325932",
+      "sent_at": "2026-12-15T12:45:04Z"
     },
     "wisemandenny/hxtra:pr-opened:380": {
       "status": "queued",
