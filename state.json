@@ -8742,7 +8742,7 @@
       "sent_at": "2026-12-15T12:43:14Z"
     },
     "wisemandenny/hxtra:pr-opened:369": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:369",
         "repo": "wisemandenny/hxtra",
@@ -8750,7 +8750,9 @@
         "title": "#369 WIP - More snapshots: FlexBnk> in Snapshot mode steps the snapshot banks (on #252 and #339)",
         "url": "https://github.com/wisemandenny/hxtra/pull/369",
         "at": "2026-12-14T16:29:55Z"
-      }
+      },
+      "message_id": "1582377510170132491",
+      "sent_at": "2026-12-15T12:43:18Z"
     },
     "wisemandenny/hxtra:pr-opened:370": {
       "status": "queued",
