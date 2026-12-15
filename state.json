@@ -9184,7 +9184,7 @@
       "sent_at": "2026-12-15T12:45:14Z"
     },
     "wisemandenny/hxtra:pr-opened:383": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:383",
         "repo": "wisemandenny/hxtra",
@@ -9192,7 +9192,9 @@
         "title": "#383 EXP display: keep the value MIDI CC 1 and 2 set until the next preset load",
         "url": "https://github.com/wisemandenny/hxtra/pull/383",
         "at": "2026-12-15T11:37:05Z"
-      }
+      },
+      "message_id": "1582378015458066484",
+      "sent_at": "2026-12-15T12:45:18Z"
     },
     "Suddl3/hx-edit-unbound:release:482197933": {
       "status": "queued",
