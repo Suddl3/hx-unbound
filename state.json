@@ -8833,7 +8833,7 @@
       "sent_at": "2026-12-15T12:43:38Z"
     },
     "wisemandenny/hxtra:pr-opened:374": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:374",
         "repo": "wisemandenny/hxtra",
@@ -8841,7 +8841,9 @@
         "title": "#374 CI: fetch the HX Stomp XL stock file so the XL firmware tests run",
         "url": "https://github.com/wisemandenny/hxtra/pull/374",
         "at": "2026-12-14T17:22:03Z"
-      }
+      },
+      "message_id": "1582377614411047046",
+      "sent_at": "2026-12-15T12:43:42Z"
     },
     "wisemandenny/hxtra:pr-opened:375": {
       "status": "queued",
