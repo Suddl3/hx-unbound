@@ -9197,7 +9197,7 @@
       "sent_at": "2026-12-15T12:45:18Z"
     },
     "Suddl3/hx-edit-unbound:release:482197933": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:482197933",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9205,7 +9205,9 @@
         "title": "Link bridge file: WinUSB.dll for the live look (2026-12-07 build)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/link-bridge-2026-12-07",
         "at": "2026-12-14T19:41:39Z"
-      }
+      },
+      "message_id": "1582378032104996926",
+      "sent_at": "2026-12-15T12:45:22Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:67": {
       "status": "queued",
