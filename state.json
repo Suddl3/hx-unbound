@@ -8807,7 +8807,7 @@
       "sent_at": "2026-12-15T12:43:32Z"
     },
     "wisemandenny/hxtra:pr:370": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:370",
         "repo": "wisemandenny/hxtra",
@@ -8815,7 +8815,9 @@
         "title": "#370 HX Stomp XL: steady snapshot tiles, no flips on snapshot recalls, FS7/FS8 Hold (#272)",
         "url": "https://github.com/wisemandenny/hxtra/pull/370",
         "at": "2026-12-14T17:07:40Z"
-      }
+      },
+      "message_id": "1582377585529327626",
+      "sent_at": "2026-12-15T12:43:35Z"
     },
     "wisemandenny/hxtra:pr:372": {
       "status": "queued",
