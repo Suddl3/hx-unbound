@@ -9223,7 +9223,7 @@
       "sent_at": "2026-12-15T12:45:25Z"
     },
     "Suddl3/hx-edit-unbound:pr:67": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:67",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9231,7 +9231,9 @@
         "title": "#67 v0.9.0: the live look (preview), HX Edit follows the Floor, snapshot colours",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/67",
         "at": "2026-12-14T20:00:42Z"
-      }
+      },
+      "message_id": "1582378062022967370",
+      "sent_at": "2026-12-15T12:45:29Z"
     },
     "Suddl3/hx-edit-unbound:release:482220303": {
       "status": "queued",
