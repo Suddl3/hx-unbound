@@ -9028,7 +9028,7 @@
       "sent_at": "2026-12-15T12:44:33Z"
     },
     "wisemandenny/hxtra:pr:343": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:343",
         "repo": "wisemandenny/hxtra",
@@ -9036,7 +9036,9 @@
         "title": "#343 More snapshots: USB command 0x65, the snapshot banks",
         "url": "https://github.com/wisemandenny/hxtra/pull/343",
         "at": "2026-12-15T00:09:00Z"
-      }
+      },
+      "message_id": "1582377841855692913",
+      "sent_at": "2026-12-15T12:44:36Z"
     },
     "wisemandenny/hxtra:pr:353": {
       "status": "queued",
