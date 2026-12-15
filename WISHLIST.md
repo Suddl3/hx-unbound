@@ -34,7 +34,7 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 
 | Wish | Wanted by | Researched | On a Floor | Live | Link |
 |---|---|:-:|:-:|:-:|---|
-| Edit all global and Floor settings from HX Edit | Suddl3, headnoodle | ⬜ | ⬜ | ⬜ | |
+| Edit every Floor setting from HX Edit: global settings, footswitch and pedal settings, preferences and the HX Unbound options | Suddl3, headnoodle | ⬜ | ⬜ | ⬜ | |
 | Backups and bundles that keep your NAM captures | savedadodo, Suddl3 | ✅ | ⬜ | ⬜ | |
 | A button that turns a stereo preset into a mono one | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | |
 | Right-click menu on the presets list: copy, paste, import, export | savedadodo, Suddl3 | ✅ | 🟡 | ⬜ | |
