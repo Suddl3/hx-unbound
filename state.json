@@ -8989,7 +8989,7 @@
       "sent_at": "2026-12-15T12:44:22Z"
     },
     "wisemandenny/hxtra:pr:378": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:378",
         "repo": "wisemandenny/hxtra",
@@ -8997,7 +8997,9 @@
         "title": "#378 XL: wait for the flip before painting, so the Breathing Line doesn't make the BPM and tiles flicker",
         "url": "https://github.com/wisemandenny/hxtra/pull/378",
         "at": "2026-12-14T23:48:50Z"
-      }
+      },
+      "message_id": "1582377796507013221",
+      "sent_at": "2026-12-15T12:44:25Z"
     },
     "wisemandenny/hxtra:pr:325": {
       "status": "queued",
