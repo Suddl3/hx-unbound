@@ -9145,7 +9145,7 @@
       "sent_at": "2026-12-15T12:45:04Z"
     },
     "wisemandenny/hxtra:pr-opened:380": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:380",
         "repo": "wisemandenny/hxtra",
@@ -9153,7 +9153,9 @@
         "title": "#380 XL Metronome tile: no \u25b6ONCE, right-sized outline in 4-switch Stomp mode",
         "url": "https://github.com/wisemandenny/hxtra/pull/380",
         "at": "2026-12-15T01:48:12Z"
-      }
+      },
+      "message_id": "1582377972701331557",
+      "sent_at": "2026-12-15T12:45:07Z"
     },
     "wisemandenny/hxtra:pr-opened:381": {
       "status": "queued",
