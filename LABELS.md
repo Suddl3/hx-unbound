@@ -29,4 +29,10 @@ The same small set in each repository that takes issues. Every issue gets one ar
 | `port` | Bringing HX Unbound work to another unit. Owned by people who have that unit. |
 | `needs owner` | Nobody is on it, and it needs someone with the right unit or skills to take it on. |
 
-Twelve labels. `help wanted`, `good first issue` and `documentation` are GitHub's own default labels, kept under their usual names (GitHub points newcomers at `good first issue`) with the meanings above. The other nine were added. GitHub's remaining defaults (`bug`, `enhancement`, `question` and others) are still there and can be used as usual.
+## Hub only
+
+| Label | Meaning |
+|---|---|
+| `wish` | A feature someone would like, filed with the hub's wish form. It is on the [wish list](WISHLIST.md) only if a maintainer has added it there. |
+
+Twelve shared labels, plus `wish` in the hub. `help wanted`, `good first issue` and `documentation` are GitHub's own default labels, kept under their usual names (GitHub points newcomers at `good first issue`) with the meanings above. The other nine were added. GitHub's remaining defaults (`bug`, `enhancement`, `question` and others) are still there and can be used as usual.
