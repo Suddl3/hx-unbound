@@ -8820,7 +8820,7 @@
       "sent_at": "2026-12-15T12:43:35Z"
     },
     "wisemandenny/hxtra:pr:372": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:372",
         "repo": "wisemandenny/hxtra",
@@ -8828,7 +8828,9 @@
         "title": "#372 HX Stomp XL: keep snapshot footswitch assignments in step across banks (#272)",
         "url": "https://github.com/wisemandenny/hxtra/pull/372",
         "at": "2026-12-14T17:20:32Z"
-      }
+      },
+      "message_id": "1582377598913085483",
+      "sent_at": "2026-12-15T12:43:38Z"
     },
     "wisemandenny/hxtra:pr-opened:374": {
       "status": "queued",
