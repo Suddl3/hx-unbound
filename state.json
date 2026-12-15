@@ -9002,7 +9002,7 @@
       "sent_at": "2026-12-15T12:44:25Z"
     },
     "wisemandenny/hxtra:pr:325": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:325",
         "repo": "wisemandenny/hxtra",
@@ -9010,7 +9010,9 @@
         "title": "#325 Set edit buffer: keep snapshots 4\u20136 unless the buffer carries key 0x64",
         "url": "https://github.com/wisemandenny/hxtra/pull/325",
         "at": "2026-12-14T23:58:41Z"
-      }
+      },
+      "message_id": "1582377810075320422",
+      "sent_at": "2026-12-15T12:44:29Z"
     },
     "wisemandenny/hxtra:pr:347": {
       "status": "queued",
