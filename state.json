@@ -8794,7 +8794,7 @@
       "sent_at": "2026-12-15T12:43:28Z"
     },
     "wisemandenny/hxtra:pr:371": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:371",
         "repo": "wisemandenny/hxtra",
@@ -8802,7 +8802,9 @@
         "title": "#371 HX Stomp XL: BPM repaints, Tap LED Color Off with BPM, Breathing Line and GR on Pedal Edit (#272)",
         "url": "https://github.com/wisemandenny/hxtra/pull/371",
         "at": "2026-12-14T17:07:35Z"
-      }
+      },
+      "message_id": "1582377570937081878",
+      "sent_at": "2026-12-15T12:43:32Z"
     },
     "wisemandenny/hxtra:pr:370": {
       "status": "queued",
