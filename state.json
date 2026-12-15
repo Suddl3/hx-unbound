@@ -9158,7 +9158,7 @@
       "sent_at": "2026-12-15T12:45:07Z"
     },
     "wisemandenny/hxtra:pr-opened:381": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:381",
         "repo": "wisemandenny/hxtra",
@@ -9166,7 +9166,9 @@
         "title": "#381 More Blocks: switch serial and parallel in place, with no gap (#373)",
         "url": "https://github.com/wisemandenny/hxtra/pull/381",
         "at": "2026-12-15T02:59:48Z"
-      }
+      },
+      "message_id": "1582377987251241042",
+      "sent_at": "2026-12-15T12:45:11Z"
     },
     "wisemandenny/hxtra:pr:380": {
       "status": "queued",
