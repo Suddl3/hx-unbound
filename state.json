@@ -8911,7 +8911,7 @@
       "sent_at": "2026-12-15T12:44:00Z"
     },
     "wisemandenny/hxtra:pr:376": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:376",
         "repo": "wisemandenny/hxtra",
@@ -8919,7 +8919,9 @@
         "title": "#376 Remove the outside-PRs workflow: GitHub now blocks pull_request_target by default",
         "url": "https://github.com/wisemandenny/hxtra/pull/376",
         "at": "2026-12-14T17:45:38Z"
-      }
+      },
+      "message_id": "1582377706581139569",
+      "sent_at": "2026-12-15T12:44:04Z"
     },
     "wisemandenny/hxtra:pr:363": {
       "status": "queued",
