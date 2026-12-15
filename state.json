@@ -8703,7 +8703,7 @@
       "sent_at": "2026-12-14T15:43:30Z"
     },
     "wisemandenny/hxtra:pr:361": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:361",
         "repo": "wisemandenny/hxtra",
@@ -8711,7 +8711,9 @@
         "title": "#361 Tap Command XL: the tempo reads the dedicated TAP switch, not footswitch index 2",
         "url": "https://github.com/wisemandenny/hxtra/pull/361",
         "at": "2026-12-14T15:44:55Z"
-      }
+      },
+      "message_id": "1582377463768424529",
+      "sent_at": "2026-12-15T12:43:06Z"
     },
     "wisemandenny/hxtra:pr:367": {
       "status": "queued",
