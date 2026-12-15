@@ -17,7 +17,6 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 | Wish | Wanted by | Researched | On a Floor | Live | Link |
 |---|---|:-:|:-:|:-:|---|
 | NAM captures sorted into categories (amps, pedals, cabs) on the Floor, as HX Edit already does | Suddl3, savedadodo | ⬜ | ⬜ | ⬜ | |
-| Volume levelling on the Floor itself (HX Edit already levels presets) | Suddl3, savedadodo | ✅ | ⬜ | ⬜ | |
 | A sharper, less blocky screen font | Suddl3, savedadodo | ⬜ | ⬜ | ⬜ | |
 | Metronome, turned on and off with a long press on Tap Tempo | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | [floor#62](https://github.com/Suddl3/hx-unbound-floor/issues/62) |
 | Knob lock: a double press locks a NAM block's capture, and no single press resets it | Suddl3, savedadodo | ⬜ | ⬜ | ⬜ | |
@@ -48,7 +47,6 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 | Wish | Wanted by | Researched | On a Floor | Live | Link |
 |---|---|:-:|:-:|:-:|---|
 | A Windows installer or firmware manager | Suddl3, savedadodo, JuRo1971 | ⬜ | ⬜ | ⬜ | [hub#2](https://github.com/Suddl3/hx-unbound/issues/2) |
-| Art packs built into the firmware, as an option in the builder | Suddl3, headnoodle | ⬜ | ⬜ | ⬜ | |
 | One real-gear-names list shared with other Helix projects | Suddl3, savedadodo | ✅ | ⬜ | ⬜ | [RADAR.md](RADAR.md) |
 
 ## Done
