@@ -16,6 +16,10 @@ Firmware and editor are versioned separately and paired by [EDITOR.md](https://g
 
 Open issues carry labels ([LABELS.md](LABELS.md)): `help wanted` is open to anyone, `good first issue` is small and needs little project history, `test request` needs a unit and no code, and the `hw: …` label says which unit, if any, you need. Check [RADAR.md](RADAR.md) before starting something larger, in case someone else is already on it.
 
+## Ask for a feature
+
+Want something HX Unbound does not do yet? File it with the [wish form](https://github.com/Suddl3/hx-unbound/issues/new?template=wish.yml); it gets the `wish` label. A maintainer reads each wish and adds it to the [wish list](WISHLIST.md), leaves it open as a wish, marks it `help wanted` for anyone who wants to build it, or closes it with a short reason. A wish on the list is something the project wants, not a promise to build it or a date.
+
 ## Claim, branch, build
 
 1. **Claim it:** comment on the issue that you are taking it. If nobody has commented for two weeks, ask before assuming it is free.

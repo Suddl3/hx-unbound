@@ -1,0 +1,68 @@
+name: Wish
+description: Ask for a feature in the Floor firmware, HX Edit Unbound or the builder.
+title: "Wish: "
+labels: ["wish"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A wish is a feature you would like HX Unbound to have. Filing one does not put it on the [wish list](https://github.com/Suddl3/hx-unbound/blob/main/WISHLIST.md) and is not a promise that anyone will build it.
+
+        A maintainer reads each wish. It may be added to the wish list, left open here, marked `help wanted` for anyone who wants to build it, or closed with a short reason.
+
+        A bug goes in the repository it belongs to: [Floor firmware](https://github.com/Suddl3/hx-unbound-floor/issues) or [HX Edit Unbound](https://github.com/Suddl3/hx-edit-unbound/issues). Work for another unit (LT, Rack, Stomp) belongs to people who own that unit: see the [gear roster](https://github.com/Suddl3/hx-unbound/blob/main/ROSTER.md) and the [project directory](https://github.com/Suddl3/hx-unbound/blob/main/PROJECTS.md).
+  - type: input
+    id: wish
+    attributes:
+      label: The wish in one line
+      placeholder: Metronome that starts with a long press on Tap Tempo
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Floor firmware
+        - HX Edit Unbound
+        - Both
+        - Browser builder or the project
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: unit
+    attributes:
+      label: Your unit
+      options:
+        - Helix Floor
+        - Helix LT
+        - Helix Rack
+        - HX Stomp or Stomp XL
+        - HX Effects
+        - Other or none
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why you want it
+      description: What would it change for you when you play or edit?
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      description: Optional. Tick any that apply.
+      options:
+        - label: I can test it on my unit
+        - label: I could help build it
+        - label: I could research how it might work
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you send
+      options:
+        - label: I checked the wish list and the open wishes for this one
+          required: true
