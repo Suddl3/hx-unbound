@@ -8859,7 +8859,7 @@
       "sent_at": "2026-12-15T12:43:46Z"
     },
     "wisemandenny/hxtra:pr:270": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:270",
         "repo": "wisemandenny/hxtra",
@@ -8867,7 +8867,9 @@
         "title": "#270 More blocks: up to 16 blocks on two rows, serial or parallel",
         "url": "https://github.com/wisemandenny/hxtra/pull/270",
         "at": "2026-12-14T17:30:37Z"
-      }
+      },
+      "message_id": "1582377644509364316",
+      "sent_at": "2026-12-15T12:43:50Z"
     },
     "wisemandenny/hxtra:pr:332": {
       "status": "queued",
