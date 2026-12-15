@@ -8729,7 +8729,7 @@
       "sent_at": "2026-12-15T12:43:10Z"
     },
     "wisemandenny/hxtra:pr:336": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:336",
         "repo": "wisemandenny/hxtra",
@@ -8737,7 +8737,9 @@
         "title": "#336 Widen the virtual setting IDs to 0xcc..0xff",
         "url": "https://github.com/wisemandenny/hxtra/pull/336",
         "at": "2026-12-14T15:49:55Z"
-      }
+      },
+      "message_id": "1582377494928166943",
+      "sent_at": "2026-12-15T12:43:14Z"
     },
     "wisemandenny/hxtra:pr-opened:369": {
       "status": "queued",
