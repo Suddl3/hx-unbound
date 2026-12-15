@@ -9093,7 +9093,7 @@
       "sent_at": "2026-12-15T12:44:51Z"
     },
     "wisemandenny/hxtra:pr:273": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:273",
         "repo": "wisemandenny/hxtra",
@@ -9101,7 +9101,9 @@
         "title": "#273 USB In 3/4 Trim: an Ins/Outs row that sets USB 3/4 playback's level on the Send jacks (#242)",
         "url": "https://github.com/wisemandenny/hxtra/pull/273",
         "at": "2026-12-15T01:13:17Z"
-      }
+      },
+      "message_id": "1582377917059571834",
+      "sent_at": "2026-12-15T12:44:54Z"
     },
     "wisemandenny/hxtra:pr:333": {
       "status": "queued",
