@@ -8924,7 +8924,7 @@
       "sent_at": "2026-12-15T12:44:04Z"
     },
     "wisemandenny/hxtra:pr:363": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:363",
         "repo": "wisemandenny/hxtra",
@@ -8932,7 +8932,9 @@
         "title": "#363 MIDI block: no looks while HX Edit's edit-buffer write rebuilds the preset",
         "url": "https://github.com/wisemandenny/hxtra/pull/363",
         "at": "2026-12-14T18:06:02Z"
-      }
+      },
+      "message_id": "1582377722171097169",
+      "sent_at": "2026-12-15T12:44:08Z"
     },
     "wisemandenny/hxtra:pr:368": {
       "status": "queued",
