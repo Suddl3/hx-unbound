@@ -8950,7 +8950,7 @@
       "sent_at": "2026-12-15T12:44:11Z"
     },
     "wisemandenny/hxtra:pr-opened:377": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:377",
         "repo": "wisemandenny/hxtra",
@@ -8958,7 +8958,9 @@
         "title": "#377 Research: XL FS7/FS8 Hold needs Function FS7/FS8 = Stomp",
         "url": "https://github.com/wisemandenny/hxtra/pull/377",
         "at": "2026-12-14T22:52:44Z"
-      }
+      },
+      "message_id": "1582377751116259530",
+      "sent_at": "2026-12-15T12:44:15Z"
     },
     "wisemandenny/hxtra:pr:377": {
       "status": "queued",
