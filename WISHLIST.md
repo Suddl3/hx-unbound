@@ -27,8 +27,12 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 | Choose a visual style on the Floor | headnoodle | ✅ | 🟡 | ⬜ | [floor#71](https://github.com/Suddl3/hx-unbound-floor/pull/71) |
 | Powercab volume from the Helix | headnoodle | ❓ | ⬜ | ⬜ | |
 | Full NAM played on the second DSP | headnoodle | ✅ | ✅ | ⬜ | [floor#71](https://github.com/Suddl3/hx-unbound-floor/pull/71) |
-| A NAM store of its own, apart from the IR slots | headnoodle, Suddl3 | ✅ | ✅ | ⬜ | [floor#71](https://github.com/Suddl3/hx-unbound-floor/pull/71), [editor#65](https://github.com/Suddl3/hx-edit-unbound/pull/65) |
+| A NAM store of its own, apart from the IR slots | headnoodle, Suddl3, savedadodo | ✅ | ✅ | ⬜ | [floor#71](https://github.com/Suddl3/hx-unbound-floor/pull/71), [editor#65](https://github.com/Suddl3/hx-edit-unbound/pull/65) |
 | One slot per capture holding all its versions (full, Lite, Pedal), and a store that grows past 128 | headnoodle, Suddl3 | ⬜ | ⬜ | ⬜ | |
+| A metronome block to place in a preset (separate from the Tap Tempo long-press metronome) | savedadodo | ⬜ | ⬜ | ⬜ | |
+| More than one split per path | savedadodo | ⬜ | ⬜ | ⬜ | |
+| Envelopes on parameters: a value moves over a set time when triggered, such as a timed pitch change on a pitch shifter | savedadodo | ⬜ | ⬜ | ⬜ | |
+| Per-block presets: quick stock settings for each block, like favorites, similar to Helix Stadium's Focus View | savedadodo | ⬜ | ⬜ | ⬜ | |
 
 ## HX Edit Unbound
 
