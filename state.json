@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-14T15:42:38Z",
+      "checked_at": "2026-12-15T12:42:47Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -8701,6 +8701,501 @@
       },
       "message_id": "1582060474403528786",
       "sent_at": "2026-12-14T15:43:30Z"
+    },
+    "wisemandenny/hxtra:pr:361": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:361",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#361 Tap Command XL: the tempo reads the dedicated TAP switch, not footswitch index 2",
+        "url": "https://github.com/wisemandenny/hxtra/pull/361",
+        "at": "2026-12-14T15:44:55Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:367": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:367",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#367 CI: firmware tests for #361",
+        "url": "https://github.com/wisemandenny/hxtra/pull/367",
+        "at": "2026-12-14T15:44:57Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:336": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:336",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#336 Widen the virtual setting IDs to 0xcc..0xff",
+        "url": "https://github.com/wisemandenny/hxtra/pull/336",
+        "at": "2026-12-14T15:49:55Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:369": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:369",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#369 WIP - More snapshots: FlexBnk> in Snapshot mode steps the snapshot banks (on #252 and #339)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/369",
+        "at": "2026-12-14T16:29:55Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:370": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:370",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#370 HX Stomp XL: steady snapshot tiles, no flips on snapshot recalls, FS7/FS8 Hold (#272)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/370",
+        "at": "2026-12-14T16:45:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:371": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:371",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#371 HX Stomp XL: BPM repaints, Tap LED Color Off with BPM, Breathing Line and GR on Pedal Edit (#272)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/371",
+        "at": "2026-12-14T16:45:59Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:372": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:372",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#372 HX Stomp XL: keep snapshot footswitch assignments in step across banks (#272)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/372",
+        "at": "2026-12-14T17:06:45Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:371": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:371",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#371 HX Stomp XL: BPM repaints, Tap LED Color Off with BPM, Breathing Line and GR on Pedal Edit (#272)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/371",
+        "at": "2026-12-14T17:07:35Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:370": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:370",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#370 HX Stomp XL: steady snapshot tiles, no flips on snapshot recalls, FS7/FS8 Hold (#272)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/370",
+        "at": "2026-12-14T17:07:40Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:372": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:372",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#372 HX Stomp XL: keep snapshot footswitch assignments in step across banks (#272)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/372",
+        "at": "2026-12-14T17:20:32Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:374": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:374",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#374 CI: fetch the HX Stomp XL stock file so the XL firmware tests run",
+        "url": "https://github.com/wisemandenny/hxtra/pull/374",
+        "at": "2026-12-14T17:22:03Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:375": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:375",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#375 More Snapshots: a save in bank A brings the waiting bank in step (HX Stomp and HX Stomp XL)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/375",
+        "at": "2026-12-14T17:27:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:270": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:270",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#270 More blocks: up to 16 blocks on two rows, serial or parallel",
+        "url": "https://github.com/wisemandenny/hxtra/pull/270",
+        "at": "2026-12-14T17:30:37Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:332": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:332",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#332 CI: firmware tests for #270",
+        "url": "https://github.com/wisemandenny/hxtra/pull/332",
+        "at": "2026-12-14T17:30:39Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:374": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:374",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#374 CI: fetch the HX Stomp XL stock file so the XL firmware tests run",
+        "url": "https://github.com/wisemandenny/hxtra/pull/374",
+        "at": "2026-12-14T17:39:11Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:376": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:376",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#376 Remove the outside-PRs workflow: GitHub now blocks pull_request_target by default",
+        "url": "https://github.com/wisemandenny/hxtra/pull/376",
+        "at": "2026-12-14T17:39:54Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:376": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:376",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#376 Remove the outside-PRs workflow: GitHub now blocks pull_request_target by default",
+        "url": "https://github.com/wisemandenny/hxtra/pull/376",
+        "at": "2026-12-14T17:45:38Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:363": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:363",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#363 MIDI block: no looks while HX Edit's edit-buffer write rebuilds the preset",
+        "url": "https://github.com/wisemandenny/hxtra/pull/363",
+        "at": "2026-12-14T18:06:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:368": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:368",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#368 CI: firmware tests for #363",
+        "url": "https://github.com/wisemandenny/hxtra/pull/368",
+        "at": "2026-12-14T18:06:04Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:377": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:377",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#377 Research: XL FS7/FS8 Hold needs Function FS7/FS8 = Stomp",
+        "url": "https://github.com/wisemandenny/hxtra/pull/377",
+        "at": "2026-12-14T22:52:44Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:377": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:377",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#377 Research: XL FS7/FS8 Hold needs Function FS7/FS8 = Stomp",
+        "url": "https://github.com/wisemandenny/hxtra/pull/377",
+        "at": "2026-12-14T22:57:27Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:378": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:378",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#378 XL: wait for the flip before painting, so the Breathing Line doesn't make the BPM and tiles flicker",
+        "url": "https://github.com/wisemandenny/hxtra/pull/378",
+        "at": "2026-12-14T22:58:18Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:378": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:378",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#378 XL: wait for the flip before painting, so the Breathing Line doesn't make the BPM and tiles flicker",
+        "url": "https://github.com/wisemandenny/hxtra/pull/378",
+        "at": "2026-12-14T23:48:50Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:325": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:325",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#325 Set edit buffer: keep snapshots 4\u20136 unless the buffer carries key 0x64",
+        "url": "https://github.com/wisemandenny/hxtra/pull/325",
+        "at": "2026-12-14T23:58:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:347": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:347",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#347 CI: firmware tests for #325",
+        "url": "https://github.com/wisemandenny/hxtra/pull/347",
+        "at": "2026-12-14T23:58:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:343": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:343",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#343 More snapshots: USB command 0x65, the snapshot banks",
+        "url": "https://github.com/wisemandenny/hxtra/pull/343",
+        "at": "2026-12-15T00:09:00Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:353": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:353",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#353 CI: firmware tests for #343",
+        "url": "https://github.com/wisemandenny/hxtra/pull/353",
+        "at": "2026-12-15T00:09:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:379": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:379",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#379 CI: firmware tests for #364",
+        "url": "https://github.com/wisemandenny/hxtra/pull/379",
+        "at": "2026-12-15T00:51:18Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:364": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:364",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#364 More snapshots: a save in 4\u20136 writes the footswitch rings of 1\u20133's blocks",
+        "url": "https://github.com/wisemandenny/hxtra/pull/364",
+        "at": "2026-12-15T00:59:03Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:379": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:379",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#379 CI: firmware tests for #364",
+        "url": "https://github.com/wisemandenny/hxtra/pull/379",
+        "at": "2026-12-15T00:59:05Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:273": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:273",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#273 USB In 3/4 Trim: an Ins/Outs row that sets USB 3/4 playback's level on the Send jacks (#242)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/273",
+        "at": "2026-12-15T01:13:17Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:333": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:333",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#333 CI: firmware tests for #273",
+        "url": "https://github.com/wisemandenny/hxtra/pull/333",
+        "at": "2026-12-15T01:13:19Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:356": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:356",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#356 BPM Display: Dot Position without Both",
+        "url": "https://github.com/wisemandenny/hxtra/pull/356",
+        "at": "2026-12-15T01:21:34Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:375": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:375",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#375 More Snapshots: a save in bank A brings the waiting bank in step (HX Stomp and HX Stomp XL)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/375",
+        "at": "2026-12-15T01:31:46Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:380": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:380",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#380 XL Metronome tile: no \u25b6ONCE, right-sized outline in 4-switch Stomp mode",
+        "url": "https://github.com/wisemandenny/hxtra/pull/380",
+        "at": "2026-12-15T01:48:12Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:381": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:381",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#381 More Blocks: switch serial and parallel in place, with no gap (#373)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/381",
+        "at": "2026-12-15T02:59:48Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:380": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:380",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#380 XL Metronome tile: no \u25b6ONCE, right-sized outline in 4-switch Stomp mode",
+        "url": "https://github.com/wisemandenny/hxtra/pull/380",
+        "at": "2026-12-15T03:41:36Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:383": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:383",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#383 EXP display: keep the value MIDI CC 1 and 2 set until the next preset load",
+        "url": "https://github.com/wisemandenny/hxtra/pull/383",
+        "at": "2026-12-15T11:37:05Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:release:482197933": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:release:482197933",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Prerelease",
+        "title": "Link bridge file: WinUSB.dll for the live look (2026-12-07 build)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/link-bridge-2026-12-07",
+        "at": "2026-12-14T19:41:39Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:67": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:67",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#67 v0.9.0: the live look (preview), HX Edit follows the Floor, snapshot colours",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/67",
+        "at": "2026-12-14T19:41:58Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:67": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:67",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#67 v0.9.0: the live look (preview), HX Edit follows the Floor, snapshot colours",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/67",
+        "at": "2026-12-14T20:00:42Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:release:482220303": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:release:482220303",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Release",
+        "title": "HX Edit Unbound v0.9.0: the live look (preview)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.9.0",
+        "at": "2026-12-14T20:00:55Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:69": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:69",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#69 Accept Helix LT alongside Helix Floor in slot verification",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/69",
+        "at": "2026-12-14T20:06:12Z"
+      }
+    },
+    "crmne/tonepush:pr:135": {
+      "status": "queued",
+      "event": {
+        "key": "crmne/tonepush:pr:135",
+        "repo": "crmne/tonepush",
+        "kind": "Merged pull request",
+        "title": "#135 Update fastframe to v0.20.0",
+        "url": "https://github.com/crmne/tonepush/pull/135",
+        "at": "2026-12-14T17:56:29Z"
+      }
+    },
+    "crmne/tonepush:pr:136": {
+      "status": "queued",
+      "event": {
+        "key": "crmne/tonepush:pr:136",
+        "repo": "crmne/tonepush",
+        "kind": "Merged pull request",
+        "title": "#136 Update weekly dependency updates",
+        "url": "https://github.com/crmne/tonepush/pull/136",
+        "at": "2026-12-14T17:57:01Z"
+      }
     }
   }
 }
