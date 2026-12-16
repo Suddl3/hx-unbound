@@ -9431,7 +9431,7 @@
       "sent_at": "2026-12-16T06:36:32Z"
     },
     "Suddl3/hx-edit-unbound:pr:69": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:69",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9439,7 +9439,9 @@
         "title": "#69 Accept Helix LT alongside Helix Floor in slot verification",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/69",
         "at": "2026-12-15T13:29:19Z"
-      }
+      },
+      "message_id": "1582647616062357505",
+      "sent_at": "2026-12-16T06:36:35Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:73": {
       "status": "queued",
