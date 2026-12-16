@@ -9418,7 +9418,7 @@
       "sent_at": "2026-12-16T06:36:29Z"
     },
     "wisemandenny/hxtra:pr-opened:392": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:392",
         "repo": "wisemandenny/hxtra",
@@ -9426,7 +9426,9 @@
         "title": "#392 Long press: PresetUp, PresetDn, SnpshtUp, SnpshtDn, FS Mode> and GlobalEQ as Hold values",
         "url": "https://github.com/wisemandenny/hxtra/pull/392",
         "at": "2026-12-16T05:31:23Z"
-      }
+      },
+      "message_id": "1582647602460098592",
+      "sent_at": "2026-12-16T06:36:32Z"
     },
     "Suddl3/hx-edit-unbound:pr:69": {
       "status": "queued",
