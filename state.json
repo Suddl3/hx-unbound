@@ -9340,7 +9340,7 @@
       "sent_at": "2026-12-16T06:36:08Z"
     },
     "wisemandenny/hxtra:pr-opened:386": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:386",
         "repo": "wisemandenny/hxtra",
@@ -9348,7 +9348,9 @@
         "title": "#386 Breathing Line XL: back after the Menu, off under panels",
         "url": "https://github.com/wisemandenny/hxtra/pull/386",
         "at": "2026-12-15T16:11:01Z"
-      }
+      },
+      "message_id": "1582647514849611777",
+      "sent_at": "2026-12-16T06:36:11Z"
     },
     "wisemandenny/hxtra:pr:386": {
       "status": "queued",
