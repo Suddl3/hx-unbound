@@ -9509,7 +9509,7 @@
       "sent_at": "2026-12-16T06:36:52Z"
     },
     "Suddl3/hx-edit-unbound:pr:75": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:75",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9517,7 +9517,9 @@
         "title": "#75 v0.10.0: the Floor's capture store, Helix LT, looks follow a moved preset",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/75",
         "at": "2026-12-16T02:54:41Z"
-      }
+      },
+      "message_id": "1582647697460953250",
+      "sent_at": "2026-12-16T06:36:55Z"
     },
     "Suddl3/hx-edit-unbound:release:484192371": {
       "status": "queued",
