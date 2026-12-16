@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-15T12:42:47Z",
+      "checked_at": "2026-12-16T06:35:41Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -9286,6 +9286,237 @@
       },
       "message_id": "1582378127018164347",
       "sent_at": "2026-12-15T12:45:44Z"
+    },
+    "Suddl3/hx-unbound-floor:pr:69": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:69",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#69 Run Floor script checks in CI",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/69",
+        "at": "2026-12-15T18:58:34Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:70": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:70",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#70 docs: update the editor pairing guide",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/70",
+        "at": "2026-12-15T21:45:49Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:71": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:71",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#71 NAM capture store in every build, and NAM Full with every NAM block",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/71",
+        "at": "2026-12-15T23:16:05Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:77": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:77",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#77 List the Floor's Global Settings and how a PC changes them",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/77",
+        "at": "2026-12-16T05:30:56Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:386": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:386",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#386 Breathing Line XL: back after the Menu, off under panels",
+        "url": "https://github.com/wisemandenny/hxtra/pull/386",
+        "at": "2026-12-15T16:11:01Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:386": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:386",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#386 Breathing Line XL: back after the Menu, off under panels",
+        "url": "https://github.com/wisemandenny/hxtra/pull/386",
+        "at": "2026-12-15T16:21:04Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:388": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:388",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#388 Keep HXtra settings when an over-DSP preset is selected",
+        "url": "https://github.com/wisemandenny/hxtra/pull/388",
+        "at": "2026-12-15T16:33:51Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:388": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:388",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#388 Keep HXtra settings when an over-DSP preset is selected",
+        "url": "https://github.com/wisemandenny/hxtra/pull/388",
+        "at": "2026-12-15T16:41:47Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:390": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:390",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#390 Long press: FS4/FS5 Hold in every footswitch mode, as their taps (#299)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/390",
+        "at": "2026-12-16T02:37:57Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:391": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:391",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#391 WIP - FS Mode Cycle: FS Mode> / <FS Mode and MIDI CC 71's 4 and 5 step only through the footswitch modes you pick (#313)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/391",
+        "at": "2026-12-16T02:38:17Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:392": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:392",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#392 Long press: PresetUp, PresetDn, SnpshtUp, SnpshtDn, FS Mode> and GlobalEQ as Hold values",
+        "url": "https://github.com/wisemandenny/hxtra/pull/392",
+        "at": "2026-12-16T05:31:23Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:69": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:69",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#69 Accept Helix LT alongside Helix Floor in slot verification",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/69",
+        "at": "2026-12-15T13:29:19Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:73": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:73",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#73 Live look and picture send fixes (#70, #71, #72)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/73",
+        "at": "2026-12-15T20:23:17Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:65": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:65",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#65 NAM store support: captures in the Floor's NAM store, and the NAM A2 Full",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/65",
+        "at": "2026-12-15T23:50:26Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:74": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:74",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#74 Preset looks follow a preset that has been moved",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/74",
+        "at": "2026-12-16T02:19:49Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:74": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:74",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#74 Preset looks follow a preset that has been moved",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/74",
+        "at": "2026-12-16T02:36:53Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:75": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:75",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#75 v0.10.0: the Floor's capture store, Helix LT, looks follow a moved preset",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/75",
+        "at": "2026-12-16T02:49:42Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:75": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:75",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#75 v0.10.0: the Floor's capture store, Helix LT, looks follow a moved preset",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/75",
+        "at": "2026-12-16T02:54:41Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:release:484192371": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:release:484192371",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Release",
+        "title": "HX Edit Unbound v0.10.0: the Floor's capture store (preview)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.10.0",
+        "at": "2026-12-16T02:54:44Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:76": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:76",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#76 Show the Floor's settings in HX Edit (read-only)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/76",
+        "at": "2026-12-16T05:28:41Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:76": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:76",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#76 Show the Floor's settings in HX Edit (read-only)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/76",
+        "at": "2026-12-16T05:36:25Z"
+      }
     }
   }
 }
