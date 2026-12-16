@@ -9301,7 +9301,7 @@
       "sent_at": "2026-12-16T06:35:57Z"
     },
     "Suddl3/hx-unbound-floor:pr:70": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:70",
         "repo": "Suddl3/hx-unbound-floor",
@@ -9309,7 +9309,9 @@
         "title": "#70 docs: update the editor pairing guide",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/70",
         "at": "2026-12-15T21:45:49Z"
-      }
+      },
+      "message_id": "1582647471555743825",
+      "sent_at": "2026-12-16T06:36:01Z"
     },
     "Suddl3/hx-unbound-floor:pr:71": {
       "status": "queued",
