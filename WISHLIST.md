@@ -34,6 +34,7 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 | More than one split per path | savedadodo | ⬜ | ⬜ | ⬜ | |
 | Envelopes on parameters: a value moves over a set time when triggered, such as a timed pitch change on a pitch shifter | savedadodo | ⬜ | ⬜ | ⬜ | |
 | Per-block presets: quick stock settings for each block, like favorites, similar to Helix Stadium's Focus View | savedadodo | ⬜ | ⬜ | ⬜ | |
+| Change a NAM block's capture with snapshots, now that captures live in their own store instead of the IR slots | savedadodo | ⬜ | ⬜ | ⬜ | |
 
 ## HX Edit Unbound
 
