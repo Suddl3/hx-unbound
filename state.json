@@ -9548,7 +9548,7 @@
       "sent_at": "2026-12-16T06:37:01Z"
     },
     "Suddl3/hx-edit-unbound:pr:76": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:76",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9556,7 +9556,9 @@
         "title": "#76 Show the Floor's settings in HX Edit (read-only)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/76",
         "at": "2026-12-16T05:36:25Z"
-      }
+      },
+      "message_id": "1582647738615603281",
+      "sent_at": "2026-12-16T06:37:05Z"
     }
   }
 }
