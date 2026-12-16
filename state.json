@@ -9522,7 +9522,7 @@
       "sent_at": "2026-12-16T06:36:55Z"
     },
     "Suddl3/hx-edit-unbound:release:484192371": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:484192371",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9530,7 +9530,9 @@
         "title": "HX Edit Unbound v0.10.0: the Floor's capture store (preview)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.10.0",
         "at": "2026-12-16T02:54:44Z"
-      }
+      },
+      "message_id": "1582647711877038121",
+      "sent_at": "2026-12-16T06:36:58Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:76": {
       "status": "queued",
