@@ -9652,7 +9652,7 @@
       "sent_at": "2026-12-16T17:59:56Z"
     },
     "Suddl3/hx-edit-unbound:pr:78": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:78",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9660,7 +9660,9 @@
         "title": "#78 Floor settings: Auto Impedance's default is First Enabled",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/78",
         "at": "2026-12-16T13:42:23Z"
-      }
+      },
+      "message_id": "1582819600620589228",
+      "sent_at": "2026-12-16T18:00:00Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:79": {
       "status": "queued",
