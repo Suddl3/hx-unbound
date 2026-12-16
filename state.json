@@ -9366,7 +9366,7 @@
       "sent_at": "2026-12-16T06:36:15Z"
     },
     "wisemandenny/hxtra:pr-opened:388": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:388",
         "repo": "wisemandenny/hxtra",
@@ -9374,7 +9374,9 @@
         "title": "#388 Keep HXtra settings when an over-DSP preset is selected",
         "url": "https://github.com/wisemandenny/hxtra/pull/388",
         "at": "2026-12-15T16:33:51Z"
-      }
+      },
+      "message_id": "1582647544524177409",
+      "sent_at": "2026-12-16T06:36:18Z"
     },
     "wisemandenny/hxtra:pr:388": {
       "status": "queued",
