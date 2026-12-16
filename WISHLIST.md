@@ -21,6 +21,7 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 | Metronome, turned on and off with a long press on Tap Tempo | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | [floor#62](https://github.com/Suddl3/hx-unbound-floor/issues/62) |
 | Knob lock: a double press locks a NAM block's capture, and no single press resets it | Suddl3, savedadodo | ⬜ | ⬜ | ⬜ | |
 | More blocks per path, now that stock amps and drives use less DSP | savedadodo, Suddl3, asked on Discord | ⬜ | ⬜ | ⬜ | |
+| Faster DSP code for the rest of the stock models: the 35 of nocaseguy's 59 rewrites not on the Floor yet (more amp parts, reverbs, the Feedbacker, the poly pitch engine) | nocaseguy, Suddl3, Pesketron | ✅ | ⬜ | ⬜ | [floor#27](https://github.com/Suddl3/hx-unbound-floor/pull/27) |
 | Background themes chosen on the Floor, in its own settings | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | |
 | A background of their own for NAM pedal blocks | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | related: [floor#58](https://github.com/Suddl3/hx-unbound-floor/pull/58) (NAM amps) |
 | Different icons for each NAM block (full, Lite, Pedal) in the chain | savedadodo, headnoodle | ✅ | 🟡 | ⬜ | [floor#71](https://github.com/Suddl3/hx-unbound-floor/pull/71) |
