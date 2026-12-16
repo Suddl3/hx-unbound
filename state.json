@@ -9405,7 +9405,7 @@
       "sent_at": "2026-12-16T06:36:26Z"
     },
     "wisemandenny/hxtra:pr-opened:391": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:391",
         "repo": "wisemandenny/hxtra",
@@ -9413,7 +9413,9 @@
         "title": "#391 WIP - FS Mode Cycle: FS Mode> / <FS Mode and MIDI CC 71's 4 and 5 step only through the footswitch modes you pick (#313)",
         "url": "https://github.com/wisemandenny/hxtra/pull/391",
         "at": "2026-12-16T02:38:17Z"
-      }
+      },
+      "message_id": "1582647588216242238",
+      "sent_at": "2026-12-16T06:36:29Z"
     },
     "wisemandenny/hxtra:pr-opened:392": {
       "status": "queued",
