@@ -9561,7 +9561,7 @@
       "sent_at": "2026-12-16T06:37:05Z"
     },
     "Suddl3/hx-unbound-floor:pr:77": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:77",
         "repo": "Suddl3/hx-unbound-floor",
@@ -9569,7 +9569,9 @@
         "title": "#77 List the Floor's Global Settings and how a PC changes them",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/77",
         "at": "2026-12-16T13:52:49Z"
-      }
+      },
+      "message_id": "1582819490964447305",
+      "sent_at": "2026-12-16T17:59:34Z"
     },
     "wisemandenny/hxtra:pr-opened:393": {
       "status": "queued",
