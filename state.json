@@ -9704,7 +9704,7 @@
       "sent_at": "2026-12-16T18:00:18Z"
     },
     "Suddl3/hx-edit-unbound:pr:80": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:80",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9712,7 +9712,9 @@
         "title": "#80 Floor settings: its own page, and putting settings back after a firmware install",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/80",
         "at": "2026-12-16T17:13:54Z"
-      }
+      },
+      "message_id": "1582819700465860710",
+      "sent_at": "2026-12-16T18:00:24Z"
     }
   }
 }
