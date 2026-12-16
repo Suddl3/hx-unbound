@@ -9444,7 +9444,7 @@
       "sent_at": "2026-12-16T06:36:35Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:73": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:73",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9452,7 +9452,9 @@
         "title": "#73 Live look and picture send fixes (#70, #71, #72)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/73",
         "at": "2026-12-15T20:23:17Z"
-      }
+      },
+      "message_id": "1582647629685325857",
+      "sent_at": "2026-12-16T06:36:39Z"
     },
     "Suddl3/hx-edit-unbound:pr:65": {
       "status": "queued",
