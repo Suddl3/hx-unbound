@@ -9288,7 +9288,7 @@
       "sent_at": "2026-12-15T12:45:44Z"
     },
     "Suddl3/hx-unbound-floor:pr:69": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:69",
         "repo": "Suddl3/hx-unbound-floor",
@@ -9296,7 +9296,9 @@
         "title": "#69 Run Floor script checks in CI",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/69",
         "at": "2026-12-15T18:58:34Z"
-      }
+      },
+      "message_id": "1582647455869177908",
+      "sent_at": "2026-12-16T06:35:57Z"
     },
     "Suddl3/hx-unbound-floor:pr:70": {
       "status": "queued",
