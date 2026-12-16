@@ -9613,7 +9613,7 @@
       "sent_at": "2026-12-16T17:59:45Z"
     },
     "wisemandenny/hxtra:pr:393": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr:393",
         "repo": "wisemandenny/hxtra",
