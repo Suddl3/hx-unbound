@@ -9314,7 +9314,7 @@
       "sent_at": "2026-12-16T06:36:01Z"
     },
     "Suddl3/hx-unbound-floor:pr:71": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:71",
         "repo": "Suddl3/hx-unbound-floor",
@@ -9322,7 +9322,9 @@
         "title": "#71 NAM capture store in every build, and NAM Full with every NAM block",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/71",
         "at": "2026-12-15T23:16:05Z"
-      }
+      },
+      "message_id": "1582647485422108755",
+      "sent_at": "2026-12-16T06:36:04Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:77": {
       "status": "queued",
