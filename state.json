@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-16T06:35:41Z",
+      "checked_at": "2026-12-16T17:59:12Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -9559,6 +9559,138 @@
       },
       "message_id": "1582647738615603281",
       "sent_at": "2026-12-16T06:37:05Z"
+    },
+    "Suddl3/hx-unbound-floor:pr:77": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:77",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#77 List the Floor's Global Settings and how a PC changes them",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/77",
+        "at": "2026-12-16T13:52:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:393": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:393",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#393 CI: firmware tests for #338",
+        "url": "https://github.com/wisemandenny/hxtra/pull/393",
+        "at": "2026-12-16T15:48:09Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:394": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:394",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#394 CI: firmware tests for #381",
+        "url": "https://github.com/wisemandenny/hxtra/pull/394",
+        "at": "2026-12-16T15:50:31Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:338": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:338",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#338 feat: add breathing line view selection and fix GR overlap",
+        "url": "https://github.com/wisemandenny/hxtra/pull/338",
+        "at": "2026-12-16T16:37:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:393": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:393",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#393 CI: firmware tests for #338",
+        "url": "https://github.com/wisemandenny/hxtra/pull/393",
+        "at": "2026-12-16T16:37:04Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:77": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:77",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#77 NAM library: select several captures to delete or put on the Floor",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/77",
+        "at": "2026-12-16T12:50:07Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:78": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:78",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#78 Floor settings: Auto Impedance's default is First Enabled",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/78",
+        "at": "2026-12-16T13:33:54Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:78": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:78",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#78 Floor settings: Auto Impedance's default is First Enabled",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/78",
+        "at": "2026-12-16T13:42:23Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:79": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:79",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#79 Floor settings: change a setting from HX Edit (off by default)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/79",
+        "at": "2026-12-16T14:56:34Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:79": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:79",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#79 Floor settings: change a setting from HX Edit (off by default)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/79",
+        "at": "2026-12-16T15:09:12Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:80": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:80",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#80 Floor settings: its own page, and putting settings back after a firmware install",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/80",
+        "at": "2026-12-16T17:07:24Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:80": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:80",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#80 Floor settings: its own page, and putting settings back after a firmware install",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/80",
+        "at": "2026-12-16T17:13:54Z"
+      }
     }
   }
 }
