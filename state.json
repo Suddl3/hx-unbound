@@ -9626,7 +9626,7 @@
       "sent_at": "2026-12-16T17:59:49Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:77": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:77",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9634,7 +9634,9 @@
         "title": "#77 NAM library: select several captures to delete or put on the Floor",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/77",
         "at": "2026-12-16T12:50:07Z"
-      }
+      },
+      "message_id": "1582819569561641062",
+      "sent_at": "2026-12-16T17:59:52Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:78": {
       "status": "queued",
