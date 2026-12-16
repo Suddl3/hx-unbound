@@ -9470,7 +9470,7 @@
       "sent_at": "2026-12-16T06:36:42Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:74": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:74",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9478,7 +9478,9 @@
         "title": "#74 Preset looks follow a preset that has been moved",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/74",
         "at": "2026-12-16T02:19:49Z"
-      }
+      },
+      "message_id": "1582647656122163314",
+      "sent_at": "2026-12-16T06:36:45Z"
     },
     "Suddl3/hx-edit-unbound:pr:74": {
       "status": "queued",
