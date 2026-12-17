@@ -10120,7 +10120,7 @@
       "sent_at": "2026-12-17T13:13:01Z"
     },
     "allansomensi/openhx:pr:17": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "allansomensi/openhx:pr:17",
         "repo": "allansomensi/openhx",
@@ -10128,7 +10128,9 @@
         "title": "#17 feat: read the active preset's blocks (first draft)",
         "url": "https://github.com/allansomensi/openhx/pull/17",
         "at": "2026-12-17T12:34:22Z"
-      }
+      },
+      "message_id": "1583109783903535225",
+      "sent_at": "2026-12-17T13:13:05Z"
     },
     "allansomensi/openhx:pr:19": {
       "status": "queued",
