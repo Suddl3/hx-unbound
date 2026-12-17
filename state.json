@@ -10081,7 +10081,7 @@
       "sent_at": "2026-12-17T05:57:34Z"
     },
     "Suddl3/hx-edit-unbound:pr:84": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:84",
         "repo": "Suddl3/hx-edit-unbound",
@@ -10089,7 +10089,9 @@
         "title": "#84 Floor settings: keep everything on one screen with a split preset",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/84",
         "at": "2026-12-17T01:23:16Z"
-      }
+      },
+      "message_id": "1583000195723956265",
+      "sent_at": "2026-12-17T05:57:37Z"
     }
   }
 }
