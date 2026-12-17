@@ -10276,7 +10276,7 @@
       "sent_at": "2026-12-17T18:29:24Z"
     },
     "wisemandenny/hxtra:pr:412": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:412",
         "repo": "wisemandenny/hxtra",
@@ -10284,7 +10284,9 @@
         "title": "#412 docs: HX Stomp XL view table and Command Center open; Breathing Line XL fixes",
         "url": "https://github.com/wisemandenny/hxtra/pull/412",
         "at": "2026-12-17T16:11:11Z"
-      }
+      },
+      "message_id": "1583189404833546467",
+      "sent_at": "2026-12-17T18:29:28Z"
     },
     "wisemandenny/hxtra:pr-opened:415": {
       "status": "queued",
