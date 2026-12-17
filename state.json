@@ -9938,7 +9938,7 @@
       "sent_at": "2026-12-17T00:10:43Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:82": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:82",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9946,7 +9946,9 @@
         "title": "#82 Store captures outside the library keep their picture",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/82",
         "at": "2026-12-17T00:05:48Z"
-      }
+      },
+      "message_id": "1582912907652501790",
+      "sent_at": "2026-12-17T00:10:46Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:83": {
       "status": "queued",
