@@ -10380,7 +10380,7 @@
       "sent_at": "2026-12-17T18:29:56Z"
     },
     "wisemandenny/hxtra:pr-opened:417": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:417",
         "repo": "wisemandenny/hxtra",
@@ -10388,7 +10388,9 @@
         "title": "#417 Long press: Hold Time for every footswitch hold, and a twice-blink after a hold action",
         "url": "https://github.com/wisemandenny/hxtra/pull/417",
         "at": "2026-12-17T18:19:59Z"
-      }
+      },
+      "message_id": "1583189536698146827",
+      "sent_at": "2026-12-17T18:29:59Z"
     }
   }
 }
