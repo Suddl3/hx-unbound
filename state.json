@@ -10172,7 +10172,7 @@
       "sent_at": "2026-12-17T18:28:53Z"
     },
     "wisemandenny/hxtra:pr-opened:410": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:410",
         "repo": "wisemandenny/hxtra",
@@ -10180,7 +10180,9 @@
         "title": "#410 HX Stomp XL: the Command Center's SNAP selects as stock, never flipping the bank",
         "url": "https://github.com/wisemandenny/hxtra/pull/410",
         "at": "2026-12-17T15:50:24Z"
-      }
+      },
+      "message_id": "1583189272935010438",
+      "sent_at": "2026-12-17T18:28:57Z"
     },
     "wisemandenny/hxtra:pr-opened:411": {
       "status": "queued",
