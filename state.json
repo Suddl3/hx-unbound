@@ -9821,7 +9821,7 @@
       "sent_at": "2026-12-17T00:10:09Z"
     },
     "wisemandenny/hxtra:pr:397": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:397",
         "repo": "wisemandenny/hxtra",
@@ -9829,7 +9829,9 @@
         "title": "#397 patch_menu: refuse writes to the old layout globals, and name the right layout in the base check",
         "url": "https://github.com/wisemandenny/hxtra/pull/397",
         "at": "2026-12-16T20:31:58Z"
-      }
+      },
+      "message_id": "1582912767730516121",
+      "sent_at": "2026-12-17T00:10:13Z"
     },
     "wisemandenny/hxtra:pr-opened:398": {
       "status": "queued",
