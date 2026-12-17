@@ -10120,7 +10120,7 @@
       "sent_at": "2026-12-17T13:13:01Z"
     },
     "allansomensi/openhx:pr:17": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "allansomensi/openhx:pr:17",
         "repo": "allansomensi/openhx",
