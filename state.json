@@ -9912,7 +9912,7 @@
       "sent_at": "2026-12-17T00:10:34Z"
     },
     "wisemandenny/hxtra:pr-opened:402": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:402",
         "repo": "wisemandenny/hxtra",
@@ -9920,7 +9920,9 @@
         "title": "#402 fix: start xl metronome blocks off",
         "url": "https://github.com/wisemandenny/hxtra/pull/402",
         "at": "2026-12-16T22:19:26Z"
-      }
+      },
+      "message_id": "1582912878070202421",
+      "sent_at": "2026-12-17T00:10:39Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:81": {
       "status": "queued",
