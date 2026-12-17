@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-17T05:56:49Z",
+      "checked_at": "2026-12-17T13:12:33Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -10092,6 +10092,61 @@
       },
       "message_id": "1583000195723956265",
       "sent_at": "2026-12-17T05:57:37Z"
+    },
+    "wisemandenny/hxtra:pr-opened:407": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:407",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#407 feat: add xl tuner sharp note names",
+        "url": "https://github.com/wisemandenny/hxtra/pull/407",
+        "at": "2026-12-17T07:14:30Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:408": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:408",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#408 More Blocks: the Lower Knob's serial/parallel switch marks the preset edited",
+        "url": "https://github.com/wisemandenny/hxtra/pull/408",
+        "at": "2026-12-17T08:28:48Z"
+      }
+    },
+    "allansomensi/openhx:pr:17": {
+      "status": "queued",
+      "event": {
+        "key": "allansomensi/openhx:pr:17",
+        "repo": "allansomensi/openhx",
+        "kind": "Merged pull request",
+        "title": "#17 feat: read the active preset's blocks (first draft)",
+        "url": "https://github.com/allansomensi/openhx/pull/17",
+        "at": "2026-12-17T12:34:22Z"
+      }
+    },
+    "allansomensi/openhx:pr:19": {
+      "status": "queued",
+      "event": {
+        "key": "allansomensi/openhx:pr:19",
+        "repo": "allansomensi/openhx",
+        "kind": "Merged pull request",
+        "title": "#19 feat: edit the active preset's blocks",
+        "url": "https://github.com/allansomensi/openhx/pull/19",
+        "at": "2026-12-17T12:52:12Z"
+      }
+    },
+    "allansomensi/openhx:release:486395062": {
+      "status": "queued",
+      "event": {
+        "key": "allansomensi/openhx:release:486395062",
+        "repo": "allansomensi/openhx",
+        "kind": "Release",
+        "title": "v0.4.0",
+        "url": "https://github.com/allansomensi/openhx/releases/tag/v0.4.0",
+        "at": "2026-12-17T13:12:39Z"
+      }
     }
   }
 }
