@@ -10302,7 +10302,7 @@
       "sent_at": "2026-12-17T18:29:32Z"
     },
     "wisemandenny/hxtra:pr:413": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:413",
         "repo": "wisemandenny/hxtra",
@@ -10310,7 +10310,9 @@
         "title": "#413 Keep HXtra's settings when HX Edit restores the Global Settings",
         "url": "https://github.com/wisemandenny/hxtra/pull/413",
         "at": "2026-12-17T17:16:23Z"
-      }
+      },
+      "message_id": "1583189436466991166",
+      "sent_at": "2026-12-17T18:29:36Z"
     },
     "wisemandenny/hxtra:pr:415": {
       "status": "queued",
