@@ -10016,7 +10016,7 @@
       "sent_at": "2026-12-17T05:57:18Z"
     },
     "wisemandenny/hxtra:pr:401": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:401",
         "repo": "wisemandenny/hxtra",
@@ -10024,7 +10024,9 @@
         "title": "#401 DI Blend on path A's Output block (HX_DI_BLEND)",
         "url": "https://github.com/wisemandenny/hxtra/pull/401",
         "at": "2026-12-17T01:37:12Z"
-      }
+      },
+      "message_id": "1583000129324191805",
+      "sent_at": "2026-12-17T05:57:21Z"
     },
     "wisemandenny/hxtra:pr-opened:406": {
       "status": "queued",
