@@ -10133,7 +10133,7 @@
       "sent_at": "2026-12-17T13:13:05Z"
     },
     "allansomensi/openhx:pr:19": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "allansomensi/openhx:pr:19",
         "repo": "allansomensi/openhx",
@@ -10141,7 +10141,9 @@
         "title": "#19 feat: edit the active preset's blocks",
         "url": "https://github.com/allansomensi/openhx/pull/19",
         "at": "2026-12-17T12:52:12Z"
-      }
+      },
+      "message_id": "1583109801494319125",
+      "sent_at": "2026-12-17T13:13:09Z"
     },
     "allansomensi/openhx:release:486395062": {
       "status": "queued",
