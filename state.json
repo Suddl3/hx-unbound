@@ -9795,7 +9795,7 @@
       "sent_at": "2026-12-17T00:10:01Z"
     },
     "wisemandenny/hxtra:pr:396": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:396",
         "repo": "wisemandenny/hxtra",
@@ -9803,7 +9803,9 @@
         "title": "#396 Docs and setup page: release tags in CHANGELOG, RAM_RUN.md on HXtra's page, fuller RAM-run help",
         "url": "https://github.com/wisemandenny/hxtra/pull/396",
         "at": "2026-12-16T19:44:18Z"
-      }
+      },
+      "message_id": "1582912736264855658",
+      "sent_at": "2026-12-17T00:10:05Z"
     },
     "wisemandenny/hxtra:pr-opened:397": {
       "status": "queued",
