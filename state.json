@@ -10146,7 +10146,7 @@
       "sent_at": "2026-12-17T13:13:09Z"
     },
     "allansomensi/openhx:release:486395062": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "allansomensi/openhx:release:486395062",
         "repo": "allansomensi/openhx",
