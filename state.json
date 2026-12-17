@@ -10003,7 +10003,7 @@
       "sent_at": "2026-12-17T05:57:14Z"
     },
     "wisemandenny/hxtra:pr-opened:405": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:405",
         "repo": "wisemandenny/hxtra",
@@ -10011,7 +10011,9 @@
         "title": "#405 More snapshots: a set edit buffer made while 4\u20136 played goes back to them",
         "url": "https://github.com/wisemandenny/hxtra/pull/405",
         "at": "2026-12-17T01:24:15Z"
-      }
+      },
+      "message_id": "1583000115784978456",
+      "sent_at": "2026-12-17T05:57:18Z"
     },
     "wisemandenny/hxtra:pr:401": {
       "status": "queued",
