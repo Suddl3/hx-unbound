@@ -9990,7 +9990,7 @@
       "sent_at": "2026-12-17T05:57:11Z"
     },
     "Suddl3/hx-unbound-floor:pr:81": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:81",
         "repo": "Suddl3/hx-unbound-floor",
@@ -9998,7 +9998,9 @@
         "title": "#81 Builder page: NAM A2 Lite costs the same with NAM Full",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/81",
         "at": "2026-12-17T04:17:06Z"
-      }
+      },
+      "message_id": "1583000100160929803",
+      "sent_at": "2026-12-17T05:57:14Z"
     },
     "wisemandenny/hxtra:pr-opened:405": {
       "status": "queued",
