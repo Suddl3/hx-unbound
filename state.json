@@ -9847,7 +9847,7 @@
       "sent_at": "2026-12-17T00:10:16Z"
     },
     "wisemandenny/hxtra:pr:398": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:398",
         "repo": "wisemandenny/hxtra",
@@ -9855,7 +9855,9 @@
         "title": "#398 HX Stomp XL: snapshot bank reset on load, second save writer, Preset LED Color tiles, Play repaint, BPM beat time",
         "url": "https://github.com/wisemandenny/hxtra/pull/398",
         "at": "2026-12-16T21:20:54Z"
-      }
+      },
+      "message_id": "1582912799032614993",
+      "sent_at": "2026-12-17T00:10:20Z"
     },
     "wisemandenny/hxtra:pr-opened:399": {
       "status": "queued",
