@@ -10185,7 +10185,7 @@
       "sent_at": "2026-12-17T18:28:57Z"
     },
     "wisemandenny/hxtra:pr-opened:411": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:411",
         "repo": "wisemandenny/hxtra",
@@ -10193,7 +10193,9 @@
         "title": "#411 Distortion Mix: Frequency, Mode and Mix on the mono distortions, with Auto-Gain",
         "url": "https://github.com/wisemandenny/hxtra/pull/411",
         "at": "2026-12-17T15:56:54Z"
-      }
+      },
+      "message_id": "1583189289641185484",
+      "sent_at": "2026-12-17T18:29:00Z"
     },
     "wisemandenny/hxtra:pr:390": {
       "status": "queued",
