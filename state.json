@@ -10315,7 +10315,7 @@
       "sent_at": "2026-12-17T18:29:36Z"
     },
     "wisemandenny/hxtra:pr:415": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:415",
         "repo": "wisemandenny/hxtra",
@@ -10323,7 +10323,9 @@
         "title": "#415 More Snapshots: snapshots 4\u20136 send MIDI CC 69 values 3\u20135",
         "url": "https://github.com/wisemandenny/hxtra/pull/415",
         "at": "2026-12-17T17:32:07Z"
-      }
+      },
+      "message_id": "1583189452593827952",
+      "sent_at": "2026-12-17T18:29:39Z"
     },
     "wisemandenny/hxtra:pr-opened:416": {
       "status": "queued",
