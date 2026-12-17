@@ -9756,7 +9756,7 @@
       "sent_at": "2026-12-17T00:09:51Z"
     },
     "wisemandenny/hxtra:pr:381": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:381",
         "repo": "wisemandenny/hxtra",
@@ -9764,7 +9764,9 @@
         "title": "#381 More Blocks: switch serial and parallel in place, under stock's mute (#373)",
         "url": "https://github.com/wisemandenny/hxtra/pull/381",
         "at": "2026-12-16T18:55:02Z"
-      }
+      },
+      "message_id": "1582912690064724160",
+      "sent_at": "2026-12-17T00:09:54Z"
     },
     "wisemandenny/hxtra:pr:394": {
       "status": "queued",
