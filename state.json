@@ -10328,7 +10328,7 @@
       "sent_at": "2026-12-17T18:29:39Z"
     },
     "wisemandenny/hxtra:pr-opened:416": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:416",
         "repo": "wisemandenny/hxtra",
@@ -10336,7 +10336,9 @@
         "title": "#416 Lit Snapshot Switches: cycling Snpsht footswitches show the playing snapshot",
         "url": "https://github.com/wisemandenny/hxtra/pull/416",
         "at": "2026-12-17T17:39:07Z"
-      }
+      },
+      "message_id": "1583189469258055922",
+      "sent_at": "2026-12-17T18:29:44Z"
     },
     "wisemandenny/hxtra:pr:416": {
       "status": "queued",
