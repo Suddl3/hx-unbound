@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-16T17:59:12Z",
+      "checked_at": "2026-12-17T00:09:24Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -9715,6 +9715,215 @@
       },
       "message_id": "1582819700465860710",
       "sent_at": "2026-12-16T18:00:24Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:79": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:79",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#79 Firmware map: what stock 3.80.0 reaches on the eMMC",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/79",
+        "at": "2026-12-16T18:51:55Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:79": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:79",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#79 Firmware map: what stock 3.80.0 reaches on the eMMC",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/79",
+        "at": "2026-12-16T20:16:46Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:80": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:80",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#80 One --meter for every build, and NAM Full's A2 Lite at 3250",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/80",
+        "at": "2026-12-16T21:53:26Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:381": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:381",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#381 More Blocks: switch serial and parallel in place, under stock's mute (#373)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/381",
+        "at": "2026-12-16T18:55:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:394": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:394",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#394 CI: firmware tests for #381",
+        "url": "https://github.com/wisemandenny/hxtra/pull/394",
+        "at": "2026-12-16T18:55:04Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:396": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:396",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#396 Docs and setup page: release tags in CHANGELOG, RAM_RUN.md on HXtra's page, fuller RAM-run help",
+        "url": "https://github.com/wisemandenny/hxtra/pull/396",
+        "at": "2026-12-16T19:38:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:396": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:396",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#396 Docs and setup page: release tags in CHANGELOG, RAM_RUN.md on HXtra's page, fuller RAM-run help",
+        "url": "https://github.com/wisemandenny/hxtra/pull/396",
+        "at": "2026-12-16T19:44:18Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:397": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:397",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#397 patch_menu: refuse writes to the old layout globals, and name the right layout in the base check",
+        "url": "https://github.com/wisemandenny/hxtra/pull/397",
+        "at": "2026-12-16T20:12:10Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:397": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:397",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#397 patch_menu: refuse writes to the old layout globals, and name the right layout in the base check",
+        "url": "https://github.com/wisemandenny/hxtra/pull/397",
+        "at": "2026-12-16T20:31:58Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:398": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:398",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#398 HX Stomp XL: snapshot bank reset on load, second save writer, Preset LED Color tiles, Play repaint, BPM beat time",
+        "url": "https://github.com/wisemandenny/hxtra/pull/398",
+        "at": "2026-12-16T20:37:07Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:398": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:398",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#398 HX Stomp XL: snapshot bank reset on load, second save writer, Preset LED Color tiles, Play repaint, BPM beat time",
+        "url": "https://github.com/wisemandenny/hxtra/pull/398",
+        "at": "2026-12-16T21:20:54Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:399": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:399",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#399 CI: firmware tests for #383",
+        "url": "https://github.com/wisemandenny/hxtra/pull/399",
+        "at": "2026-12-16T21:29:40Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:383": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:383",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#383 EXP display: keep the value MIDI CC 1 and 2 set until the next preset load",
+        "url": "https://github.com/wisemandenny/hxtra/pull/383",
+        "at": "2026-12-16T21:39:57Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:399": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:399",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#399 CI: firmware tests for #383",
+        "url": "https://github.com/wisemandenny/hxtra/pull/399",
+        "at": "2026-12-16T21:39:59Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:401": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:401",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#401 DI Blend on path A's Output block (HX_DI_BLEND)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/401",
+        "at": "2026-12-16T21:40:56Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:402": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:402",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#402 fix: start xl metronome blocks off",
+        "url": "https://github.com/wisemandenny/hxtra/pull/402",
+        "at": "2026-12-16T22:19:26Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:81": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:81",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#81 One amp, one number: send an amp with all its versions (HX Edit side, draft)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/81",
+        "at": "2026-12-16T20:01:42Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:82": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:82",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#82 Store captures outside the library keep their picture",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/82",
+        "at": "2026-12-17T00:05:48Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:83": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:83",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#83 Floor settings: don't put back a setting the old firmware didn't have",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/83",
+        "at": "2026-12-17T00:05:53Z"
+      }
     }
   }
 }
