@@ -10198,7 +10198,7 @@
       "sent_at": "2026-12-17T18:29:00Z"
     },
     "wisemandenny/hxtra:pr:390": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:390",
         "repo": "wisemandenny/hxtra",
@@ -10206,7 +10206,9 @@
         "title": "#390 Long press: FS4/FS5 Hold in every footswitch mode, as their taps (#299)",
         "url": "https://github.com/wisemandenny/hxtra/pull/390",
         "at": "2026-12-17T16:05:57Z"
-      }
+      },
+      "message_id": "1583189304988012769",
+      "sent_at": "2026-12-17T18:29:04Z"
     },
     "wisemandenny/hxtra:pr:409": {
       "status": "queued",
