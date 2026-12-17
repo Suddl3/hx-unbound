@@ -10146,7 +10146,7 @@
       "sent_at": "2026-12-17T13:13:09Z"
     },
     "allansomensi/openhx:release:486395062": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "allansomensi/openhx:release:486395062",
         "repo": "allansomensi/openhx",
@@ -10154,7 +10154,9 @@
         "title": "v0.4.0",
         "url": "https://github.com/allansomensi/openhx/releases/tag/v0.4.0",
         "at": "2026-12-17T13:12:39Z"
-      }
+      },
+      "message_id": "1583109818548490315",
+      "sent_at": "2026-12-17T13:13:13Z"
     }
   }
 }
