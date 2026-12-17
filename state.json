@@ -10094,7 +10094,7 @@
       "sent_at": "2026-12-17T05:57:37Z"
     },
     "wisemandenny/hxtra:pr-opened:407": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:407",
         "repo": "wisemandenny/hxtra",
@@ -10102,7 +10102,9 @@
         "title": "#407 feat: add xl tuner sharp note names",
         "url": "https://github.com/wisemandenny/hxtra/pull/407",
         "at": "2026-12-17T07:14:30Z"
-      }
+      },
+      "message_id": "1583109746821701726",
+      "sent_at": "2026-12-17T13:12:57Z"
     },
     "wisemandenny/hxtra:pr-opened:408": {
       "status": "queued",
