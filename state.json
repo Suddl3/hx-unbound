@@ -9717,7 +9717,7 @@
       "sent_at": "2026-12-16T18:00:24Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:79": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:79",
         "repo": "Suddl3/hx-unbound-floor",
@@ -9725,7 +9725,9 @@
         "title": "#79 Firmware map: what stock 3.80.0 reaches on the eMMC",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/79",
         "at": "2026-12-16T18:51:55Z"
-      }
+      },
+      "message_id": "1582912642815762453",
+      "sent_at": "2026-12-17T00:09:43Z"
     },
     "Suddl3/hx-unbound-floor:pr:79": {
       "status": "queued",
