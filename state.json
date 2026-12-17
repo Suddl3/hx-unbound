@@ -9951,7 +9951,7 @@
       "sent_at": "2026-12-17T00:10:46Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:83": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:83",
         "repo": "Suddl3/hx-edit-unbound",
@@ -9959,7 +9959,9 @@
         "title": "#83 Floor settings: don't put back a setting the old firmware didn't have",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/83",
         "at": "2026-12-17T00:05:53Z"
-      }
+      },
+      "message_id": "1582912922483433514",
+      "sent_at": "2026-12-17T00:10:50Z"
     }
   }
 }
