@@ -10458,7 +10458,7 @@
       "sent_at": "2026-12-18T09:41:32Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:87": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:87",
         "repo": "Suddl3/hx-edit-unbound",
@@ -10466,7 +10466,9 @@
         "title": "#87 NAM workflow: empty NAM blocks, Browse TONE3000, Full by a click, one naming",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/87",
         "at": "2026-12-18T05:25:28Z"
-      }
+      },
+      "message_id": "1583418948810969230",
+      "sent_at": "2026-12-18T09:41:36Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:88": {
       "status": "queued",
