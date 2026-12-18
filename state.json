@@ -10549,7 +10549,7 @@
       "sent_at": "2026-12-18T20:38:10Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:86": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:86",
         "repo": "Suddl3/hx-unbound-floor",
@@ -10557,7 +10557,9 @@
         "title": "#86 Metronome for the Floor (METRONOME=1, off by default)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/86",
         "at": "2026-12-18T20:03:36Z"
-      }
+      },
+      "message_id": "1583584195199111259",
+      "sent_at": "2026-12-18T20:38:13Z"
     },
     "wisemandenny/hxtra:pr:421": {
       "status": "queued",
