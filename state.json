@@ -10575,7 +10575,7 @@
       "sent_at": "2026-12-18T20:38:17Z"
     },
     "wisemandenny/hxtra:pr-opened:423": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:423",
         "repo": "wisemandenny/hxtra",
@@ -10583,7 +10583,9 @@
         "title": "#423 GR meter: Segment Size Number shows the reduction as a number only (-18.1db)",
         "url": "https://github.com/wisemandenny/hxtra/pull/423",
         "at": "2026-12-18T18:07:30Z"
-      }
+      },
+      "message_id": "1583584223724568698",
+      "sent_at": "2026-12-18T20:38:20Z"
     },
     "wisemandenny/hxtra:pr:417": {
       "status": "queued",
