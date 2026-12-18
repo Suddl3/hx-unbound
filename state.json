@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-18T16:16:49Z",
+      "checked_at": "2026-12-18T20:37:46Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -10508,6 +10508,116 @@
       },
       "message_id": "1583518528030507171",
       "sent_at": "2026-12-18T16:17:17Z"
+    },
+    "Suddl3/hx-unbound-floor:pr:83": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:83",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#83 Settings packs: room for more Unbound settings, the five existing ones moved",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/83",
+        "at": "2026-12-18T16:34:13Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:85": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:85",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#85 Builder references: a short list of 12 mixes instead of all 194",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/85",
+        "at": "2026-12-18T19:11:55Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:85": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:85",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#85 Builder references: a short list of 12 mixes instead of all 194",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/85",
+        "at": "2026-12-18T19:25:46Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:86": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:86",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#86 Metronome for the Floor (METRONOME=1, off by default)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/86",
+        "at": "2026-12-18T20:03:36Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:421": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:421",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#421 Release cache build: one pass and image pins, about 3 h to 1 h at 2,098 combinations",
+        "url": "https://github.com/wisemandenny/hxtra/pull/421",
+        "at": "2026-12-18T17:24:34Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:423": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:423",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#423 GR meter: Segment Size Number shows the reduction as a number only (-18.1db)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/423",
+        "at": "2026-12-18T18:07:30Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:417": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:417",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#417 Long press: Hold Time for every footswitch hold",
+        "url": "https://github.com/wisemandenny/hxtra/pull/417",
+        "at": "2026-12-18T18:24:00Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:424": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:424",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#424 Long press: blink the held switch's LED twice when a Hold action lands",
+        "url": "https://github.com/wisemandenny/hxtra/pull/424",
+        "at": "2026-12-18T18:33:28Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:426": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:426",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#426 Setup page: offer 2 NAM slots at most",
+        "url": "https://github.com/wisemandenny/hxtra/pull/426",
+        "at": "2026-12-18T20:26:32Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:426": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:426",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#426 Setup page: offer 2 NAM slots at most",
+        "url": "https://github.com/wisemandenny/hxtra/pull/426",
+        "at": "2026-12-18T20:37:29Z"
+      }
     }
   }
 }
