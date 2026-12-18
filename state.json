@@ -10471,7 +10471,7 @@
       "sent_at": "2026-12-18T09:41:36Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:88": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:88",
         "repo": "Suddl3/hx-edit-unbound",
@@ -10479,7 +10479,9 @@
         "title": "#88 Floor settings page: read the Unbound settings from the Floor's own list",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/88",
         "at": "2026-12-18T09:35:23Z"
-      }
+      },
+      "message_id": "1583418966477643877",
+      "sent_at": "2026-12-18T09:41:40Z"
     }
   }
 }
