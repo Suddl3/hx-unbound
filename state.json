@@ -10432,7 +10432,7 @@
       "sent_at": "2026-12-18T09:41:25Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:83": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:83",
         "repo": "Suddl3/hx-unbound-floor",
@@ -10440,7 +10440,9 @@
         "title": "#83 Settings packs: room for more Unbound settings, the five existing ones moved",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/83",
         "at": "2026-12-18T09:35:17Z"
-      }
+      },
+      "message_id": "1583418920440827917",
+      "sent_at": "2026-12-18T09:41:29Z"
     },
     "wisemandenny/hxtra:pr-opened:420": {
       "status": "queued",
