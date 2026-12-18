@@ -10393,7 +10393,7 @@
       "sent_at": "2026-12-17T18:29:59Z"
     },
     "wisemandenny/hxtra:pr-opened:418": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:418",
         "repo": "wisemandenny/hxtra",
@@ -10401,7 +10401,9 @@
         "title": "#418 feat: persist gate input sidechain preference",
         "url": "https://github.com/wisemandenny/hxtra/pull/418",
         "at": "2026-12-17T22:58:07Z"
-      }
+      },
+      "message_id": "1583308776335740949",
+      "sent_at": "2026-12-18T02:23:49Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:85": {
       "status": "queued",
