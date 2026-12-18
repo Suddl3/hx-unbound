@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-17T22:49:57Z",
+      "checked_at": "2026-12-18T02:23:32Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -10391,6 +10391,28 @@
       },
       "message_id": "1583189536698146827",
       "sent_at": "2026-12-17T18:29:59Z"
+    },
+    "wisemandenny/hxtra:pr-opened:418": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:418",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#418 feat: persist gate input sidechain preference",
+        "url": "https://github.com/wisemandenny/hxtra/pull/418",
+        "at": "2026-12-17T22:58:07Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:85": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:85",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#85 Preview on a store Floor borrows a free store number",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/85",
+        "at": "2026-12-17T22:56:03Z"
+      }
     }
   }
 }
