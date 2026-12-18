@@ -10406,7 +10406,7 @@
       "sent_at": "2026-12-18T02:23:49Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:85": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:85",
         "repo": "Suddl3/hx-edit-unbound",
@@ -10414,7 +10414,9 @@
         "title": "#85 Preview on a store Floor borrows a free store number",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/85",
         "at": "2026-12-17T22:56:03Z"
-      }
+      },
+      "message_id": "1583308789980074085",
+      "sent_at": "2026-12-18T02:23:52Z"
     }
   }
 }
