@@ -10601,7 +10601,7 @@
       "sent_at": "2026-12-18T20:38:24Z"
     },
     "wisemandenny/hxtra:pr-opened:424": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:424",
         "repo": "wisemandenny/hxtra",
@@ -10609,7 +10609,9 @@
         "title": "#424 Long press: blink the held switch's LED twice when a Hold action lands",
         "url": "https://github.com/wisemandenny/hxtra/pull/424",
         "at": "2026-12-18T18:33:28Z"
-      }
+      },
+      "message_id": "1583584257153048647",
+      "sent_at": "2026-12-18T20:38:28Z"
     },
     "wisemandenny/hxtra:pr-opened:426": {
       "status": "queued",
