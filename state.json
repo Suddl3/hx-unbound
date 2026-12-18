@@ -10588,7 +10588,7 @@
       "sent_at": "2026-12-18T20:38:20Z"
     },
     "wisemandenny/hxtra:pr:417": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:417",
         "repo": "wisemandenny/hxtra",
@@ -10596,7 +10596,9 @@
         "title": "#417 Long press: Hold Time for every footswitch hold",
         "url": "https://github.com/wisemandenny/hxtra/pull/417",
         "at": "2026-12-18T18:24:00Z"
-      }
+      },
+      "message_id": "1583584239541293127",
+      "sent_at": "2026-12-18T20:38:24Z"
     },
     "wisemandenny/hxtra:pr-opened:424": {
       "status": "queued",
