@@ -10562,7 +10562,7 @@
       "sent_at": "2026-12-18T20:38:13Z"
     },
     "wisemandenny/hxtra:pr:421": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:421",
         "repo": "wisemandenny/hxtra",
@@ -10570,7 +10570,9 @@
         "title": "#421 Release cache build: one pass and image pins, about 3 h to 1 h at 2,098 combinations",
         "url": "https://github.com/wisemandenny/hxtra/pull/421",
         "at": "2026-12-18T17:24:34Z"
-      }
+      },
+      "message_id": "1583584210072117450",
+      "sent_at": "2026-12-18T20:38:17Z"
     },
     "wisemandenny/hxtra:pr-opened:423": {
       "status": "queued",
