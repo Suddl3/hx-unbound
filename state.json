@@ -10614,7 +10614,7 @@
       "sent_at": "2026-12-18T20:38:28Z"
     },
     "wisemandenny/hxtra:pr-opened:426": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:426",
         "repo": "wisemandenny/hxtra",
@@ -10622,7 +10622,9 @@
         "title": "#426 Setup page: offer 2 NAM slots at most",
         "url": "https://github.com/wisemandenny/hxtra/pull/426",
         "at": "2026-12-18T20:26:32Z"
-      }
+      },
+      "message_id": "1583584274953674894",
+      "sent_at": "2026-12-18T20:38:32Z"
     },
     "wisemandenny/hxtra:pr:426": {
       "status": "queued",
