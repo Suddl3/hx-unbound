@@ -10445,7 +10445,7 @@
       "sent_at": "2026-12-18T09:41:29Z"
     },
     "wisemandenny/hxtra:pr-opened:420": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:420",
         "repo": "wisemandenny/hxtra",
@@ -10453,7 +10453,9 @@
         "title": "#420 WIP - Long press: a MIDI CC 20..24 message presses FS6..FS10 once, whatever its value",
         "url": "https://github.com/wisemandenny/hxtra/pull/420",
         "at": "2026-12-18T08:56:59Z"
-      }
+      },
+      "message_id": "1583418933929713787",
+      "sent_at": "2026-12-18T09:41:32Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:87": {
       "status": "queued",
