@@ -10523,7 +10523,7 @@
       "sent_at": "2026-12-18T20:38:03Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:85": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:85",
         "repo": "Suddl3/hx-unbound-floor",
@@ -10531,7 +10531,9 @@
         "title": "#85 Builder references: a short list of 12 mixes instead of all 194",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/85",
         "at": "2026-12-18T19:11:55Z"
-      }
+      },
+      "message_id": "1583584166149357689",
+      "sent_at": "2026-12-18T20:38:06Z"
     },
     "Suddl3/hx-unbound-floor:pr:85": {
       "status": "queued",
