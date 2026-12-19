@@ -10939,7 +10939,7 @@
       "sent_at": "2026-12-19T17:40:24Z"
     },
     "wisemandenny/hxtra:pr:423": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:423",
         "repo": "wisemandenny/hxtra",
@@ -10947,7 +10947,9 @@
         "title": "#423 GR meter: Number and Show dB as text at the middle line (-18.1dB, -24dB)",
         "url": "https://github.com/wisemandenny/hxtra/pull/423",
         "at": "2026-12-19T15:28:40Z"
-      }
+      },
+      "message_id": "1583901846127255655",
+      "sent_at": "2026-12-19T17:40:27Z"
     },
     "wisemandenny/hxtra:pr-opened:436": {
       "status": "queued",
