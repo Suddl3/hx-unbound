@@ -10874,7 +10874,7 @@
       "sent_at": "2026-12-19T06:17:26Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:88": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:88",
         "repo": "Suddl3/hx-unbound-floor",
@@ -10882,7 +10882,9 @@
         "title": "#88 README: a list of what we've added that stock firmware doesn't have",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/88",
         "at": "2026-12-19T04:26:50Z"
-      }
+      },
+      "message_id": "1583729970990153802",
+      "sent_at": "2026-12-19T06:17:29Z"
     }
   }
 }
