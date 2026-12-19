@@ -10653,7 +10653,7 @@
       "sent_at": "2026-12-19T00:33:21Z"
     },
     "wisemandenny/hxtra:pr-opened:427": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:427",
         "repo": "wisemandenny/hxtra",
