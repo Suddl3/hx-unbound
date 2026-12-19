@@ -10692,7 +10692,7 @@
       "sent_at": "2026-12-19T00:33:33Z"
     },
     "wisemandenny/hxtra:pr:402": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:402",
         "repo": "wisemandenny/hxtra",
@@ -10700,7 +10700,9 @@
         "title": "#402 fix: start xl metronome blocks off",
         "url": "https://github.com/wisemandenny/hxtra/pull/402",
         "at": "2026-12-18T21:53:53Z"
-      }
+      },
+      "message_id": "1583643432956600361",
+      "sent_at": "2026-12-19T00:33:37Z"
     },
     "wisemandenny/hxtra:pr:429": {
       "status": "queued",
