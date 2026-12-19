@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-19T17:39:56Z",
+      "checked_at": "2026-12-19T21:23:18Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -11028,6 +11028,83 @@
       },
       "message_id": "1583901923952820265",
       "sent_at": "2026-12-19T17:40:46Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:91": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:91",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#91 Tuner Trails also when path 1 feeds path 2 (#84)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/91",
+        "at": "2026-12-19T21:08:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:437": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:437",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#437 CI: firmware tests for #406",
+        "url": "https://github.com/wisemandenny/hxtra/pull/437",
+        "at": "2026-12-19T17:44:38Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:406": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:406",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#406 More Blocks: tail presets, row B's cells past the Merge in series after row A's (#280)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/406",
+        "at": "2026-12-19T20:47:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:437": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:437",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#437 CI: firmware tests for #406",
+        "url": "https://github.com/wisemandenny/hxtra/pull/437",
+        "at": "2026-12-19T20:47:16Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:438": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:438",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#438 DI Blend: send USB In 1/2 Trim's type (0x99), not setting 3's",
+        "url": "https://github.com/wisemandenny/hxtra/pull/438",
+        "at": "2026-12-19T20:59:35Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:439": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:439",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#439 v2.0 docs: HX Stomp XL in the README, device notes, bug form",
+        "url": "https://github.com/wisemandenny/hxtra/pull/439",
+        "at": "2026-12-19T21:12:05Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:439": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:439",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#439 v2.0 docs: HX Stomp XL in the README, device notes, bug form",
+        "url": "https://github.com/wisemandenny/hxtra/pull/439",
+        "at": "2026-12-19T21:20:37Z"
+      }
     }
   }
 }
