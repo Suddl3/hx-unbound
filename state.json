@@ -11095,7 +11095,7 @@
       "sent_at": "2026-12-19T21:23:47Z"
     },
     "wisemandenny/hxtra:pr-opened:439": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:439",
         "repo": "wisemandenny/hxtra",
@@ -11103,7 +11103,9 @@
         "title": "#439 v2.0 docs: HX Stomp XL in the README, device notes, bug form",
         "url": "https://github.com/wisemandenny/hxtra/pull/439",
         "at": "2026-12-19T21:12:05Z"
-      }
+      },
+      "message_id": "1583958059472920697",
+      "sent_at": "2026-12-19T21:23:49Z"
     },
     "wisemandenny/hxtra:pr:439": {
       "status": "queued",
