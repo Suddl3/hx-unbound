@@ -10653,7 +10653,7 @@
       "sent_at": "2026-12-19T00:33:21Z"
     },
     "wisemandenny/hxtra:pr-opened:427": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:427",
         "repo": "wisemandenny/hxtra",
@@ -10661,7 +10661,9 @@
         "title": "#427 Screen mirror: explicit closure types in stomp_render.swift's frame-time expressions",
         "url": "https://github.com/wisemandenny/hxtra/pull/427",
         "at": "2026-12-18T21:18:23Z"
-      }
+      },
+      "message_id": "1583643383933702336",
+      "sent_at": "2026-12-19T00:33:25Z"
     },
     "wisemandenny/hxtra:pr-opened:428": {
       "status": "queued",
