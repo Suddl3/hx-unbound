@@ -10770,7 +10770,7 @@
       "sent_at": "2026-12-19T00:33:55Z"
     },
     "wisemandenny/hxtra:pr-opened:432": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:432",
         "repo": "wisemandenny/hxtra",
@@ -10778,7 +10778,9 @@
         "title": "#432 Footswitch View: the Menu turns the Footswitches screen off",
         "url": "https://github.com/wisemandenny/hxtra/pull/432",
         "at": "2026-12-18T22:56:19Z"
-      }
+      },
+      "message_id": "1583643527068262412",
+      "sent_at": "2026-12-19T00:33:59Z"
     },
     "wisemandenny/hxtra:pr:431": {
       "status": "queued",
