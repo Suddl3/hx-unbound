@@ -10796,7 +10796,7 @@
       "sent_at": "2026-12-19T00:34:03Z"
     },
     "wisemandenny/hxtra:pr:420": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:420",
         "repo": "wisemandenny/hxtra",
@@ -10804,7 +10804,9 @@
         "title": "#420 Long press: a MIDI CC 20..24 message presses FS6..FS10 once, whatever its value",
         "url": "https://github.com/wisemandenny/hxtra/pull/420",
         "at": "2026-12-18T23:50:20Z"
-      }
+      },
+      "message_id": "1583643557183492098",
+      "sent_at": "2026-12-19T00:34:06Z"
     },
     "wisemandenny/hxtra:pr:430": {
       "status": "queued",
