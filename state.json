@@ -10666,7 +10666,7 @@
       "sent_at": "2026-12-19T00:33:25Z"
     },
     "wisemandenny/hxtra:pr-opened:428": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:428",
         "repo": "wisemandenny/hxtra",
@@ -10674,7 +10674,9 @@
         "title": "#428 CI: firmware tests for #407",
         "url": "https://github.com/wisemandenny/hxtra/pull/428",
         "at": "2026-12-18T21:37:48Z"
-      }
+      },
+      "message_id": "1583643401482535046",
+      "sent_at": "2026-12-19T00:33:29Z"
     },
     "wisemandenny/hxtra:pr-opened:429": {
       "status": "queued",
