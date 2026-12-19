@@ -10991,7 +10991,7 @@
       "sent_at": "2026-12-19T17:40:37Z"
     },
     "wisemandenny/hxtra:pr:408": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:408",
         "repo": "wisemandenny/hxtra",
@@ -10999,7 +10999,9 @@
         "title": "#408 More Blocks: the Lower Knob's serial/parallel switch marks the preset edited",
         "url": "https://github.com/wisemandenny/hxtra/pull/408",
         "at": "2026-12-19T17:25:04Z"
-      }
+      },
+      "message_id": "1583901898849910915",
+      "sent_at": "2026-12-19T17:40:40Z"
     },
     "wisemandenny/hxtra:pr:434": {
       "status": "queued",
