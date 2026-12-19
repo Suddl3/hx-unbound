@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-18T20:37:46Z",
+      "checked_at": "2026-12-19T00:33:00Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -10638,6 +10638,193 @@
       },
       "message_id": "1583584291021914316",
       "sent_at": "2026-12-18T20:38:36Z"
+    },
+    "wisemandenny/hxtra:pr:424": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:424",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#424 Long press: blink the held switch's LED twice when a Hold action lands",
+        "url": "https://github.com/wisemandenny/hxtra/pull/424",
+        "at": "2026-12-18T21:05:05Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:427": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:427",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#427 Screen mirror: explicit closure types in stomp_render.swift's frame-time expressions",
+        "url": "https://github.com/wisemandenny/hxtra/pull/427",
+        "at": "2026-12-18T21:18:23Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:428": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:428",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#428 CI: firmware tests for #407",
+        "url": "https://github.com/wisemandenny/hxtra/pull/428",
+        "at": "2026-12-18T21:37:48Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:429": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:429",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#429 CI: firmware tests for #402",
+        "url": "https://github.com/wisemandenny/hxtra/pull/429",
+        "at": "2026-12-18T21:39:00Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:402": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:402",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#402 fix: start xl metronome blocks off",
+        "url": "https://github.com/wisemandenny/hxtra/pull/402",
+        "at": "2026-12-18T21:53:53Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:429": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:429",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#429 CI: firmware tests for #402",
+        "url": "https://github.com/wisemandenny/hxtra/pull/429",
+        "at": "2026-12-18T21:53:55Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:407": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:407",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#407 feat: add xl tuner sharp note names",
+        "url": "https://github.com/wisemandenny/hxtra/pull/407",
+        "at": "2026-12-18T21:54:16Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:428": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:428",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#428 CI: firmware tests for #407",
+        "url": "https://github.com/wisemandenny/hxtra/pull/428",
+        "at": "2026-12-18T21:54:18Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:430": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:430",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#430 CI: firmware tests for #420",
+        "url": "https://github.com/wisemandenny/hxtra/pull/430",
+        "at": "2026-12-18T21:57:36Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:431": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:431",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#431 More Blocks: bind row B for a loading preset even after a refused step",
+        "url": "https://github.com/wisemandenny/hxtra/pull/431",
+        "at": "2026-12-18T22:29:03Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:432": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:432",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#432 Footswitch View: the Menu turns the Footswitches screen off",
+        "url": "https://github.com/wisemandenny/hxtra/pull/432",
+        "at": "2026-12-18T22:56:19Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:431": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:431",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#431 More Blocks: bind row B for a loading preset even after a refused step",
+        "url": "https://github.com/wisemandenny/hxtra/pull/431",
+        "at": "2026-12-18T23:48:51Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:420": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:420",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#420 Long press: a MIDI CC 20..24 message presses FS6..FS10 once, whatever its value",
+        "url": "https://github.com/wisemandenny/hxtra/pull/420",
+        "at": "2026-12-18T23:50:20Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:430": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:430",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#430 CI: firmware tests for #420",
+        "url": "https://github.com/wisemandenny/hxtra/pull/430",
+        "at": "2026-12-18T23:50:22Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:432": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:432",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#432 Footswitch View: the Menu turns the Footswitches screen off",
+        "url": "https://github.com/wisemandenny/hxtra/pull/432",
+        "at": "2026-12-19T00:00:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:433": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:433",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#433 CI: firmware tests for #405",
+        "url": "https://github.com/wisemandenny/hxtra/pull/433",
+        "at": "2026-12-19T00:16:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:434": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:434",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#434 CI: firmware tests for #408",
+        "url": "https://github.com/wisemandenny/hxtra/pull/434",
+        "at": "2026-12-19T00:20:56Z"
+      }
     }
   }
 }
