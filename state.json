@@ -10861,7 +10861,7 @@
       "sent_at": "2026-12-19T00:34:19Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:87": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:87",
         "repo": "Suddl3/hx-unbound-floor",
@@ -10869,7 +10869,9 @@
         "title": "#87 Version knob: knob 1 of a NAM block as Lock / Amp / Version",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/87",
         "at": "2026-12-19T01:41:16Z"
-      }
+      },
+      "message_id": "1583729958239342753",
+      "sent_at": "2026-12-19T06:17:26Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:88": {
       "status": "queued",
