@@ -10783,7 +10783,7 @@
       "sent_at": "2026-12-19T00:33:59Z"
     },
     "wisemandenny/hxtra:pr:431": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:431",
         "repo": "wisemandenny/hxtra",
@@ -10791,7 +10791,9 @@
         "title": "#431 More Blocks: bind row B for a loading preset even after a refused step",
         "url": "https://github.com/wisemandenny/hxtra/pull/431",
         "at": "2026-12-18T23:48:51Z"
-      }
+      },
+      "message_id": "1583643542503424012",
+      "sent_at": "2026-12-19T00:34:03Z"
     },
     "wisemandenny/hxtra:pr:420": {
       "status": "queued",
