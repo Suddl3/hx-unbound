@@ -10952,7 +10952,7 @@
       "sent_at": "2026-12-19T17:40:27Z"
     },
     "wisemandenny/hxtra:pr-opened:436": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:436",
         "repo": "wisemandenny/hxtra",
@@ -10960,7 +10960,9 @@
         "title": "#436 I/O meters: input and output bars and numbers on Home and Edit",
         "url": "https://github.com/wisemandenny/hxtra/pull/436",
         "at": "2026-12-19T15:34:17Z"
-      }
+      },
+      "message_id": "1583901859410612256",
+      "sent_at": "2026-12-19T17:40:31Z"
     },
     "wisemandenny/hxtra:pr:405": {
       "status": "queued",
