@@ -10900,7 +10900,7 @@
       "sent_at": "2026-12-19T17:40:14Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:90": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:90",
         "repo": "Suddl3/hx-unbound-floor",
@@ -10908,7 +10908,9 @@
         "title": "#90 Browsing settings for the Floor: load after a delay or on a press (merge straight after #86)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/90",
         "at": "2026-12-19T13:48:10Z"
-      }
+      },
+      "message_id": "1583901804758831116",
+      "sent_at": "2026-12-19T17:40:17Z"
     },
     "Suddl3/hx-unbound-floor:pr:86": {
       "status": "queued",
