@@ -11056,7 +11056,7 @@
       "sent_at": "2026-12-19T21:23:36Z"
     },
     "wisemandenny/hxtra:pr:406": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:406",
         "repo": "wisemandenny/hxtra",
@@ -11064,7 +11064,9 @@
         "title": "#406 More Blocks: tail presets, row B's cells past the Merge in series after row A's (#280)",
         "url": "https://github.com/wisemandenny/hxtra/pull/406",
         "at": "2026-12-19T20:47:14Z"
-      }
+      },
+      "message_id": "1583958016456400947",
+      "sent_at": "2026-12-19T21:23:39Z"
     },
     "wisemandenny/hxtra:pr:437": {
       "status": "queued",
