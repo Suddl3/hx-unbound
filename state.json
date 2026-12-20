@@ -11316,7 +11316,7 @@
       "sent_at": "2026-12-20T18:28:51Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:102": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:102",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11324,7 +11324,9 @@
         "title": "#102 Look A: no old page number on a Global Settings category with one page",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/102",
         "at": "2026-12-20T18:03:11Z"
-      }
+      },
+      "message_id": "1584276425660305480",
+      "sent_at": "2026-12-20T18:28:54Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:89": {
       "status": "queued",
