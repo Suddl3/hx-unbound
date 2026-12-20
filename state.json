@@ -11225,7 +11225,7 @@
       "sent_at": "2026-12-20T06:25:40Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:96": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:96",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11233,7 +11233,9 @@
         "title": "#96 Look A: DSP meter adds the costs then rounds once; ghost dials wiped after a page with fewer knobs",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/96",
         "at": "2026-12-20T06:45:11Z"
-      }
+      },
+      "message_id": "1584199983471661258",
+      "sent_at": "2026-12-20T13:25:09Z"
     },
     "wisemandenny/hxtra:pr-opened:442": {
       "status": "queued",
