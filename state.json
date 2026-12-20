@@ -11277,7 +11277,7 @@
       "sent_at": "2026-12-20T18:28:42Z"
     },
     "Suddl3/hx-unbound-floor:pr:99": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:99",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11285,7 +11285,9 @@
         "title": "#99 Look A: the joystick press on the NAM row opens NAM's tabs, not Amp's (#97)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/99",
         "at": "2026-12-20T14:52:36Z"
-      }
+      },
+      "message_id": "1584276389228445763",
+      "sent_at": "2026-12-20T18:28:45Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:101": {
       "status": "queued",
