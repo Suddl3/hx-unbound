@@ -11381,7 +11381,7 @@
       "sent_at": "2026-12-20T22:27:46Z"
     },
     "Suddl3/hx-unbound-floor:pr:89": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:89",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11389,7 +11389,9 @@
         "title": "#89 Version store and per-DSP Lite feed (#76 part 3)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/89",
         "at": "2026-12-20T21:19:10Z"
-      }
+      },
+      "message_id": "1584336549909364890",
+      "sent_at": "2026-12-20T22:27:49Z"
     },
     "Suddl3/hx-unbound-floor:pr:91": {
       "status": "queued",
