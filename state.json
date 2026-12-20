@@ -11212,7 +11212,7 @@
       "sent_at": "2026-12-20T06:25:37Z"
     },
     "wisemandenny/hxtra:pr:438": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:438",
         "repo": "wisemandenny/hxtra",
@@ -11220,7 +11220,9 @@
         "title": "#438 DI Blend: send USB In 1/2 Trim's type (0x99), not setting 3's",
         "url": "https://github.com/wisemandenny/hxtra/pull/438",
         "at": "2026-12-20T01:27:52Z"
-      }
+      },
+      "message_id": "1584094418531520543",
+      "sent_at": "2026-12-20T06:25:40Z"
     }
   }
 }
