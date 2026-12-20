@@ -11407,7 +11407,7 @@
       "sent_at": "2026-12-20T22:27:51Z"
     },
     "wisemandenny/hxtra:pr-opened:444": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:444",
         "repo": "wisemandenny/hxtra",
@@ -11415,7 +11415,9 @@
         "title": "#444 Test: freeze repro, a Global Settings write then VIEW (diagnostic)",
         "url": "https://github.com/wisemandenny/hxtra/pull/444",
         "at": "2026-12-20T21:40:08Z"
-      }
+      },
+      "message_id": "1584336573716234292",
+      "sent_at": "2026-12-20T22:27:54Z"
     }
   }
 }
