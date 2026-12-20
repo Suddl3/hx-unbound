@@ -11342,7 +11342,7 @@
       "sent_at": "2026-12-20T18:28:57Z"
     },
     "Suddl3/hx-unbound-floor:pr:92": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:92",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11350,7 +11350,9 @@
         "title": "#92 Floor smoke test: a five-minute check after an install",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/92",
         "at": "2026-12-20T20:06:28Z"
-      }
+      },
+      "message_id": "1584336512940773470",
+      "sent_at": "2026-12-20T22:27:40Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:103": {
       "status": "queued",
