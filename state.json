@@ -11355,7 +11355,7 @@
       "sent_at": "2026-12-20T22:27:40Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:103": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:103",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11363,7 +11363,9 @@
         "title": "#103 Tuner Trails (#91), version store (#89) and the Look A page number fix, merged and regenerated",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/103",
         "at": "2026-12-20T20:41:52Z"
-      }
+      },
+      "message_id": "1584336525196533852",
+      "sent_at": "2026-12-20T22:27:43Z"
     },
     "Suddl3/hx-unbound-floor:pr:103": {
       "status": "queued",
