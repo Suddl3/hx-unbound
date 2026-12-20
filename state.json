@@ -11147,7 +11147,7 @@
       "sent_at": "2026-12-20T01:02:00Z"
     },
     "scottlynn73/hx-effects-nam-lite:release:489552311": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "scottlynn73/hx-effects-nam-lite:release:489552311",
         "repo": "scottlynn73/hx-effects-nam-lite",
@@ -11155,7 +11155,9 @@
         "title": "HX Effects: NAM, Amps and Effects v1.6.0",
         "url": "https://github.com/scottlynn73/hx-effects-nam-lite/releases/tag/v1.6.0",
         "at": "2026-12-19T23:45:55Z"
-      }
+      },
+      "message_id": "1584012980092280926",
+      "sent_at": "2026-12-20T01:02:04Z"
     }
   }
 }
