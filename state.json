@@ -11173,7 +11173,7 @@
       "sent_at": "2026-12-20T06:25:28Z"
     },
     "Suddl3/hx-unbound-floor:pr:93": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:93",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11181,7 +11181,9 @@
         "title": "#93 NAM category, violet and the Version knob on today's main (replaces #82 and #87)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/93",
         "at": "2026-12-20T02:55:52Z"
-      }
+      },
+      "message_id": "1584094378652078185",
+      "sent_at": "2026-12-20T06:25:31Z"
     },
     "Suddl3/hx-unbound-floor:pr:94": {
       "status": "queued",
