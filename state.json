@@ -11290,7 +11290,7 @@
       "sent_at": "2026-12-20T18:28:45Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:101": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:101",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11298,7 +11298,9 @@
         "title": "#101 Firmware map: look_panel.c line references after #99",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/101",
         "at": "2026-12-20T15:31:31Z"
-      }
+      },
+      "message_id": "1584276401756971123",
+      "sent_at": "2026-12-20T18:28:48Z"
     },
     "Suddl3/hx-unbound-floor:pr:101": {
       "status": "queued",
