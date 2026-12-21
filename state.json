@@ -11563,7 +11563,7 @@
       "sent_at": "2026-12-21T19:02:37Z"
     },
     "wisemandenny/hxtra:pr-opened:454": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:454",
         "repo": "wisemandenny/hxtra",
@@ -11571,7 +11571,9 @@
         "title": "#454 GR meter XL: go off once the compressor stops (fixes #449)",
         "url": "https://github.com/wisemandenny/hxtra/pull/454",
         "at": "2026-12-21T14:59:33Z"
-      }
+      },
+      "message_id": "1584647313865842730",
+      "sent_at": "2026-12-21T19:02:41Z"
     },
     "wisemandenny/hxtra:pr-opened:455": {
       "status": "queued",
