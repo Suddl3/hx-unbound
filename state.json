@@ -11446,7 +11446,7 @@
       "sent_at": "2026-12-21T02:11:14Z"
     },
     "wisemandenny/hxtra:pr-opened:446": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:446",
         "repo": "wisemandenny/hxtra",
@@ -11454,7 +11454,9 @@
         "title": "#446 HX Stomp: HX Edit's Global Settings write no longer freezes the next key press",
         "url": "https://github.com/wisemandenny/hxtra/pull/446",
         "at": "2026-12-20T22:40:13Z"
-      }
+      },
+      "message_id": "1584392793277603925",
+      "sent_at": "2026-12-21T02:11:18Z"
     }
   }
 }
