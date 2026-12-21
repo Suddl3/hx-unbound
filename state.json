@@ -11550,7 +11550,7 @@
       "sent_at": "2026-12-21T19:02:33Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:106": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:106",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11558,7 +11558,9 @@
         "title": "#106 Version knob: a padlock for the Locked state",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/106",
         "at": "2026-12-21T19:01:13Z"
-      }
+      },
+      "message_id": "1584647298992840785",
+      "sent_at": "2026-12-21T19:02:37Z"
     },
     "wisemandenny/hxtra:pr-opened:454": {
       "status": "queued",
