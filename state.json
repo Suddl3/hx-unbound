@@ -11862,7 +11862,7 @@
       "sent_at": "2026-12-22T22:01:45Z"
     },
     "wisemandenny/hxtra:pr:448": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:448",
         "repo": "wisemandenny/hxtra",
@@ -11870,7 +11870,9 @@
         "title": "#448 FX Loop gate and Input Sidechain: DSP cost and knobs measured on a unit",
         "url": "https://github.com/wisemandenny/hxtra/pull/448",
         "at": "2026-12-22T17:02:41Z"
-      }
+      },
+      "message_id": "1585054783461658726",
+      "sent_at": "2026-12-22T22:01:49Z"
     },
     "wisemandenny/hxtra:pr:467": {
       "status": "queued",
