@@ -11888,7 +11888,7 @@
       "sent_at": "2026-12-22T22:01:54Z"
     },
     "wisemandenny/hxtra:pr:453": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:453",
         "repo": "wisemandenny/hxtra",
@@ -11896,7 +11896,9 @@
         "title": "#453 feat(xl): load Metronome off and ignore snapshot bypass",
         "url": "https://github.com/wisemandenny/hxtra/pull/453",
         "at": "2026-12-22T17:02:50Z"
-      }
+      },
+      "message_id": "1585054821696807039",
+      "sent_at": "2026-12-22T22:01:58Z"
     },
     "wisemandenny/hxtra:pr:468": {
       "status": "queued",
