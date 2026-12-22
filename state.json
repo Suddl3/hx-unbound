@@ -12057,7 +12057,7 @@
       "sent_at": "2026-12-22T22:02:48Z"
     },
     "wisemandenny/hxtra:pr-opened:473": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:473",
         "repo": "wisemandenny/hxtra",
@@ -12065,7 +12065,9 @@
         "title": "#473 Setup page: check the image where another zlib packed the pinned .hxf",
         "url": "https://github.com/wisemandenny/hxtra/pull/473",
         "at": "2026-12-22T17:43:23Z"
-      }
+      },
+      "message_id": "1585055049434792119",
+      "sent_at": "2026-12-22T22:02:52Z"
     },
     "wisemandenny/hxtra:pr-opened:474": {
       "status": "queued",
