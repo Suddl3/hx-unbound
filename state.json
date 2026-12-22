@@ -12122,7 +12122,7 @@
       "sent_at": "2026-12-22T22:03:09Z"
     },
     "wisemandenny/hxtra:pr-opened:475": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:475",
         "repo": "wisemandenny/hxtra",
