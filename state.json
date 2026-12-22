@@ -12005,7 +12005,7 @@
       "sent_at": "2026-12-22T22:02:32Z"
     },
     "wisemandenny/hxtra:pr:463": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:463",
         "repo": "wisemandenny/hxtra",
@@ -12013,7 +12013,9 @@
         "title": "#463 XL long press: a footswitch with a looper on it keeps its stock press and hold (on #455)",
         "url": "https://github.com/wisemandenny/hxtra/pull/463",
         "at": "2026-12-22T17:21:55Z"
-      }
+      },
+      "message_id": "1585054982258954253",
+      "sent_at": "2026-12-22T22:02:36Z"
     },
     "wisemandenny/hxtra:pr:472": {
       "status": "queued",
