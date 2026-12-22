@@ -11836,7 +11836,7 @@
       "sent_at": "2026-12-22T22:01:37Z"
     },
     "wisemandenny/hxtra:pr:455": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:455",
         "repo": "wisemandenny/hxtra",
@@ -11844,7 +11844,9 @@
         "title": "#455 XL long press: a Command Center Tap, or Snpsht or Looper on Prs/Hld, keeps its footswitch stock",
         "url": "https://github.com/wisemandenny/hxtra/pull/455",
         "at": "2026-12-22T17:02:31Z"
-      }
+      },
+      "message_id": "1585054750200692957",
+      "sent_at": "2026-12-22T22:01:41Z"
     },
     "wisemandenny/hxtra:pr:458": {
       "status": "queued",
