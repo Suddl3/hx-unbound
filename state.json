@@ -12135,7 +12135,7 @@
       "sent_at": "2026-12-22T22:03:12Z"
     },
     "wisemandenny/hxtra:pr:474": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:474",
         "repo": "wisemandenny/hxtra",
@@ -12143,7 +12143,9 @@
         "title": "#474 MIDI block: a block just placed sends nothing until it turns",
         "url": "https://github.com/wisemandenny/hxtra/pull/474",
         "at": "2026-12-22T18:10:06Z"
-      }
+      },
+      "message_id": "1585055149578256537",
+      "sent_at": "2026-12-22T22:03:16Z"
     },
     "wisemandenny/hxtra:pr:450": {
       "status": "queued",
