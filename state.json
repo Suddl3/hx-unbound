@@ -11823,7 +11823,7 @@
       "sent_at": "2026-12-22T22:01:32Z"
     },
     "wisemandenny/hxtra:pr-opened:469": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:469",
         "repo": "wisemandenny/hxtra",
@@ -11831,7 +11831,9 @@
         "title": "#469 CI mirror of #462 (do not merge)",
         "url": "https://github.com/wisemandenny/hxtra/pull/469",
         "at": "2026-12-22T17:01:56Z"
-      }
+      },
+      "message_id": "1585054733712883743",
+      "sent_at": "2026-12-22T22:01:37Z"
     },
     "wisemandenny/hxtra:pr:455": {
       "status": "queued",
