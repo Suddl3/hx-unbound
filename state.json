@@ -11771,7 +11771,7 @@
       "sent_at": "2026-12-22T16:51:38Z"
     },
     "wisemandenny/hxtra:pr-opened:467": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:467",
         "repo": "wisemandenny/hxtra",
