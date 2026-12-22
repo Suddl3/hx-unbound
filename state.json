@@ -12122,7 +12122,7 @@
       "sent_at": "2026-12-22T22:03:09Z"
     },
     "wisemandenny/hxtra:pr-opened:475": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:475",
         "repo": "wisemandenny/hxtra",
@@ -12130,7 +12130,9 @@
         "title": "#475 CI mirror of #450 (Edit Keep)",
         "url": "https://github.com/wisemandenny/hxtra/pull/475",
         "at": "2026-12-22T17:56:06Z"
-      }
+      },
+      "message_id": "1585055133086257155",
+      "sent_at": "2026-12-22T22:03:12Z"
     },
     "wisemandenny/hxtra:pr:474": {
       "status": "queued",
