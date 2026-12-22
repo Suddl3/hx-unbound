@@ -12083,7 +12083,7 @@
       "sent_at": "2026-12-22T22:02:56Z"
     },
     "wisemandenny/hxtra:pr:442": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:442",
         "repo": "wisemandenny/hxtra",
@@ -12091,7 +12091,9 @@
         "title": "#442 Hang Guard and Overload Guard: a full key queue or a DSP load past 100% no longer stops the unit",
         "url": "https://github.com/wisemandenny/hxtra/pull/442",
         "at": "2026-12-22T17:47:11Z"
-      }
+      },
+      "message_id": "1585055082162946250",
+      "sent_at": "2026-12-22T22:03:00Z"
     },
     "wisemandenny/hxtra:pr:466": {
       "status": "queued",
