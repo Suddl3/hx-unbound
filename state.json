@@ -11693,7 +11693,7 @@
       "sent_at": "2026-12-22T08:58:59Z"
     },
     "wisemandenny/hxtra:pr-opened:462": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:462",
         "repo": "wisemandenny/hxtra",
@@ -11701,7 +11701,9 @@
         "title": "#462 hx_devtest: at_home says no while a Command Center slot is on the screen",
         "url": "https://github.com/wisemandenny/hxtra/pull/462",
         "at": "2026-12-22T08:04:29Z"
-      }
+      },
+      "message_id": "1584857790969815172",
+      "sent_at": "2026-12-22T08:59:02Z"
     }
   }
 }
