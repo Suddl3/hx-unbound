@@ -12031,7 +12031,7 @@
       "sent_at": "2026-12-22T22:02:40Z"
     },
     "wisemandenny/hxtra:pr:459": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:459",
         "repo": "wisemandenny/hxtra",
@@ -12039,7 +12039,9 @@
         "title": "#459 feat(xl): port looper footswitch settings",
         "url": "https://github.com/wisemandenny/hxtra/pull/459",
         "at": "2026-12-22T17:34:59Z"
-      }
+      },
+      "message_id": "1585055014622199973",
+      "sent_at": "2026-12-22T22:02:44Z"
     },
     "wisemandenny/hxtra:pr:471": {
       "status": "queued",
