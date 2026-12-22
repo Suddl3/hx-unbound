@@ -11810,7 +11810,7 @@
       "sent_at": "2026-12-22T16:51:49Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:110": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:110",
         "repo": "Suddl3/hx-unbound-floor",
@@ -11818,7 +11818,9 @@
         "title": "#110 Delete the tests' temporary folders when a run passes",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/110",
         "at": "2026-12-22T20:14:07Z"
-      }
+      },
+      "message_id": "1585054713550868492",
+      "sent_at": "2026-12-22T22:01:32Z"
     },
     "wisemandenny/hxtra:pr-opened:469": {
       "status": "queued",
