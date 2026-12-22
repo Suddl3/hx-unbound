@@ -11615,7 +11615,7 @@
       "sent_at": "2026-12-22T01:29:30Z"
     },
     "scottlynn73/hx-effects-nam-lite:release:491951200": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "scottlynn73/hx-effects-nam-lite:release:491951200",
         "repo": "scottlynn73/hx-effects-nam-lite",
@@ -11623,7 +11623,9 @@
         "title": "HX Effects: NAM, Amps and Effects v1.8.0",
         "url": "https://github.com/scottlynn73/hx-effects-nam-lite/releases/tag/v1.8.0",
         "at": "2026-12-21T22:29:07Z"
-      }
+      },
+      "message_id": "1584744673337942077",
+      "sent_at": "2026-12-22T01:29:33Z"
     },
     "wisemandenny/hxtra:pr:446": {
       "status": "queued",
