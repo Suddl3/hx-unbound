@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-22T16:51:04Z",
+      "checked_at": "2026-12-22T22:01:10Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -11808,6 +11808,325 @@
       },
       "message_id": "1584976768643891332",
       "sent_at": "2026-12-22T16:51:49Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:110": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:110",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#110 Delete the tests' temporary folders when a run passes",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/110",
+        "at": "2026-12-22T20:14:07Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:469": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:469",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#469 CI mirror of #462 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/469",
+        "at": "2026-12-22T17:01:56Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:455": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:455",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#455 XL long press: a Command Center Tap, or Snpsht or Looper on Prs/Hld, keeps its footswitch stock",
+        "url": "https://github.com/wisemandenny/hxtra/pull/455",
+        "at": "2026-12-22T17:02:31Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:458": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:458",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#458 CI mirror of #455 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/458",
+        "at": "2026-12-22T17:02:34Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:448": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:448",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#448 FX Loop gate and Input Sidechain: DSP cost and knobs measured on a unit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/448",
+        "at": "2026-12-22T17:02:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:467": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:467",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#467 CI mirror of #448 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/467",
+        "at": "2026-12-22T17:02:43Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:453": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:453",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#453 feat(xl): load Metronome off and ignore snapshot bypass",
+        "url": "https://github.com/wisemandenny/hxtra/pull/453",
+        "at": "2026-12-22T17:02:50Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:468": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:468",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#468 CI mirror of #453 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/468",
+        "at": "2026-12-22T17:02:53Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:470": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:470",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#470 CI mirror of #460 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/470",
+        "at": "2026-12-22T17:04:37Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:471": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:471",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#471 CI mirror of #459 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/471",
+        "at": "2026-12-22T17:04:39Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:472": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:472",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#472 CI mirror of #463 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/472",
+        "at": "2026-12-22T17:05:32Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:462": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:462",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#462 hx_devtest: at_home says no while a Command Center slot is on the screen",
+        "url": "https://github.com/wisemandenny/hxtra/pull/462",
+        "at": "2026-12-22T17:15:31Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:469": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:469",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#469 CI mirror of #462 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/469",
+        "at": "2026-12-22T17:15:33Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:460": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:460",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#460 feat(xl): port USB In 3/4 Trim",
+        "url": "https://github.com/wisemandenny/hxtra/pull/460",
+        "at": "2026-12-22T17:15:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:470": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:470",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#470 CI mirror of #460 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/470",
+        "at": "2026-12-22T17:15:43Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:463": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:463",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#463 XL long press: a footswitch with a looper on it keeps its stock press and hold (on #455)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/463",
+        "at": "2026-12-22T17:21:55Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:472": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:472",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#472 CI mirror of #463 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/472",
+        "at": "2026-12-22T17:21:58Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:459": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:459",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#459 feat(xl): port looper footswitch settings",
+        "url": "https://github.com/wisemandenny/hxtra/pull/459",
+        "at": "2026-12-22T17:34:59Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:471": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:471",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#471 CI mirror of #459 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/471",
+        "at": "2026-12-22T17:35:01Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:473": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:473",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#473 Setup page: check the image where another zlib packed the pinned .hxf",
+        "url": "https://github.com/wisemandenny/hxtra/pull/473",
+        "at": "2026-12-22T17:43:23Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:474": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:474",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#474 MIDI block: a block just placed sends nothing until it turns",
+        "url": "https://github.com/wisemandenny/hxtra/pull/474",
+        "at": "2026-12-22T17:46:31Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:442": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:442",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#442 Hang Guard and Overload Guard: a full key queue or a DSP load past 100% no longer stops the unit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/442",
+        "at": "2026-12-22T17:47:11Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:466": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:466",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#466 CI mirror of #442 (do not merge)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/466",
+        "at": "2026-12-22T17:47:12Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:473": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:473",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#473 Setup page: check the image where another zlib packed the pinned .hxf",
+        "url": "https://github.com/wisemandenny/hxtra/pull/473",
+        "at": "2026-12-22T17:55:30Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:475": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:475",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#475 CI mirror of #450 (Edit Keep)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/475",
+        "at": "2026-12-22T17:56:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:474": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:474",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#474 MIDI block: a block just placed sends nothing until it turns",
+        "url": "https://github.com/wisemandenny/hxtra/pull/474",
+        "at": "2026-12-22T18:10:06Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:450": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:450",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#450 Edit Keep: added knobs keep their values through HX Edit's whole-preset write",
+        "url": "https://github.com/wisemandenny/hxtra/pull/450",
+        "at": "2026-12-22T18:29:42Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:475": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:475",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#475 CI mirror of #450 (Edit Keep)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/475",
+        "at": "2026-12-22T18:29:44Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:92": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:92",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#92 NAM blocks: one rule for amp and version, as on the Floor (draft)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/92",
+        "at": "2026-12-22T19:26:31Z"
+      }
     }
   }
 }
