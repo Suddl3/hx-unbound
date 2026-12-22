@@ -11979,7 +11979,7 @@
       "sent_at": "2026-12-22T22:02:25Z"
     },
     "wisemandenny/hxtra:pr:460": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:460",
         "repo": "wisemandenny/hxtra",
@@ -11987,7 +11987,9 @@
         "title": "#460 feat(xl): port USB In 3/4 Trim",
         "url": "https://github.com/wisemandenny/hxtra/pull/460",
         "at": "2026-12-22T17:15:41Z"
-      }
+      },
+      "message_id": "1585054949983649793",
+      "sent_at": "2026-12-22T22:02:29Z"
     },
     "wisemandenny/hxtra:pr:470": {
       "status": "queued",
