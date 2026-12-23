@@ -12304,7 +12304,7 @@
       "sent_at": "2026-12-23T02:26:51Z"
     },
     "wisemandenny/hxtra:pr-opened:484": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:484",
         "repo": "wisemandenny/hxtra",
@@ -12312,7 +12312,9 @@
         "title": "#484 HX Stomp XL: the preset you leave keeps its colour while the next one loads",
         "url": "https://github.com/wisemandenny/hxtra/pull/484",
         "at": "2026-12-23T02:21:07Z"
-      }
+      },
+      "message_id": "1585121493551947807",
+      "sent_at": "2026-12-23T02:26:54Z"
     }
   }
 }
