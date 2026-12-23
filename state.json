@@ -12317,7 +12317,7 @@
       "sent_at": "2026-12-23T02:26:54Z"
     },
     "wisemandenny/hxtra:pr-opened:486": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:486",
         "repo": "wisemandenny/hxtra",
@@ -12325,7 +12325,9 @@
         "title": "#486 Preset LED Color note: the HX Stomp XL flash in #403 is gone since #482",
         "url": "https://github.com/wisemandenny/hxtra/pull/486",
         "at": "2026-12-23T02:46:09Z"
-      }
+      },
+      "message_id": "1585238358349840385",
+      "sent_at": "2026-12-23T10:11:17Z"
     },
     "wisemandenny/hxtra:pr:486": {
       "status": "queued",
