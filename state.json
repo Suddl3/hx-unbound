@@ -12291,7 +12291,7 @@
       "sent_at": "2026-12-23T02:26:48Z"
     },
     "wisemandenny/hxtra:pr:481": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:481",
         "repo": "wisemandenny/hxtra",
@@ -12299,7 +12299,9 @@
         "title": "#481 HX Stomp XL: PAGE in the Menu, bank B saves and the 5\u20138 camera",
         "url": "https://github.com/wisemandenny/hxtra/pull/481",
         "at": "2026-12-22T23:58:18Z"
-      }
+      },
+      "message_id": "1585121479924785255",
+      "sent_at": "2026-12-23T02:26:51Z"
     },
     "wisemandenny/hxtra:pr-opened:484": {
       "status": "queued",
