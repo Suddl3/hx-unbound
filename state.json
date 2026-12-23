@@ -12278,7 +12278,7 @@
       "sent_at": "2026-12-23T02:26:45Z"
     },
     "wisemandenny/hxtra:pr:482": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:482",
         "repo": "wisemandenny/hxtra",
@@ -12286,7 +12286,9 @@
         "title": "#482 HX Stomp XL: keep the preset tile's name after a colour-changing switch",
         "url": "https://github.com/wisemandenny/hxtra/pull/482",
         "at": "2026-12-22T23:58:00Z"
-      }
+      },
+      "message_id": "1585121467404652605",
+      "sent_at": "2026-12-23T02:26:48Z"
     },
     "wisemandenny/hxtra:pr:481": {
       "status": "queued",
