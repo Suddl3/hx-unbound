@@ -12187,7 +12187,7 @@
       "sent_at": "2026-12-22T22:03:27Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:111": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:111",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12195,7 +12195,9 @@
         "title": "#111 NAM block: Model and Version as two knobs, with the snapshot rule and its notice (on #107)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/111",
         "at": "2026-12-22T22:07:27Z"
-      }
+      },
+      "message_id": "1585121376920928288",
+      "sent_at": "2026-12-23T02:26:26Z"
     },
     "wisemandenny/hxtra:pr-opened:476": {
       "status": "queued",
