@@ -12265,7 +12265,7 @@
       "sent_at": "2026-12-23T02:26:42Z"
     },
     "wisemandenny/hxtra:pr:480": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:480",
         "repo": "wisemandenny/hxtra",
@@ -12273,7 +12273,9 @@
         "title": "#480 XL: DSP numbers and the GR meter stay off the Menu; GR Middle sits on Play's line",
         "url": "https://github.com/wisemandenny/hxtra/pull/480",
         "at": "2026-12-22T23:35:32Z"
-      }
+      },
+      "message_id": "1585121454977196034",
+      "sent_at": "2026-12-23T02:26:45Z"
     },
     "wisemandenny/hxtra:pr:482": {
       "status": "queued",
