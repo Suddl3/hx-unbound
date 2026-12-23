@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-22T22:01:10Z",
+      "checked_at": "2026-12-23T02:26:12Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -12185,6 +12185,116 @@
       },
       "message_id": "1585055195350704149",
       "sent_at": "2026-12-22T22:03:27Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:111": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:111",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#111 NAM block: Model and Version as two knobs, with the snapshot rule and its notice (on #107)",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/111",
+        "at": "2026-12-22T22:07:27Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:476": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:476",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#476 Draw Wait: the HX Stomp XL's Command Center opens on a clean screen",
+        "url": "https://github.com/wisemandenny/hxtra/pull/476",
+        "at": "2026-12-22T22:01:39Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:480": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:480",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#480 XL: DSP numbers and the GR meter stay off the Menu; GR Middle sits on Play's line",
+        "url": "https://github.com/wisemandenny/hxtra/pull/480",
+        "at": "2026-12-22T22:51:59Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:481": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:481",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#481 HX Stomp XL: PAGE in the Menu, bank B saves and the 5\u20138 camera",
+        "url": "https://github.com/wisemandenny/hxtra/pull/481",
+        "at": "2026-12-22T22:52:07Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:482": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:482",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#482 HX Stomp XL: keep the preset tile's name after a colour-changing switch",
+        "url": "https://github.com/wisemandenny/hxtra/pull/482",
+        "at": "2026-12-22T23:07:24Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:476": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:476",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#476 Draw Wait: the HX Stomp XL's Command Center opens on a clean screen",
+        "url": "https://github.com/wisemandenny/hxtra/pull/476",
+        "at": "2026-12-22T23:35:28Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:480": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:480",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#480 XL: DSP numbers and the GR meter stay off the Menu; GR Middle sits on Play's line",
+        "url": "https://github.com/wisemandenny/hxtra/pull/480",
+        "at": "2026-12-22T23:35:32Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:482": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:482",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#482 HX Stomp XL: keep the preset tile's name after a colour-changing switch",
+        "url": "https://github.com/wisemandenny/hxtra/pull/482",
+        "at": "2026-12-22T23:58:00Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:481": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:481",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#481 HX Stomp XL: PAGE in the Menu, bank B saves and the 5\u20138 camera",
+        "url": "https://github.com/wisemandenny/hxtra/pull/481",
+        "at": "2026-12-22T23:58:18Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:484": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:484",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#484 HX Stomp XL: the preset you leave keeps its colour while the next one loads",
+        "url": "https://github.com/wisemandenny/hxtra/pull/484",
+        "at": "2026-12-23T02:21:07Z"
+      }
     }
   }
 }
