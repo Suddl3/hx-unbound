@@ -12369,7 +12369,7 @@
       "sent_at": "2026-12-23T17:23:08Z"
     },
     "wisemandenny/hxtra:pr-opened:487": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:487",
         "repo": "wisemandenny/hxtra",
@@ -12377,7 +12377,9 @@
         "title": "#487 Overload Guard: fewer dropouts just past 100% DSP, and a written preset still applied at once",
         "url": "https://github.com/wisemandenny/hxtra/pull/487",
         "at": "2026-12-23T11:17:33Z"
-      }
+      },
+      "message_id": "1585347055600013364",
+      "sent_at": "2026-12-23T17:23:12Z"
     }
   }
 }
