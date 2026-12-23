@@ -12200,7 +12200,7 @@
       "sent_at": "2026-12-23T02:26:26Z"
     },
     "wisemandenny/hxtra:pr-opened:476": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:476",
         "repo": "wisemandenny/hxtra",
@@ -12208,7 +12208,9 @@
         "title": "#476 Draw Wait: the HX Stomp XL's Command Center opens on a clean screen",
         "url": "https://github.com/wisemandenny/hxtra/pull/476",
         "at": "2026-12-22T22:01:39Z"
-      }
+      },
+      "message_id": "1585121390330122321",
+      "sent_at": "2026-12-23T02:26:29Z"
     },
     "wisemandenny/hxtra:pr-opened:480": {
       "status": "queued",
