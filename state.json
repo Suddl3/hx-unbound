@@ -12343,7 +12343,7 @@
       "sent_at": "2026-12-23T10:11:20Z"
     },
     "crmne/tonepush:pr-opened:139": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:139",
         "repo": "crmne/tonepush",
@@ -12351,7 +12351,9 @@
         "title": "#139 Apply account repository policy",
         "url": "https://github.com/crmne/tonepush/pull/139",
         "at": "2026-12-23T04:49:39Z"
-      }
+      },
+      "message_id": "1585238389525839954",
+      "sent_at": "2026-12-23T10:11:24Z"
     }
   }
 }
