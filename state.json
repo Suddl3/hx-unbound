@@ -12512,7 +12512,7 @@
       "sent_at": "2026-12-24T11:33:29Z"
     },
     "Suddl3/hx-edit-unbound:pr:81": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:81",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12520,7 +12520,9 @@
         "title": "#81 One amp, one number: send an amp with all its versions (HX Edit side, draft)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/81",
         "at": "2026-12-24T05:30:27Z"
-      }
+      },
+      "message_id": "1585621446720356515",
+      "sent_at": "2026-12-24T11:33:32Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:94": {
       "status": "queued",
