@@ -12577,7 +12577,7 @@
       "sent_at": "2026-12-24T18:48:33Z"
     },
     "Suddl3/hx-edit-unbound:pr:95": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:95",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12585,7 +12585,9 @@
         "title": "#95 Undo after a version switch puts the old version and its links back",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/95",
         "at": "2026-12-24T17:08:54Z"
-      }
+      },
+      "message_id": "1585730935981084697",
+      "sent_at": "2026-12-24T18:48:36Z"
     },
     "crmne/tonepush:pr-opened:140": {
       "status": "queued",
