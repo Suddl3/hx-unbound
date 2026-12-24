@@ -12551,7 +12551,7 @@
       "sent_at": "2026-12-24T11:33:38Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:113": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:113",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12559,7 +12559,9 @@
         "title": "#113 Floor: fixes for the home screen, model list, Favorites, Look A and settings",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/113",
         "at": "2026-12-24T14:47:32Z"
-      }
+      },
+      "message_id": "1585730903710109717",
+      "sent_at": "2026-12-24T18:48:29Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:95": {
       "status": "queued",
