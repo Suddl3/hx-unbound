@@ -12590,7 +12590,7 @@
       "sent_at": "2026-12-24T18:48:36Z"
     },
     "crmne/tonepush:pr-opened:140": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:140",
         "repo": "crmne/tonepush",
@@ -12598,7 +12598,9 @@
         "title": "#140 Publish to RubyGems without a stored token",
         "url": "https://github.com/crmne/tonepush/pull/140",
         "at": "2026-12-24T16:02:56Z"
-      }
+      },
+      "message_id": "1585730950833111154",
+      "sent_at": "2026-12-24T18:48:40Z"
     }
   }
 }
