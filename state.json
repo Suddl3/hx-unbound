@@ -12538,7 +12538,7 @@
       "sent_at": "2026-12-24T11:33:35Z"
     },
     "Suddl3/hx-edit-unbound:pr:94": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:94",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12546,7 +12546,9 @@
         "title": "#94 Version switch keeps a pedal, footswitch or MIDI CC on the block",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/94",
         "at": "2026-12-24T06:13:40Z"
-      }
+      },
+      "message_id": "1585621472334975067",
+      "sent_at": "2026-12-24T11:33:38Z"
     }
   }
 }
