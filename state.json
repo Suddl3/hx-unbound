@@ -12395,7 +12395,7 @@
       "sent_at": "2026-12-24T03:19:45Z"
     },
     "wisemandenny/hxtra:pr-opened:490": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:490",
         "repo": "wisemandenny/hxtra",
@@ -12403,7 +12403,9 @@
         "title": "#490 CI mirror of #487",
         "url": "https://github.com/wisemandenny/hxtra/pull/490",
         "at": "2026-12-24T00:27:41Z"
-      }
+      },
+      "message_id": "1585497197254803659",
+      "sent_at": "2026-12-24T03:19:49Z"
     }
   }
 }
