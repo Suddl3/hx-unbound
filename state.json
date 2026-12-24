@@ -12408,7 +12408,7 @@
       "sent_at": "2026-12-24T03:19:49Z"
     },
     "Suddl3/hx-unbound-floor:pr:112": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:112",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12416,7 +12416,9 @@
         "title": "#112 NAM blocks show their type on the Floor; Focus View clean-up no longer blanks the chain",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/112",
         "at": "2026-12-24T03:35:40Z"
-      }
+      },
+      "message_id": "1585621332622843968",
+      "sent_at": "2026-12-24T11:33:05Z"
     },
     "Suddl3/hx-unbound-floor:pr:111": {
       "status": "queued",
