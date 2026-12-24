@@ -12447,7 +12447,7 @@
       "sent_at": "2026-12-24T11:33:12Z"
     },
     "Suddl3/hx-unbound-floor:pr:107": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:107",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12455,7 +12455,9 @@
         "title": "#107 Name numbers that hold only versions (#76 part 3)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/107",
         "at": "2026-12-24T03:52:07Z"
-      }
+      },
+      "message_id": "1585621377157693491",
+      "sent_at": "2026-12-24T11:33:15Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:93": {
       "status": "queued",
