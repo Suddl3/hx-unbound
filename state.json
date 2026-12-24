@@ -12486,7 +12486,7 @@
       "sent_at": "2026-12-24T11:33:22Z"
     },
     "Suddl3/hx-edit-unbound:pr:93": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:93",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12494,7 +12494,9 @@
         "title": "#93 Floor settings can be changed from HX Edit by default",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/93",
         "at": "2026-12-24T05:03:37Z"
-      }
+      },
+      "message_id": "1585621420753293463",
+      "sent_at": "2026-12-24T11:33:26Z"
     },
     "Suddl3/hx-edit-unbound:pr:92": {
       "status": "queued",
