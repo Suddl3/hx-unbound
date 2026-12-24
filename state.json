@@ -12499,7 +12499,7 @@
       "sent_at": "2026-12-24T11:33:26Z"
     },
     "Suddl3/hx-edit-unbound:pr:92": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:92",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12507,7 +12507,9 @@
         "title": "#92 NAM blocks: one rule for amp and version, as on the Floor (draft)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/92",
         "at": "2026-12-24T05:30:25Z"
-      }
+      },
+      "message_id": "1585621432812179537",
+      "sent_at": "2026-12-24T11:33:29Z"
     },
     "Suddl3/hx-edit-unbound:pr:81": {
       "status": "queued",
