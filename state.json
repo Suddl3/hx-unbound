@@ -12382,7 +12382,7 @@
       "sent_at": "2026-12-23T17:23:12Z"
     },
     "scottlynn73/hx-effects-nam-lite:pr-opened:8": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "scottlynn73/hx-effects-nam-lite:pr-opened:8",
         "repo": "scottlynn73/hx-effects-nam-lite",
@@ -12390,7 +12390,9 @@
         "title": "#8 Usb audio",
         "url": "https://github.com/scottlynn73/hx-effects-nam-lite/pull/8",
         "at": "2026-12-24T00:45:16Z"
-      }
+      },
+      "message_id": "1585497178779033722",
+      "sent_at": "2026-12-24T03:19:45Z"
     },
     "wisemandenny/hxtra:pr-opened:490": {
       "status": "queued",
