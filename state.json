@@ -12434,7 +12434,7 @@
       "sent_at": "2026-12-24T11:33:09Z"
     },
     "Suddl3/hx-unbound-floor:pr:104": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:104",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12442,7 +12442,9 @@
         "title": "#104 Version knob: refuse a version change on a block with snapshot links",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/104",
         "at": "2026-12-24T03:52:07Z"
-      }
+      },
+      "message_id": "1585621362309988413",
+      "sent_at": "2026-12-24T11:33:12Z"
     },
     "Suddl3/hx-unbound-floor:pr:107": {
       "status": "queued",
