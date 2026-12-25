@@ -12668,7 +12668,7 @@
       "sent_at": "2026-12-25T06:09:04Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:97": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:97",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12676,7 +12676,9 @@
         "title": "#97 Version switch keeps every snapshot's knob values on a block with one amp",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/97",
         "at": "2026-12-25T03:54:37Z"
-      }
+      },
+      "message_id": "1585902204349579347",
+      "sent_at": "2026-12-25T06:09:10Z"
     },
     "Suddl3/hx-edit-unbound:pr:96": {
       "status": "queued",
