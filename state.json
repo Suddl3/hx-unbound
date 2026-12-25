@@ -12785,7 +12785,7 @@
       "sent_at": "2026-12-25T19:53:34Z"
     },
     "Suddl3/hx-edit-unbound:pr:90": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:90",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12793,7 +12793,9 @@
         "title": "#90 Slot memory: forget IR slots emptied while the editor was closed",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/90",
         "at": "2026-12-25T14:40:28Z"
-      }
+      },
+      "message_id": "1586109688418930750",
+      "sent_at": "2026-12-25T19:53:38Z"
     },
     "Suddl3/hx-edit-unbound:pr:89": {
       "status": "queued",
