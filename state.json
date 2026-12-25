@@ -12798,7 +12798,7 @@
       "sent_at": "2026-12-25T19:53:38Z"
     },
     "Suddl3/hx-edit-unbound:pr:89": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:89",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12806,7 +12806,9 @@
         "title": "#89 Workbench: select all in Floor slots, and an Editor button in Tools",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/89",
         "at": "2026-12-25T14:46:16Z"
-      }
+      },
+      "message_id": "1586109702327242887",
+      "sent_at": "2026-12-25T19:53:41Z"
     },
     "Suddl3/hx-edit-unbound:pr:77": {
       "status": "queued",
