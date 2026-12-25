@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-25T13:54:02Z",
+      "checked_at": "2026-12-25T19:53:10Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -12744,6 +12744,83 @@
       },
       "message_id": "1586019286768549944",
       "sent_at": "2026-12-25T13:54:24Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:116": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:116",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#116 Model names on the Floor: Helix or Real Gear",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/116",
+        "at": "2026-12-25T14:58:31Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:117": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:117",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#117 Floor: one firmware, with Look A, pictures, Focus View and model names as settings",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/117",
+        "at": "2026-12-25T19:29:54Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:98": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:98",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Draft pull request opened",
+        "title": "#98 Say how to change the Floor's model names on the Floor",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/98",
+        "at": "2026-12-25T13:57:37Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:90": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:90",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#90 Slot memory: forget IR slots emptied while the editor was closed",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/90",
+        "at": "2026-12-25T14:40:28Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:89": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:89",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#89 Workbench: select all in Floor slots, and an Editor button in Tools",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/89",
+        "at": "2026-12-25T14:46:16Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:77": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:77",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#77 NAM library: select several captures to delete or put on the Floor",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/77",
+        "at": "2026-12-25T14:55:25Z"
+      }
+    },
+    "crmne/tonepush:pr:140": {
+      "status": "queued",
+      "event": {
+        "key": "crmne/tonepush:pr:140",
+        "repo": "crmne/tonepush",
+        "kind": "Merged pull request",
+        "title": "#140 Publish to RubyGems without a stored token",
+        "url": "https://github.com/crmne/tonepush/pull/140",
+        "at": "2026-12-25T17:29:53Z"
+      }
     }
   }
 }
