@@ -12629,7 +12629,7 @@
       "sent_at": "2026-12-24T23:29:36Z"
     },
     "Suddl3/hx-unbound-floor:pr:114": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:114",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12637,7 +12637,9 @@
         "title": "#114 Small fixes after the bug hunt",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/114",
         "at": "2026-12-25T02:52:14Z"
-      }
+      },
+      "message_id": "1585902154856665242",
+      "sent_at": "2026-12-25T06:08:58Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:115": {
       "status": "queued",
