@@ -12733,7 +12733,7 @@
       "sent_at": "2026-12-25T13:54:21Z"
     },
     "wisemandenny/hxtra:pr-opened:496": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:496",
         "repo": "wisemandenny/hxtra",
@@ -12741,7 +12741,9 @@
         "title": "#496 XL docs: Lit Snapshot Switches in the release list; the refused switches and known issues as on next",
         "url": "https://github.com/wisemandenny/hxtra/pull/496",
         "at": "2026-12-25T10:39:20Z"
-      }
+      },
+      "message_id": "1586019286768549944",
+      "sent_at": "2026-12-25T13:54:24Z"
     }
   }
 }
