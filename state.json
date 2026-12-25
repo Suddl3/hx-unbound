@@ -12720,7 +12720,7 @@
       "sent_at": "2026-12-25T13:54:18Z"
     },
     "wisemandenny/hxtra:pr-opened:495": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:495",
         "repo": "wisemandenny/hxtra",
@@ -12728,7 +12728,9 @@
         "title": "#495 Overload Guard XL: the guard and its notice on the HX Stomp XL, one source for both units",
         "url": "https://github.com/wisemandenny/hxtra/pull/495",
         "at": "2026-12-25T10:39:02Z"
-      }
+      },
+      "message_id": "1586019273023950882",
+      "sent_at": "2026-12-25T13:54:21Z"
     },
     "wisemandenny/hxtra:pr-opened:496": {
       "status": "queued",
