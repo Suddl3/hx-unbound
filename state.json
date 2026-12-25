@@ -12772,7 +12772,7 @@
       "sent_at": "2026-12-25T19:53:31Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:98": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:98",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12780,7 +12780,9 @@
         "title": "#98 Say how to change the Floor's model names on the Floor",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/98",
         "at": "2026-12-25T13:57:37Z"
-      }
+      },
+      "message_id": "1586109674305102007",
+      "sent_at": "2026-12-25T19:53:34Z"
     },
     "Suddl3/hx-edit-unbound:pr:90": {
       "status": "queued",
