@@ -12642,7 +12642,7 @@
       "sent_at": "2026-12-25T06:08:58Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:115": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:115",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12650,7 +12650,9 @@
         "title": "#115 Builder page: one build with everything, and one without the NAM store",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/115",
         "at": "2026-12-25T03:29:47Z"
-      }
+      },
+      "message_id": "1585902167099969538",
+      "sent_at": "2026-12-25T06:09:01Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:96": {
       "status": "queued",
