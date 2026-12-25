@@ -12681,7 +12681,7 @@
       "sent_at": "2026-12-25T06:09:10Z"
     },
     "Suddl3/hx-edit-unbound:pr:96": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:96",
         "repo": "Suddl3/hx-edit-unbound",
@@ -12689,7 +12689,9 @@
         "title": "#96 HX Edit's own Undo and Redo keep a NAM block's pedal, footswitch and MIDI links",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/96",
         "at": "2026-12-25T04:41:49Z"
-      }
+      },
+      "message_id": "1585902218014629979",
+      "sent_at": "2026-12-25T06:09:13Z"
     },
     "Suddl3/hx-edit-unbound:pr:97": {
       "status": "queued",
