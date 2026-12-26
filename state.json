@@ -12993,7 +12993,7 @@
       "sent_at": "2026-12-26T05:59:05Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:99": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:99",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13001,7 +13001,9 @@
         "title": "#99 Setup gets the Floor tools the new firmware needs",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/99",
         "at": "2026-12-26T01:09:26Z"
-      }
+      },
+      "message_id": "1586262069374750722",
+      "sent_at": "2026-12-26T05:59:08Z"
     },
     "Suddl3/hx-edit-unbound:pr:99": {
       "status": "queued",
