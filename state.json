@@ -12967,7 +12967,7 @@
       "sent_at": "2026-12-26T05:58:59Z"
     },
     "wisemandenny/hxtra:pr-opened:505": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:505",
         "repo": "wisemandenny/hxtra",
@@ -12975,7 +12975,9 @@
         "title": "#505 More Blocks: take a whole-preset write that carries the second row",
         "url": "https://github.com/wisemandenny/hxtra/pull/505",
         "at": "2026-12-26T03:52:07Z"
-      }
+      },
+      "message_id": "1586262042917212181",
+      "sent_at": "2026-12-26T05:59:02Z"
     },
     "Suddl3/hx-edit-unbound:pr:98": {
       "status": "queued",
