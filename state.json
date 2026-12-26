@@ -13019,7 +13019,7 @@
       "sent_at": "2026-12-26T05:59:11Z"
     },
     "crmne/tonepush:pr-opened:142": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:142",
         "repo": "crmne/tonepush",
@@ -13027,7 +13027,9 @@
         "title": "#142 Update dependency ruby to 4.1",
         "url": "https://github.com/crmne/tonepush/pull/142",
         "at": "2026-12-26T03:55:40Z"
-      }
+      },
+      "message_id": "1586262093764632588",
+      "sent_at": "2026-12-26T05:59:14Z"
     }
   }
 }
