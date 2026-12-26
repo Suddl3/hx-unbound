@@ -12863,7 +12863,7 @@
       "sent_at": "2026-12-26T00:04:27Z"
     },
     "wisemandenny/hxtra:pr-opened:499": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:499",
         "repo": "wisemandenny/hxtra",
@@ -12871,7 +12871,9 @@
         "title": "#499 More Snapshots: the editor command reads and sets the six snapshots' colours",
         "url": "https://github.com/wisemandenny/hxtra/pull/499",
         "at": "2026-12-25T22:43:41Z"
-      }
+      },
+      "message_id": "1586172828875620474",
+      "sent_at": "2026-12-26T00:04:32Z"
     },
     "wisemandenny/hxtra:pr-opened:500": {
       "status": "queued",
