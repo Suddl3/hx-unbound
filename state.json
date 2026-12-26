@@ -13071,7 +13071,7 @@
       "sent_at": "2026-12-26T18:09:31Z"
     },
     "wisemandenny/hxtra:pr-opened:508": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:508",
         "repo": "wisemandenny/hxtra",
@@ -13079,7 +13079,9 @@
         "title": "#508 DSP meter: optionally show the DSP's real load as the total (HX_LOAD_METER=1)",
         "url": "https://github.com/wisemandenny/hxtra/pull/508",
         "at": "2026-12-26T17:50:27Z"
-      }
+      },
+      "message_id": "1586445890917236757",
+      "sent_at": "2026-12-26T18:09:35Z"
     }
   }
 }
