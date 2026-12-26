@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-25T19:53:10Z",
+      "checked_at": "2026-12-26T00:04:03Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -12835,6 +12835,61 @@
       },
       "message_id": "1586109728373735437",
       "sent_at": "2026-12-25T19:53:47Z"
+    },
+    "Suddl3/hx-unbound-floor:pr:117": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:117",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#117 Floor: one firmware, with Look A, pictures, Focus View and model names as settings",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/117",
+        "at": "2026-12-25T23:21:35Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:118": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:118",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Draft pull request opened",
+        "title": "#118 After #117: builder page help, the temporary build without the NAM store, two tests, SETTINGS.md",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/118",
+        "at": "2026-12-25T23:46:54Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:499": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:499",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#499 More Snapshots: the editor command reads and sets the six snapshots' colours",
+        "url": "https://github.com/wisemandenny/hxtra/pull/499",
+        "at": "2026-12-25T22:43:41Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:500": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:500",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#500 Editor extras: set HXtra's settings over USB (0x19), and command 0x36 says a build takes them",
+        "url": "https://github.com/wisemandenny/hxtra/pull/500",
+        "at": "2026-12-25T22:46:45Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:73": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:73",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#73 Live look and picture send fixes (#70, #71, #72)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/73",
+        "at": "2026-12-25T22:16:38Z"
+      }
     }
   }
 }
