@@ -12850,7 +12850,7 @@
       "sent_at": "2026-12-26T00:04:22Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:118": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:118",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12858,7 +12858,9 @@
         "title": "#118 After #117: builder page help, the temporary build without the NAM store, two tests, SETTINGS.md",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/118",
         "at": "2026-12-25T23:46:54Z"
-      }
+      },
+      "message_id": "1586172808814268457",
+      "sent_at": "2026-12-26T00:04:27Z"
     },
     "wisemandenny/hxtra:pr-opened:499": {
       "status": "queued",
