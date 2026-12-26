@@ -12837,7 +12837,7 @@
       "sent_at": "2026-12-25T19:53:47Z"
     },
     "Suddl3/hx-unbound-floor:pr:117": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:117",
         "repo": "Suddl3/hx-unbound-floor",
@@ -12845,7 +12845,9 @@
         "title": "#117 Floor: one firmware, with Look A, pictures, Focus View and model names as settings",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/117",
         "at": "2026-12-25T23:21:35Z"
-      }
+      },
+      "message_id": "1586172788966825985",
+      "sent_at": "2026-12-26T00:04:22Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:118": {
       "status": "queued",
