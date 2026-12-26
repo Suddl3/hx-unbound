@@ -12915,7 +12915,7 @@
       "sent_at": "2026-12-26T05:58:45Z"
     },
     "wisemandenny/hxtra:pr-opened:501": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:501",
         "repo": "wisemandenny/hxtra",
@@ -12923,7 +12923,9 @@
         "title": "#501 NAM: a shorter near-layer setup, no stored zeros, and the DM words for 1 and 2 slots",
         "url": "https://github.com/wisemandenny/hxtra/pull/501",
         "at": "2026-12-26T00:05:03Z"
-      }
+      },
+      "message_id": "1586261983072882785",
+      "sent_at": "2026-12-26T05:58:48Z"
     },
     "wisemandenny/hxtra:pr-opened:502": {
       "status": "queued",
