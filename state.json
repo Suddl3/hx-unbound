@@ -13097,7 +13097,7 @@
       "sent_at": "2026-12-26T21:54:41Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:100": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:100",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13105,7 +13105,9 @@
         "title": "#100 v0.11.0: one firmware, one number per capture, Floor settings",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/100",
         "at": "2026-12-26T19:02:10Z"
-      }
+      },
+      "message_id": "1586502554144084040",
+      "sent_at": "2026-12-26T21:54:44Z"
     }
   }
 }
