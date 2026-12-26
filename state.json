@@ -13058,7 +13058,7 @@
       "sent_at": "2026-12-26T18:09:27Z"
     },
     "wisemandenny/hxtra:pr-opened:507": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:507",
         "repo": "wisemandenny/hxtra",
@@ -13066,7 +13066,9 @@
         "title": "#507 FX Loop gate: with a full table, a new reader takes the entry idle longest, not entry 0",
         "url": "https://github.com/wisemandenny/hxtra/pull/507",
         "at": "2026-12-26T17:42:12Z"
-      }
+      },
+      "message_id": "1586445876077793453",
+      "sent_at": "2026-12-26T18:09:31Z"
     },
     "wisemandenny/hxtra:pr-opened:508": {
       "status": "queued",
