@@ -13175,7 +13175,7 @@
       "sent_at": "2026-12-27T08:53:39Z"
     },
     "wisemandenny/hxtra:pr-opened:513": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:513",
         "repo": "wisemandenny/hxtra",
@@ -13183,7 +13183,9 @@
         "title": "#513 hx_ctl: check everything a write sent, and match replies to requests",
         "url": "https://github.com/wisemandenny/hxtra/pull/513",
         "at": "2026-12-27T07:48:42Z"
-      }
+      },
+      "message_id": "1586668388934230178",
+      "sent_at": "2026-12-27T08:53:43Z"
     }
   }
 }
