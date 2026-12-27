@@ -13136,7 +13136,7 @@
       "sent_at": "2026-12-27T01:33:48Z"
     },
     "Suddl3/hx-edit-unbound:pr:101": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:101",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13144,7 +13144,9 @@
         "title": "#101 The menu bar stays dark, and two notices say what is true",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/101",
         "at": "2026-12-27T01:27:15Z"
-      }
+      },
+      "message_id": "1586557700479647759",
+      "sent_at": "2026-12-27T01:33:52Z"
     }
   }
 }
