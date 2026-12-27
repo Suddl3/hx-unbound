@@ -13227,7 +13227,7 @@
       "sent_at": "2026-12-27T20:46:32Z"
     },
     "wisemandenny/hxtra:pr-opened:514": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:514",
         "repo": "wisemandenny/hxtra",
@@ -13235,7 +13235,9 @@
         "title": "#514 WIP - LED Resend: a footswitch ring's colour that the LED link dropped is sent again",
         "url": "https://github.com/wisemandenny/hxtra/pull/514",
         "at": "2026-12-27T17:45:15Z"
-      }
+      },
+      "message_id": "1586847793035870425",
+      "sent_at": "2026-12-27T20:46:36Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:102": {
       "status": "queued",
