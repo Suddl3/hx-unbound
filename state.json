@@ -13214,7 +13214,7 @@
       "sent_at": "2026-12-27T20:46:28Z"
     },
     "Suddl3/hx-unbound-floor:pr:120": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:120",
         "repo": "Suddl3/hx-unbound-floor",
@@ -13222,7 +13222,9 @@
         "title": "#120 Builder page: the recommended build has run on two Floors",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/120",
         "at": "2026-12-27T16:45:55Z"
-      }
+      },
+      "message_id": "1586847775751143485",
+      "sent_at": "2026-12-27T20:46:32Z"
     },
     "wisemandenny/hxtra:pr-opened:514": {
       "status": "queued",
