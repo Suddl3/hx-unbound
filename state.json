@@ -13838,7 +13838,7 @@
       "sent_at": "2026-12-28T08:14:09Z"
     },
     "crmne/tonepush:pr-opened:143": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:143",
         "repo": "crmne/tonepush",
@@ -13846,7 +13846,9 @@
         "title": "#143 Pin dependencies",
         "url": "https://github.com/crmne/tonepush/pull/143",
         "at": "2026-12-28T02:11:56Z"
-      }
+      },
+      "message_id": "1587020838811475969",
+      "sent_at": "2026-12-28T08:14:13Z"
     },
     "crmne/tonepush:pr-opened:144": {
       "status": "queued",
