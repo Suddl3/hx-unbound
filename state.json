@@ -13786,7 +13786,7 @@
       "sent_at": "2026-12-28T08:13:55Z"
     },
     "wisemandenny/hxtra:pr:520": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:520",
         "repo": "wisemandenny/hxtra",
@@ -13794,7 +13794,9 @@
         "title": "#520 Setup page: GR box names the GR Meter section; Main+Snd taken before Global EQ and VOLUME",
         "url": "https://github.com/wisemandenny/hxtra/pull/520",
         "at": "2026-12-28T06:30:01Z"
-      }
+      },
+      "message_id": "1587020782532562945",
+      "sent_at": "2026-12-28T08:14:00Z"
     },
     "wisemandenny/hxtra:pr-opened:530": {
       "status": "queued",
