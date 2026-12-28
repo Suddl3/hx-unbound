@@ -13916,7 +13916,7 @@
       "sent_at": "2026-12-28T19:09:39Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:103": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:103",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13924,7 +13924,9 @@
         "title": "#103 Windows installer that also updates",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/103",
         "at": "2026-12-28T16:01:39Z"
-      }
+      },
+      "message_id": "1587185799835680769",
+      "sent_at": "2026-12-28T19:09:43Z"
     },
     "Suddl3/hx-edit-unbound:release:501295927": {
       "status": "queued",
