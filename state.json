@@ -13669,7 +13669,7 @@
       "sent_at": "2026-12-28T01:14:31Z"
     },
     "wisemandenny/hxtra:pr-opened:527": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:527",
         "repo": "wisemandenny/hxtra",
@@ -13677,7 +13677,9 @@
         "title": "#527 Release v2.0.0",
         "url": "https://github.com/wisemandenny/hxtra/pull/527",
         "at": "2026-12-27T22:58:18Z"
-      }
+      },
+      "message_id": "1586915233933426841",
+      "sent_at": "2026-12-28T01:14:35Z"
     },
     "Suddl3/hx-edit-unbound:pr:102": {
       "status": "queued",
