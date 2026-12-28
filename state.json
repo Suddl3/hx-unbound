@@ -13773,7 +13773,7 @@
       "sent_at": "2026-12-28T08:13:52Z"
     },
     "wisemandenny/hxtra:pr-opened:529": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:529",
         "repo": "wisemandenny/hxtra",
@@ -13781,7 +13781,9 @@
         "title": "#529 Docs: the RAM run's eMMC check, building.md's missing switches, XL Play's GR Middle, the XL page's DSP line",
         "url": "https://github.com/wisemandenny/hxtra/pull/529",
         "at": "2026-12-28T04:43:06Z"
-      }
+      },
+      "message_id": "1587020765159628811",
+      "sent_at": "2026-12-28T08:13:55Z"
     },
     "wisemandenny/hxtra:pr:520": {
       "status": "queued",
