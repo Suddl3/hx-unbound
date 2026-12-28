@@ -13903,7 +13903,7 @@
       "sent_at": "2026-12-28T19:09:36Z"
     },
     "wisemandenny/hxtra:pr-opened:531": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:531",
         "repo": "wisemandenny/hxtra",
@@ -13911,7 +13911,9 @@
         "title": "#531 Hang Guard: a message to the DSP goes out whole",
         "url": "https://github.com/wisemandenny/hxtra/pull/531",
         "at": "2026-12-28T16:44:01Z"
-      }
+      },
+      "message_id": "1587185785340297227",
+      "sent_at": "2026-12-28T19:09:39Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:103": {
       "status": "queued",
