@@ -13474,7 +13474,7 @@
       "sent_at": "2026-12-28T01:13:34Z"
     },
     "wisemandenny/hxtra:pr:519": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:519",
         "repo": "wisemandenny/hxtra",
@@ -13482,7 +13482,9 @@
         "title": "#519 README: Known issue for Distortion Mix and factory presets 13B, 18A and 29C; bug form freeze entry",
         "url": "https://github.com/wisemandenny/hxtra/pull/519",
         "at": "2026-12-27T22:01:39Z"
-      }
+      },
+      "message_id": "1586914995898155095",
+      "sent_at": "2026-12-28T01:13:38Z"
     },
     "wisemandenny/hxtra:pr:502": {
       "status": "queued",
