@@ -13591,7 +13591,7 @@
       "sent_at": "2026-12-28T01:14:08Z"
     },
     "wisemandenny/hxtra:pr:506": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:506",
         "repo": "wisemandenny/hxtra",
@@ -13599,7 +13599,9 @@
         "title": "#506 Edit Keep: a block's note ends where its first list does",
         "url": "https://github.com/wisemandenny/hxtra/pull/506",
         "at": "2026-12-27T22:29:07Z"
-      }
+      },
+      "message_id": "1586915138659815557",
+      "sent_at": "2026-12-28T01:14:12Z"
     },
     "wisemandenny/hxtra:pr:517": {
       "status": "queued",
