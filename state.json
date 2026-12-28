@@ -13851,7 +13851,7 @@
       "sent_at": "2026-12-28T08:14:13Z"
     },
     "crmne/tonepush:pr-opened:144": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "crmne/tonepush:pr-opened:144",
         "repo": "crmne/tonepush",
@@ -13859,7 +13859,9 @@
         "title": "#144 Update weekly dependency updates",
         "url": "https://github.com/crmne/tonepush/pull/144",
         "at": "2026-12-28T02:13:09Z"
-      }
+      },
+      "message_id": "1587020853231620209",
+      "sent_at": "2026-12-28T08:14:17Z"
     }
   }
 }
