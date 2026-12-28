@@ -13487,7 +13487,7 @@
       "sent_at": "2026-12-28T01:13:38Z"
     },
     "wisemandenny/hxtra:pr:502": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:502",
         "repo": "wisemandenny/hxtra",
@@ -13495,7 +13495,9 @@
         "title": "#502 Tuner XL: with Activate on Press, TAP on Global EQ opens the tuner (fixes #498)",
         "url": "https://github.com/wisemandenny/hxtra/pull/502",
         "at": "2026-12-27T22:03:16Z"
-      }
+      },
+      "message_id": "1586915012507730116",
+      "sent_at": "2026-12-28T01:13:42Z"
     },
     "wisemandenny/hxtra:pr:518": {
       "status": "queued",
