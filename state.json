@@ -13513,7 +13513,7 @@
       "sent_at": "2026-12-28T01:13:46Z"
     },
     "wisemandenny/hxtra:pr:503": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:503",
         "repo": "wisemandenny/hxtra",
@@ -13521,7 +13521,9 @@
         "title": "#503 More Snapshots XL: lay out Play's tiles again once a bank cross is complete (fixes #497)",
         "url": "https://github.com/wisemandenny/hxtra/pull/503",
         "at": "2026-12-27T22:07:22Z"
-      }
+      },
+      "message_id": "1586915043692249280",
+      "sent_at": "2026-12-28T01:13:49Z"
     },
     "wisemandenny/hxtra:pr:521": {
       "status": "queued",
