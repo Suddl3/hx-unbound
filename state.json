@@ -13929,7 +13929,7 @@
       "sent_at": "2026-12-28T19:09:43Z"
     },
     "Suddl3/hx-edit-unbound:release:501295927": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:501295927",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13937,7 +13937,9 @@
         "title": "HX Edit Unbound v0.12.0-test.4: Windows installer (test version)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.12.0-test.4",
         "at": "2026-12-28T18:29:39Z"
-      }
+      },
+      "message_id": "1587185816956833874",
+      "sent_at": "2026-12-28T19:09:47Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:104": {
       "status": "queued",
