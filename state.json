@@ -13266,7 +13266,7 @@
       "sent_at": "2026-12-28T01:12:35Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:123": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:123",
         "repo": "Suddl3/hx-unbound-floor",
