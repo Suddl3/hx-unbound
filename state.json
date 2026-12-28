@@ -13799,7 +13799,7 @@
       "sent_at": "2026-12-28T08:14:00Z"
     },
     "wisemandenny/hxtra:pr-opened:530": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:530",
         "repo": "wisemandenny/hxtra",
@@ -13807,7 +13807,9 @@
         "title": "#530 Hang Guard: no notify message free no longer restarts the HX Stomp",
         "url": "https://github.com/wisemandenny/hxtra/pull/530",
         "at": "2026-12-28T07:33:03Z"
-      }
+      },
+      "message_id": "1587020796143075411",
+      "sent_at": "2026-12-28T08:14:03Z"
     },
     "Suddl3/hx-edit-unbound:pr:100": {
       "status": "queued",
