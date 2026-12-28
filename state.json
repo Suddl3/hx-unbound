@@ -13682,7 +13682,7 @@
       "sent_at": "2026-12-28T01:14:35Z"
     },
     "Suddl3/hx-edit-unbound:pr:102": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:102",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13690,7 +13690,9 @@
         "title": "#102 An amp that is only on the Floor has its picture on the block too",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/102",
         "at": "2026-12-28T00:01:30Z"
-      }
+      },
+      "message_id": "1586915257773719626",
+      "sent_at": "2026-12-28T01:14:41Z"
     }
   }
 }
