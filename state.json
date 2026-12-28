@@ -13331,7 +13331,7 @@
       "sent_at": "2026-12-28T01:12:53Z"
     },
     "wisemandenny/hxtra:pr:504": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:504",
         "repo": "wisemandenny/hxtra",
@@ -13339,7 +13339,9 @@
         "title": "#504 Docs: an FS1..FS3 press waits 30 timer ticks, which the screen mirror stretches",
         "url": "https://github.com/wisemandenny/hxtra/pull/504",
         "at": "2026-12-27T21:46:46Z"
-      }
+      },
+      "message_id": "1586914820857532589",
+      "sent_at": "2026-12-28T01:12:56Z"
     },
     "wisemandenny/hxtra:pr-opened:517": {
       "status": "queued",
