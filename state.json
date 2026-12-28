@@ -13825,7 +13825,7 @@
       "sent_at": "2026-12-28T08:14:06Z"
     },
     "Suddl3/hx-edit-unbound:release:500394140": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:500394140",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13833,7 +13833,9 @@
         "title": "HX Edit Unbound v0.11.0: one firmware, one number per capture",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/v0.11.0",
         "at": "2026-12-28T05:25:42Z"
-      }
+      },
+      "message_id": "1587020823477092413",
+      "sent_at": "2026-12-28T08:14:09Z"
     },
     "crmne/tonepush:pr-opened:143": {
       "status": "queued",
