@@ -13942,7 +13942,7 @@
       "sent_at": "2026-12-28T19:09:47Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:104": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:104",
         "repo": "Suddl3/hx-edit-unbound",
@@ -13950,7 +13950,9 @@
         "title": "#104 Say how the gear pictures can be used",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/104",
         "at": "2026-12-28T18:34:48Z"
-      }
+      },
+      "message_id": "1587185833612411052",
+      "sent_at": "2026-12-28T19:09:51Z"
     },
     "Suddl3/hx-edit-unbound:pr:104": {
       "status": "queued",
