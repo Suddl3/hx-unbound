@@ -13305,7 +13305,7 @@
       "sent_at": "2026-12-28T01:12:45Z"
     },
     "wisemandenny/hxtra:pr-opened:515": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:515",
         "repo": "wisemandenny/hxtra",
@@ -13313,7 +13313,9 @@
         "title": "#515 Release v2.0.0: boot text v2.0.0 and every pinned build MD5",
         "url": "https://github.com/wisemandenny/hxtra/pull/515",
         "at": "2026-12-27T21:44:54Z"
-      }
+      },
+      "message_id": "1586914789882593434",
+      "sent_at": "2026-12-28T01:12:49Z"
     },
     "wisemandenny/hxtra:pr-opened:516": {
       "status": "queued",
