@@ -13565,7 +13565,7 @@
       "sent_at": "2026-12-28T01:14:01Z"
     },
     "wisemandenny/hxtra:pr:510": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:510",
         "repo": "wisemandenny/hxtra",
@@ -13573,7 +13573,9 @@
         "title": "#510 Hang Guard: give the request task an 8 KB stack, so a preset selected soon after start-up no longer stops the unit",
         "url": "https://github.com/wisemandenny/hxtra/pull/510",
         "at": "2026-12-27T22:17:29Z"
-      }
+      },
+      "message_id": "1586915105608568987",
+      "sent_at": "2026-12-28T01:14:04Z"
     },
     "wisemandenny/hxtra:pr:522": {
       "status": "queued",
