@@ -13734,7 +13734,7 @@
       "sent_at": "2026-12-28T08:13:42Z"
     },
     "Suddl3/hx-unbound-floor:pr:126": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:126",
         "repo": "Suddl3/hx-unbound-floor",
@@ -13742,7 +13742,9 @@
         "title": "#126 The Model knob starts locked, and the Unbound pages show their numbers",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/126",
         "at": "2026-12-28T03:52:31Z"
-      }
+      },
+      "message_id": "1587020720561721406",
+      "sent_at": "2026-12-28T08:13:45Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:127": {
       "status": "queued",
