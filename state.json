@@ -14111,7 +14111,7 @@
       "sent_at": "2026-12-29T11:06:49Z"
     },
     "Suddl3/hx-edit-unbound:pr:106": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:106",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14119,7 +14119,9 @@
         "title": "#106 Metronome tile: a preset's own beats and accent in the Workbench and Focus Mode",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/106",
         "at": "2026-12-29T04:59:41Z"
-      }
+      },
+      "message_id": "1587426677313638424",
+      "sent_at": "2026-12-29T11:06:53Z"
     }
   }
 }
