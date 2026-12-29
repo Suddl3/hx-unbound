@@ -13981,7 +13981,7 @@
       "sent_at": "2026-12-29T02:27:30Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:130": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:130",
         "repo": "Suddl3/hx-unbound-floor",
@@ -13989,7 +13989,9 @@
         "title": "#130 Metronome: FS11 by default, Start Click, and beats and accent per preset",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/130",
         "at": "2026-12-28T23:09:51Z"
-      }
+      },
+      "message_id": "1587295988027105304",
+      "sent_at": "2026-12-29T02:27:34Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:131": {
       "status": "queued",
