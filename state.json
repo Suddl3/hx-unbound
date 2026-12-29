@@ -14072,7 +14072,7 @@
       "sent_at": "2026-12-29T11:06:38Z"
     },
     "wisemandenny/hxtra:pr-opened:532": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:532",
         "repo": "wisemandenny/hxtra",
@@ -14080,7 +14080,9 @@
         "title": "#532 hx_devtest: pick the bright ring as the lit snapshot footswitch",
         "url": "https://github.com/wisemandenny/hxtra/pull/532",
         "at": "2026-12-29T03:17:58Z"
-      }
+      },
+      "message_id": "1587426631692193975",
+      "sent_at": "2026-12-29T11:06:42Z"
     },
     "wisemandenny/hxtra:pr-opened:533": {
       "status": "queued",
