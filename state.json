@@ -14098,7 +14098,7 @@
       "sent_at": "2026-12-29T11:06:45Z"
     },
     "wisemandenny/hxtra:pr-opened:534": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:534",
         "repo": "wisemandenny/hxtra",
@@ -14106,7 +14106,9 @@
         "title": "#534 hx_ctl: keep path B's split, join and preset[0][21] in step with its blocks",
         "url": "https://github.com/wisemandenny/hxtra/pull/534",
         "at": "2026-12-29T10:43:15Z"
-      }
+      },
+      "message_id": "1587426662100762736",
+      "sent_at": "2026-12-29T11:06:49Z"
     },
     "Suddl3/hx-edit-unbound:pr:106": {
       "status": "queued",
