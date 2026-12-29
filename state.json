@@ -14020,7 +14020,7 @@
       "sent_at": "2026-12-29T02:27:42Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:105": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:105",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14028,7 +14028,9 @@
         "title": "#105 Run only this editor's tests in the test check",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/105",
         "at": "2026-12-28T20:51:32Z"
-      }
+      },
+      "message_id": "1587296037016703149",
+      "sent_at": "2026-12-29T02:27:45Z"
     },
     "Suddl3/hx-edit-unbound:pr:105": {
       "status": "queued",
