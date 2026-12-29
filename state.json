@@ -13994,7 +13994,7 @@
       "sent_at": "2026-12-29T02:27:34Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:131": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:131",
         "repo": "Suddl3/hx-unbound-floor",
@@ -14002,7 +14002,9 @@
         "title": "#131 Sidechain blocks: 38 blocks that listen to another input (optional)",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/131",
         "at": "2026-12-28T23:12:56Z"
-      }
+      },
+      "message_id": "1587296004288290959",
+      "sent_at": "2026-12-29T02:27:38Z"
     },
     "wisemandenny/hxtra:pr:529": {
       "status": "queued",
