@@ -14085,7 +14085,7 @@
       "sent_at": "2026-12-29T11:06:42Z"
     },
     "wisemandenny/hxtra:pr-opened:533": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:533",
         "repo": "wisemandenny/hxtra",
@@ -14093,7 +14093,9 @@
         "title": "#533 hx_ctl: count the preset writes since the unit started, with a limit if you set one",
         "url": "https://github.com/wisemandenny/hxtra/pull/533",
         "at": "2026-12-29T10:28:34Z"
-      }
+      },
+      "message_id": "1587426646582108285",
+      "sent_at": "2026-12-29T11:06:45Z"
     },
     "wisemandenny/hxtra:pr-opened:534": {
       "status": "queued",
