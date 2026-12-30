@@ -15,6 +15,7 @@ Being on this list means you are happy to be asked. It does not oblige you to an
 | [Jester27](https://github.com/Jester27) | Helix LT | helix-lt-nam (first release) | test | macOS (Intel) | |
 | [cjhines7](https://github.com/cjhines7) | Helix LT | helix-lt-nam, four NAM blocks (2026-11-12) | both | Windows 10 and 11 | |
 | [ardanazeduardo-dotcom](https://github.com/ardanazeduardo-dotcom) | Helix LT | helix-lt-nam (NAM A2 Lite) | test | | Uses HX Edit Unbound with it |
+| [samuellloydshelby](https://github.com/samuellloydshelby) | Helix Rack | helix-rack-nam-lite | both | Windows 11 | Crash test dummy |
 | *example-handle* | *Helix LT* | *stock 3.80.0* | *test* | *Windows 11* | *Example row: replace it with your own* |
 
 Units we are looking for, with what exists for each today:
