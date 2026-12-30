@@ -21,18 +21,18 @@ The stock firmware accepts IDs up to 832. The IDs no stock model has:
 | 382 | Hold Sustain (HXtra `next`, HXtra bass) | – |
 | 383 | – | NAM A2 Full (HX Unbound Floor) |
 | 516 | stock | NAM Lite 16 (HX Unbound Floor, `NAM_LAYERS=1`) |
-| 517 | stock (output block) | **two uses:** NAM A2 Full's engine block (HX Unbound Floor); Phones block (HXtra bass) |
+| 517 | stock (output block) | NAM A2 Full's engine block (HX Unbound Floor) |
 | 518 | stock | MIDI block (HXtra bass) |
 | 555 | NAM A2 Lite, in place of the stock Xenomorph Fuzz Mono (HX Stomp NAM Lite, HXtra, HXtra bass) | stock; an experiment in HX Unbound Floor (`NAM_555`), never in a builder build |
 | 572 | – | NAM Lite 14 (HX Unbound Floor, `NAM_LAYERS=1`) |
-| 605 | – | – |
+| 605 | – | Phones block (HXtra bass) |
 | 768 | – | NAM Pedal (HX Unbound Floor, `NAM_PEDAL=1`) |
 
 ## What follows from it
 
 - NAM, Metronome, MIDI and Phones blocks have different IDs on the Stomp and the Floor. A preset that holds one doesn't carry it over to the other unit unless the editor translates the ID.
 - An HX Edit copy patched for one unit's build doesn't fit the other unit: on the Floor, the Stomp's Metronome ID is the output block.
-- A preset with a Phones block from HXtra bass on the Floor doesn't belong on a build with NAM A2 Full, and the other way round, because both use 517.
+- HXtra bass's development builds for the Floor had the Phones block on 517 until December 30, 2026. A preset with a Phones block from one of them doesn't belong on a build with NAM A2 Full.
 - Presets already store these IDs. A block that has been released keeps its ID.
 
 ## Sources
