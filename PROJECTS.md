@@ -6,6 +6,8 @@ These are known relevant projects, not a confirmed membership roster or an exhau
 
 Repositories in the three project tables below are automatically monitored in Discord's **#repo-updates**. Adding a row starts monitoring on the next hourly check, with no historical backlog. The foundational references farther down are not monitored.
 
+The preset IDs these projects use for the blocks they add are in [PRESET-IDS.md](PRESET-IDS.md).
+
 <!-- monitored-projects:start -->
 
 ## NAM firmware and device extensions
