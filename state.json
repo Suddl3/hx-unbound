@@ -14189,7 +14189,7 @@
       "sent_at": "2026-12-30T22:10:17Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:110": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:110",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14197,7 +14197,9 @@
         "title": "#110 Standalone editor: late amp names, odd presets in a backup, the project's icon",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/110",
         "at": "2026-12-30T22:01:32Z"
-      }
+      },
+      "message_id": "1587956036319449089",
+      "sent_at": "2026-12-30T22:10:21Z"
     },
     "Suddl3/hx-edit-unbound:pr:110": {
       "status": "queued",
