@@ -34,6 +34,7 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 | More than one split per path | savedadodo | ⬜ | ⬜ | ⬜ | |
 | Envelopes on parameters: a value moves over a set time when triggered, such as a timed pitch change on a pitch shifter | savedadodo | ⬜ | ⬜ | ⬜ | |
 | Per-block presets: quick stock settings for each block, like favorites, similar to Helix Stadium's Focus View | savedadodo | ⬜ | ⬜ | ⬜ | |
+| Change a NAM block's capture with snapshots, now that captures live in their own store instead of the IR slots | savedadodo | ⬜ | ⬜ | ⬜ | |
 
 ## HX Edit Unbound
 
@@ -46,6 +47,7 @@ The features the HX Unbound maintainers want for the Helix Floor firmware ([hx-u
 | Add stereo blocks from the Workbench | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | |
 | Drag NAM captures to reorder them | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | |
 | Switch the Floor's Look A on and off from HX Edit | savedadodo, Suddl3 | ⬜ | ⬜ | ⬜ | |
+| HX Edit's keyboard shortcuts carried over to HX Edit Unbound, and each one changeable | savedadodo | ⬜ | ⬜ | ⬜ | related: [editor#54](https://github.com/Suddl3/hx-edit-unbound/issues/54) |
 
 ## Builder and project
 
