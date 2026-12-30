@@ -14176,7 +14176,7 @@
       "sent_at": "2026-12-30T22:10:12Z"
     },
     "Suddl3/hx-edit-unbound:pr:109": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:109",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14184,7 +14184,9 @@
         "title": "#109 A standalone editor for the Helix Floor, which needs no HX Edit running",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/109",
         "at": "2026-12-30T22:01:17Z"
-      }
+      },
+      "message_id": "1587956017168252929",
+      "sent_at": "2026-12-30T22:10:17Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:110": {
       "status": "queued",
