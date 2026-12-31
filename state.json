@@ -14358,7 +14358,7 @@
       "sent_at": "2026-12-31T11:03:24Z"
     },
     "Suddl3/hx-unbound-floor:pr:129": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:129",
         "repo": "Suddl3/hx-unbound-floor",
@@ -14366,7 +14366,9 @@
         "title": "#129 NAM A2 Full: no more 0.5 s dropouts",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/129",
         "at": "2026-12-31T09:18:12Z"
-      }
+      },
+      "message_id": "1588150594680528989",
+      "sent_at": "2026-12-31T11:03:28Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:136": {
       "status": "queued",
