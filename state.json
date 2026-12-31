@@ -14280,7 +14280,7 @@
       "sent_at": "2026-12-31T02:46:56Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:112": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:112",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14288,7 +14288,9 @@
         "title": "#112 NAM Full: sent to where the Floor plays it, and the library says what is on the Floor",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/112",
         "at": "2026-12-31T01:49:03Z"
-      }
+      },
+      "message_id": "1588025653431898234",
+      "sent_at": "2026-12-31T02:46:59Z"
     },
     "Suddl3/hx-edit-unbound:pr:112": {
       "status": "queued",
