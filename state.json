@@ -14527,7 +14527,7 @@
       "sent_at": "2026-12-31T18:50:20Z"
     },
     "Suddl3/hx-edit-unbound:pr:118": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:118",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14535,7 +14535,9 @@
         "title": "#118 The chain no longer says \"No A2 Lite\" of a version that is there",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/118",
         "at": "2026-12-31T16:45:51Z"
-      }
+      },
+      "message_id": "1588268101563191543",
+      "sent_at": "2026-12-31T18:50:24Z"
     },
     "Suddl3/hx-edit-unbound:release:505608290": {
       "status": "queued",
