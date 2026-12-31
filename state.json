@@ -14488,7 +14488,7 @@
       "sent_at": "2026-12-31T18:50:09Z"
     },
     "Suddl3/hx-unbound-floor:pr:136": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:136",
         "repo": "Suddl3/hx-unbound-floor",
@@ -14496,7 +14496,9 @@
         "title": "#136 New pictures show without a restart, and linking one takes 6 s instead of 27",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/136",
         "at": "2026-12-31T18:20:53Z"
-      }
+      },
+      "message_id": "1588268057380257914",
+      "sent_at": "2026-12-31T18:50:13Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:117": {
       "status": "queued",
