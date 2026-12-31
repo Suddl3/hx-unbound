@@ -14228,7 +14228,7 @@
       "sent_at": "2026-12-30T22:10:29Z"
     },
     "wisemandenny/hxtra:pr-opened:537": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:537",
         "repo": "wisemandenny/hxtra",
@@ -14236,7 +14236,9 @@
         "title": "#537 README: one bullet a feature, HX Stomp/XL wording, no tour GIF",
         "url": "https://github.com/wisemandenny/hxtra/pull/537",
         "at": "2026-12-30T23:47:30Z"
-      }
+      },
+      "message_id": "1588025598587047968",
+      "sent_at": "2026-12-31T02:46:46Z"
     },
     "wisemandenny/hxtra:pr:537": {
       "status": "queued",
