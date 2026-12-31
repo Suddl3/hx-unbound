@@ -14280,7 +14280,7 @@
       "sent_at": "2026-12-31T02:46:56Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:112": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:112",
         "repo": "Suddl3/hx-edit-unbound",
