@@ -16,6 +16,7 @@ Being on this list means you are happy to be asked. It does not oblige you to an
 | [cjhines7](https://github.com/cjhines7) | Helix LT | helix-lt-nam, four NAM blocks (2026-11-12) | both | Windows 10 and 11 | |
 | [ardanazeduardo-dotcom](https://github.com/ardanazeduardo-dotcom) | Helix LT | helix-lt-nam (NAM A2 Lite) | test | | Uses HX Edit Unbound with it |
 | [samuellloydshelby](https://github.com/samuellloydshelby) | Helix Rack | helix-rack-nam-lite | both | Windows 11 | Crash test dummy |
+| [reboard](https://github.com/reboard) | Helix Rack | stock 3.80 | both | Windows 11 | |
 | *example-handle* | *Helix LT* | *stock 3.80.0* | *test* | *Windows 11* | *Example row: replace it with your own* |
 
 Units we are looking for, with what exists for each today:
@@ -24,7 +25,7 @@ Units we are looking for, with what exists for each today:
 |---|---|---|
 | Helix Floor | [HX Unbound Floor](https://github.com/Suddl3/hx-unbound-floor), [helix-floor-nam-lite](https://github.com/savedadodo/helix-floor-nam-lite/tree/helix-floor) | 2 |
 | Helix LT | [helix-lt-nam](https://github.com/andreidevs/helix-lt-nam) | 3 |
-| Helix Rack | [helix-rack-nam-lite](https://github.com/Nekoshin00/helix-rack-nam-lite) | 0 |
+| Helix Rack | [helix-rack-nam-lite](https://github.com/Nekoshin00/helix-rack-nam-lite) | 2 |
 | HX Stomp | [hx-stomp-nam-lite](https://github.com/nocaseguy/hx-stomp-nam-lite), [HXtra](https://github.com/wisemandenny/hxtra) | 0 |
 | HX Stomp XL | [hx-stomp-nam-lite](https://github.com/nocaseguy/hx-stomp-nam-lite) | 0 |
 | HX Effects | [hx-stomp-nam-lite](https://github.com/nocaseguy/hx-stomp-nam-lite), [hx-effects-nam-lite](https://github.com/scottlynn73/hx-effects-nam-lite) | 0 |
