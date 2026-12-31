@@ -14592,7 +14592,7 @@
       "sent_at": "2026-12-31T18:50:38Z"
     },
     "Suddl3/hx-edit-unbound:pr:117": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:117",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14600,7 +14600,9 @@
         "title": "#117 A map of the standalone editor, and rules for whoever changes it",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/117",
         "at": "2026-12-31T18:39:51Z"
-      }
+      },
+      "message_id": "1588268174372110397",
+      "sent_at": "2026-12-31T18:50:41Z"
     }
   }
 }
