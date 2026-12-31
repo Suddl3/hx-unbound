@@ -14319,7 +14319,7 @@
       "sent_at": "2026-12-31T02:47:06Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:135": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:135",
         "repo": "Suddl3/hx-unbound-floor",
@@ -14327,7 +14327,9 @@
         "title": "#135 Tests: bring test_lite_build and test_store_contract up to date",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/135",
         "at": "2026-12-31T02:52:02Z"
-      }
+      },
+      "message_id": "1588150548085866548",
+      "sent_at": "2026-12-31T11:03:17Z"
     },
     "Suddl3/hx-unbound-floor:pr:135": {
       "status": "queued",
