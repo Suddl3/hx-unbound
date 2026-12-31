@@ -14579,7 +14579,7 @@
       "sent_at": "2026-12-31T18:50:34Z"
     },
     "Suddl3/hx-edit-unbound:pr:116": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:116",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14587,7 +14587,9 @@
         "title": "#116 The standalone editor starts sooner, and a second capture's picture follows quicker",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/116",
         "at": "2026-12-31T18:39:41Z"
-      }
+      },
+      "message_id": "1588268160073605136",
+      "sent_at": "2026-12-31T18:50:38Z"
     },
     "Suddl3/hx-edit-unbound:pr:117": {
       "status": "queued",
