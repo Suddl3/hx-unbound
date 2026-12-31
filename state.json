@@ -14423,7 +14423,7 @@
       "sent_at": "2026-12-31T11:03:40Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:115": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:115",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14431,7 +14431,9 @@
         "title": "#115 Standalone editor 0.1.2: version and send-time wording",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/115",
         "at": "2026-12-31T06:10:13Z"
-      }
+      },
+      "message_id": "1588150659855679652",
+      "sent_at": "2026-12-31T11:03:43Z"
     },
     "Suddl3/hx-edit-unbound:pr:115": {
       "status": "queued",
