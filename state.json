@@ -14566,7 +14566,7 @@
       "sent_at": "2026-12-31T18:50:31Z"
     },
     "Suddl3/hx-edit-unbound:pr:119": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:119",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14574,7 +14574,9 @@
         "title": "#119 Electron Rewrite for testing",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/119",
         "at": "2026-12-31T17:56:50Z"
-      }
+      },
+      "message_id": "1588268144890347675",
+      "sent_at": "2026-12-31T18:50:34Z"
     },
     "Suddl3/hx-edit-unbound:pr:116": {
       "status": "queued",
