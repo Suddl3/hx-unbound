@@ -14410,7 +14410,7 @@
       "sent_at": "2026-12-31T11:03:37Z"
     },
     "Suddl3/hx-edit-unbound:pr:114": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:114",
         "repo": "Suddl3/hx-edit-unbound",
@@ -14418,7 +14418,9 @@
         "title": "#114 Merge main into electron, and four small faults around a capture's versions",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/114",
         "at": "2026-12-31T06:10:02Z"
-      }
+      },
+      "message_id": "1588150647386013727",
+      "sent_at": "2026-12-31T11:03:40Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:115": {
       "status": "queued",
