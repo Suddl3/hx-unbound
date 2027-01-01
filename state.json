@@ -14956,7 +14956,7 @@
       "sent_at": "2027-01-01T00:44:09Z"
     },
     "wisemandenny/hxtra:pr-opened:544": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:544",
         "repo": "wisemandenny/hxtra",
@@ -14964,7 +14964,9 @@
         "title": "#544 More Snapshots: an editor rename stays on the snapshot it was sent for",
         "url": "https://github.com/wisemandenny/hxtra/pull/544",
         "at": "2026-12-31T22:37:17Z"
-      }
+      },
+      "message_id": "1588357146418876441",
+      "sent_at": "2027-01-01T00:44:14Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:121": {
       "status": "queued",
