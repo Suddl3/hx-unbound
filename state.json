@@ -15125,7 +15125,7 @@
       "sent_at": "2027-01-01T08:26:51Z"
     },
     "Suddl3/hx-edit-unbound:pr:125": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:125",
         "repo": "Suddl3/hx-edit-unbound",
@@ -15133,7 +15133,9 @@
         "title": "#125 A new NAM label waits for the Floor's list instead of asking for a restart",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/125",
         "at": "2027-01-01T01:40:57Z"
-      }
+      },
+      "message_id": "1588473584517521453",
+      "sent_at": "2027-01-01T08:26:55Z"
     },
     "Suddl3/hx-edit-unbound:pr:121": {
       "status": "queued",
