@@ -15151,7 +15151,7 @@
       "sent_at": "2027-01-01T08:26:59Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:126": {
-      "status": "queued",
+      "status": "sending",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:126",
         "repo": "Suddl3/hx-edit-unbound",
