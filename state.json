@@ -15151,7 +15151,7 @@
       "sent_at": "2027-01-01T08:26:59Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:126": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:126",
         "repo": "Suddl3/hx-edit-unbound",
@@ -15159,7 +15159,9 @@
         "title": "#126 Standalone editor: version 0.1.3",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/126",
         "at": "2027-01-01T05:31:16Z"
-      }
+      },
+      "message_id": "1588473619745349694",
+      "sent_at": "2027-01-01T08:27:03Z"
     },
     "Suddl3/hx-edit-unbound:pr:126": {
       "status": "queued",
