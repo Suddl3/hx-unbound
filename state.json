@@ -15242,7 +15242,7 @@
       "sent_at": "2027-01-01T17:29:44Z"
     },
     "scottlynn73/hx-effects-nam-lite:pr:9": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "scottlynn73/hx-effects-nam-lite:pr:9",
         "repo": "scottlynn73/hx-effects-nam-lite",
@@ -15250,7 +15250,9 @@
         "title": "#9 Preset builder: add custom footswitch labels and LED colours",
         "url": "https://github.com/scottlynn73/hx-effects-nam-lite/pull/9",
         "at": "2027-01-01T18:58:09Z"
-      }
+      },
+      "message_id": "1588704410224037961",
+      "sent_at": "2027-01-01T23:44:08Z"
     },
     "scottlynn73/hx-effects-nam-lite:release:506839630": {
       "status": "queued",
