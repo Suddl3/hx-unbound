@@ -15294,7 +15294,7 @@
       "sent_at": "2027-01-01T23:44:20Z"
     },
     "scottlynn73/hx-effects-nam-lite:pr-opened:12": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "scottlynn73/hx-effects-nam-lite:pr-opened:12",
         "repo": "scottlynn73/hx-effects-nam-lite",
@@ -15302,7 +15302,9 @@
         "title": "#12 USB playback: computer into the main out, channels 3-4 reamp, stream restarts per interface",
         "url": "https://github.com/scottlynn73/hx-effects-nam-lite/pull/12",
         "at": "2027-01-01T22:07:48Z"
-      }
+      },
+      "message_id": "1588704479878971413",
+      "sent_at": "2027-01-01T23:44:24Z"
     }
   }
 }
