@@ -14839,7 +14839,7 @@
       "sent_at": "2027-01-01T00:43:38Z"
     },
     "wisemandenny/hxtra:pr:505": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:505",
         "repo": "wisemandenny/hxtra",
@@ -14847,7 +14847,9 @@
         "title": "#505 More Blocks: take a whole-preset write that carries the second row",
         "url": "https://github.com/wisemandenny/hxtra/pull/505",
         "at": "2026-12-31T19:59:49Z"
-      }
+      },
+      "message_id": "1588357009617584441",
+      "sent_at": "2027-01-01T00:43:41Z"
     },
     "wisemandenny/hxtra:pr:507": {
       "status": "queued",
