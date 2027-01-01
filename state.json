@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2026-12-31T18:49:50Z",
+      "checked_at": "2027-01-01T00:42:20Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -14603,6 +14603,391 @@
       },
       "message_id": "1588268174372110397",
       "sent_at": "2026-12-31T18:50:41Z"
+    },
+    "Suddl3/hx-unbound-floor:pr:123": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:123",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#123 IR / NAM slot filter: new blocks keep knob 1's exact default",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/123",
+        "at": "2026-12-31T21:11:18Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:138": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:138",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#138 The NAM list takes new kinds without a restart",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/138",
+        "at": "2026-12-31T21:32:00Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:124": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:124",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#124 Stock stereo 3-Band Comp: Lo X Freq reaches the left side too",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/124",
+        "at": "2026-12-31T21:56:14Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:125": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:125",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#125 Stock stereo Horizon Drive: Gate Range reaches the left side too",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/125",
+        "at": "2026-12-31T21:56:32Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:138": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:138",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#138 The NAM list takes new kinds without a restart",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/138",
+        "at": "2026-12-31T22:10:38Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:538": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:538",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#538 README and setup page: the HX Stomp XL build has fewer features, and which",
+        "url": "https://github.com/wisemandenny/hxtra/pull/538",
+        "at": "2026-12-31T19:03:54Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:532": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:532",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#532 hx_devtest: pick the bright ring as the lit snapshot footswitch",
+        "url": "https://github.com/wisemandenny/hxtra/pull/532",
+        "at": "2026-12-31T19:05:01Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:539": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:539",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#539 CI mirror of #501",
+        "url": "https://github.com/wisemandenny/hxtra/pull/539",
+        "at": "2026-12-31T19:07:13Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:531": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:531",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#531 Hang Guard: a message to the DSP goes out whole",
+        "url": "https://github.com/wisemandenny/hxtra/pull/531",
+        "at": "2026-12-31T19:09:02Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:533": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:533",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#533 hx_ctl: count the preset writes since the unit started, with a limit if you set one",
+        "url": "https://github.com/wisemandenny/hxtra/pull/533",
+        "at": "2026-12-31T19:12:19Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:538": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:538",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#538 README and setup page: the HX Stomp XL build has fewer features, and which",
+        "url": "https://github.com/wisemandenny/hxtra/pull/538",
+        "at": "2026-12-31T19:12:22Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:501": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:501",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#501 NAM: a shorter near-layer setup, no stored zeros, and the DM words for 1 and 2 slots",
+        "url": "https://github.com/wisemandenny/hxtra/pull/501",
+        "at": "2026-12-31T19:30:28Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:539": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:539",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#539 CI mirror of #501",
+        "url": "https://github.com/wisemandenny/hxtra/pull/539",
+        "at": "2026-12-31T19:30:29Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:540": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:540",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#540 v2.0 batch: #507 #494 #495 #505 #500 #499 #530 (#531)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/540",
+        "at": "2026-12-31T19:41:14Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:540": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:540",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#540 v2.0 batch: #507 #494 #495 #505 #500 #499 #530 (#531)",
+        "url": "https://github.com/wisemandenny/hxtra/pull/540",
+        "at": "2026-12-31T19:59:47Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:494": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:494",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#494 Edit Keep on the HX Stomp XL: the added knobs keep their values when HX Edit rewrites the preset",
+        "url": "https://github.com/wisemandenny/hxtra/pull/494",
+        "at": "2026-12-31T19:59:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:495": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:495",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#495 Overload Guard XL: the guard and its notice on the HX Stomp XL, one source for both units",
+        "url": "https://github.com/wisemandenny/hxtra/pull/495",
+        "at": "2026-12-31T19:59:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:500": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:500",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#500 Editor extras: set HXtra's settings over USB (0x19), and command 0x36 says a build takes them",
+        "url": "https://github.com/wisemandenny/hxtra/pull/500",
+        "at": "2026-12-31T19:59:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:505": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:505",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#505 More Blocks: take a whole-preset write that carries the second row",
+        "url": "https://github.com/wisemandenny/hxtra/pull/505",
+        "at": "2026-12-31T19:59:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:507": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:507",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#507 FX Loop gate: with a full table, a new reader takes the entry idle longest, not entry 0",
+        "url": "https://github.com/wisemandenny/hxtra/pull/507",
+        "at": "2026-12-31T19:59:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:524": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:524",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#524 CI mirror of #507",
+        "url": "https://github.com/wisemandenny/hxtra/pull/524",
+        "at": "2026-12-31T19:59:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:530": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:530",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#530 Hang Guard: no notify message free no longer restarts the HX Stomp",
+        "url": "https://github.com/wisemandenny/hxtra/pull/530",
+        "at": "2026-12-31T19:59:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:541": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:541",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Draft pull request opened",
+        "title": "#541 CI mirror of #499",
+        "url": "https://github.com/wisemandenny/hxtra/pull/541",
+        "at": "2026-12-31T20:04:53Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:499": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:499",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#499 More Snapshots: the editor command reads and sets the six snapshots' colours",
+        "url": "https://github.com/wisemandenny/hxtra/pull/499",
+        "at": "2026-12-31T20:14:49Z"
+      }
+    },
+    "wisemandenny/hxtra:pr:541": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr:541",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Merged pull request",
+        "title": "#541 CI mirror of #499",
+        "url": "https://github.com/wisemandenny/hxtra/pull/541",
+        "at": "2026-12-31T20:14:51Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:542": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:542",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#542 FX Loop gate: a Decay of 0 no longer mutes the block until a restart",
+        "url": "https://github.com/wisemandenny/hxtra/pull/542",
+        "at": "2026-12-31T20:51:39Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:543": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:543",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#543 I/O meters: one NaN or infinity no longer leaves the loudness number stuck",
+        "url": "https://github.com/wisemandenny/hxtra/pull/543",
+        "at": "2026-12-31T22:00:51Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:544": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:544",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#544 More Snapshots: an editor rename stays on the snapshot it was sent for",
+        "url": "https://github.com/wisemandenny/hxtra/pull/544",
+        "at": "2026-12-31T22:37:17Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:121": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:121",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#121 Three faults found on a real Floor: a preset's former name, a lost undo, two models the Floor refuses",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/121",
+        "at": "2026-12-31T19:45:36Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:122": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:122",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#122 Show the Amp+Cab tab on the Floor: send each capture's kind",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/122",
+        "at": "2026-12-31T19:53:38Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:122": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:122",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#122 Show the Amp+Cab tab on the Floor: send each capture's kind",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/122",
+        "at": "2026-12-31T20:23:38Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:123": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:123",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#123 Say when the Floor has to restart after the live look",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/123",
+        "at": "2026-12-31T20:54:11Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:123": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:123",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#123 Say when the Floor has to restart after the live look",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/123",
+        "at": "2026-12-31T21:12:02Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:124": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:124",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#124 New NAM labels show on the Floor without a restart",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/124",
+        "at": "2026-12-31T22:16:52Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:124": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:124",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#124 New NAM labels show on the Floor without a restart",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/124",
+        "at": "2026-12-31T23:03:05Z"
+      }
     }
   }
 }
