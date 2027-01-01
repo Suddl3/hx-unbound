@@ -14943,7 +14943,7 @@
       "sent_at": "2027-01-01T00:44:06Z"
     },
     "wisemandenny/hxtra:pr-opened:543": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:543",
         "repo": "wisemandenny/hxtra",
@@ -14951,7 +14951,9 @@
         "title": "#543 I/O meters: one NaN or infinity no longer leaves the loudness number stuck",
         "url": "https://github.com/wisemandenny/hxtra/pull/543",
         "at": "2026-12-31T22:00:51Z"
-      }
+      },
+      "message_id": "1588357129272823839",
+      "sent_at": "2027-01-01T00:44:09Z"
     },
     "wisemandenny/hxtra:pr-opened:544": {
       "status": "queued",
