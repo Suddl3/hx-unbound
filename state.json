@@ -14657,7 +14657,7 @@
       "sent_at": "2027-01-01T00:42:48Z"
     },
     "Suddl3/hx-unbound-floor:pr:138": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:138",
         "repo": "Suddl3/hx-unbound-floor",
@@ -14665,7 +14665,9 @@
         "title": "#138 The NAM list takes new kinds without a restart",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/138",
         "at": "2026-12-31T22:10:38Z"
-      }
+      },
+      "message_id": "1588356801181651046",
+      "sent_at": "2027-01-01T00:42:51Z"
     },
     "wisemandenny/hxtra:pr-opened:538": {
       "status": "queued",
