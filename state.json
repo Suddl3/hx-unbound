@@ -15021,7 +15021,7 @@
       "sent_at": "2027-01-01T00:44:28Z"
     },
     "Suddl3/hx-edit-unbound:pr:123": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:123",
         "repo": "Suddl3/hx-edit-unbound",
@@ -15029,7 +15029,9 @@
         "title": "#123 Say when the Floor has to restart after the live look",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/123",
         "at": "2026-12-31T21:12:02Z"
-      }
+      },
+      "message_id": "1588357223967359067",
+      "sent_at": "2027-01-01T00:44:32Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:124": {
       "status": "queued",
