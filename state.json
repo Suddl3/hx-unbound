@@ -14605,7 +14605,7 @@
       "sent_at": "2026-12-31T18:50:41Z"
     },
     "Suddl3/hx-unbound-floor:pr:123": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr:123",
         "repo": "Suddl3/hx-unbound-floor",
@@ -14613,7 +14613,9 @@
         "title": "#123 IR / NAM slot filter: new blocks keep knob 1's exact default",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/123",
         "at": "2026-12-31T21:11:18Z"
-      }
+      },
+      "message_id": "1588356740028833955",
+      "sent_at": "2027-01-01T00:42:37Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:138": {
       "status": "queued",
