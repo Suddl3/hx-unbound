@@ -3,22 +3,22 @@
   "repos": {
     "nocaseguy/hx-stomp-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "savedadodo/helix-floor-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "andreidevs/helix-lt-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "scottlynn73/hx-effects-nam-lite": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "wisemandenny/hx-stomp-customOS": {
@@ -28,47 +28,47 @@
     },
     "andreidevs/hx-edit-nam": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-editor": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "crmne/tonepush": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "allansomensi/openhx": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "mpeskett88/ToneRelay": {
       "since": "2026-11-10T23:01:22Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-11T03:27:37Z"
     },
     "Suddl3/hx-unbound-floor": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "wisemandenny/hxtra": {
       "since": "2026-11-12T09:53:23Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-12T09:53:23Z"
     },
     "Suddl3/hx-edit-unbound": {
       "since": "2026-11-17T04:31:07Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-11-17T04:31:07Z"
     },
     "Nekoshin00/helix-rack-nam-lite": {
       "since": "2026-12-09T00:45:32Z",
-      "checked_at": "2027-01-01T00:42:20Z",
+      "checked_at": "2027-01-01T08:26:08Z",
       "opened_since": "2026-12-09T00:45:32Z"
     }
   },
@@ -15058,6 +15058,116 @@
       },
       "message_id": "1588357251750428775",
       "sent_at": "2027-01-01T00:44:39Z"
+    },
+    "Suddl3/hx-unbound-floor:pr-opened:139": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr-opened:139",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Pull request opened",
+        "title": "#139 The NAM list is asked again while it is in use",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/139",
+        "at": "2027-01-01T00:46:14Z"
+      }
+    },
+    "Suddl3/hx-unbound-floor:pr:139": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-unbound-floor:pr:139",
+        "repo": "Suddl3/hx-unbound-floor",
+        "kind": "Merged pull request",
+        "title": "#139 The NAM list is asked again while it is in use",
+        "url": "https://github.com/Suddl3/hx-unbound-floor/pull/139",
+        "at": "2027-01-01T01:28:04Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:545": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:545",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#545 Hang Guard XL: a message to the DSP goes out whole on the HX Stomp XL",
+        "url": "https://github.com/wisemandenny/hxtra/pull/545",
+        "at": "2027-01-01T01:03:21Z"
+      }
+    },
+    "wisemandenny/hxtra:pr-opened:546": {
+      "status": "queued",
+      "event": {
+        "key": "wisemandenny/hxtra:pr-opened:546",
+        "repo": "wisemandenny/hxtra",
+        "kind": "Pull request opened",
+        "title": "#546 Docs: which presets open empty on stock firmware, checked on the unit",
+        "url": "https://github.com/wisemandenny/hxtra/pull/546",
+        "at": "2027-01-01T02:45:57Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:125": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:125",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#125 A new NAM label waits for the Floor's list instead of asking for a restart",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/125",
+        "at": "2027-01-01T01:32:55Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:125": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:125",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#125 A new NAM label waits for the Floor's list instead of asking for a restart",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/125",
+        "at": "2027-01-01T01:40:57Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:121": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:121",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#121 Three faults found on a real Floor: a preset's former name, a lost undo, two models the Floor refuses",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/121",
+        "at": "2027-01-01T03:45:25Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr-opened:126": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr-opened:126",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Pull request opened",
+        "title": "#126 Standalone editor: version 0.1.3",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/126",
+        "at": "2027-01-01T05:31:16Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:pr:126": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:pr:126",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Merged pull request",
+        "title": "#126 Standalone editor: version 0.1.3",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/pull/126",
+        "at": "2027-01-01T06:23:02Z"
+      }
+    },
+    "Suddl3/hx-edit-unbound:release:506193877": {
+      "status": "queued",
+      "event": {
+        "key": "Suddl3/hx-edit-unbound:release:506193877",
+        "repo": "Suddl3/hx-edit-unbound",
+        "kind": "Prerelease",
+        "title": "HX Unbound 0.1.3 for Windows, Mac and Linux (test version)",
+        "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/standalone-v0.1.3",
+        "at": "2027-01-01T06:24:33Z"
+      }
     }
   }
 }
