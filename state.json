@@ -15047,7 +15047,7 @@
       "sent_at": "2027-01-01T00:44:35Z"
     },
     "Suddl3/hx-edit-unbound:pr:124": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:124",
         "repo": "Suddl3/hx-edit-unbound",
@@ -15055,7 +15055,9 @@
         "title": "#124 New NAM labels show on the Floor without a restart",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/124",
         "at": "2026-12-31T23:03:05Z"
-      }
+      },
+      "message_id": "1588357251750428775",
+      "sent_at": "2027-01-01T00:44:39Z"
     }
   }
 }
