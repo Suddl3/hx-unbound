@@ -14930,7 +14930,7 @@
       "sent_at": "2027-01-01T00:44:03Z"
     },
     "wisemandenny/hxtra:pr-opened:542": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:542",
         "repo": "wisemandenny/hxtra",
@@ -14938,7 +14938,9 @@
         "title": "#542 FX Loop gate: a Decay of 0 no longer mutes the block until a restart",
         "url": "https://github.com/wisemandenny/hxtra/pull/542",
         "at": "2026-12-31T20:51:39Z"
-      }
+      },
+      "message_id": "1588357115628748954",
+      "sent_at": "2027-01-01T00:44:06Z"
     },
     "wisemandenny/hxtra:pr-opened:543": {
       "status": "queued",
