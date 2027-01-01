@@ -15177,7 +15177,7 @@
       "sent_at": "2027-01-01T08:27:07Z"
     },
     "Suddl3/hx-edit-unbound:release:506193877": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:release:506193877",
         "repo": "Suddl3/hx-edit-unbound",
@@ -15185,7 +15185,9 @@
         "title": "HX Unbound 0.1.3 for Windows, Mac and Linux (test version)",
         "url": "https://github.com/Suddl3/hx-edit-unbound/releases/tag/standalone-v0.1.3",
         "at": "2027-01-01T06:24:33Z"
-      }
+      },
+      "message_id": "1588473653941506202",
+      "sent_at": "2027-01-01T08:27:11Z"
     }
   }
 }
