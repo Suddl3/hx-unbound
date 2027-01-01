@@ -15086,7 +15086,7 @@
       "sent_at": "2027-01-01T08:26:38Z"
     },
     "wisemandenny/hxtra:pr-opened:545": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:545",
         "repo": "wisemandenny/hxtra",
@@ -15094,7 +15094,9 @@
         "title": "#545 Hang Guard XL: a message to the DSP goes out whole on the HX Stomp XL",
         "url": "https://github.com/wisemandenny/hxtra/pull/545",
         "at": "2027-01-01T01:03:21Z"
-      }
+      },
+      "message_id": "1588473533976158299",
+      "sent_at": "2027-01-01T08:26:42Z"
     },
     "wisemandenny/hxtra:pr-opened:546": {
       "status": "queued",
