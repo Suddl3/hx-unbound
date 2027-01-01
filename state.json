@@ -15099,7 +15099,7 @@
       "sent_at": "2027-01-01T08:26:42Z"
     },
     "wisemandenny/hxtra:pr-opened:546": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:546",
         "repo": "wisemandenny/hxtra",
@@ -15107,7 +15107,9 @@
         "title": "#546 Docs: which presets open empty on stock firmware, checked on the unit",
         "url": "https://github.com/wisemandenny/hxtra/pull/546",
         "at": "2027-01-01T02:45:57Z"
-      }
+      },
+      "message_id": "1588473550111645799",
+      "sent_at": "2027-01-01T08:26:46Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:125": {
       "status": "queued",
