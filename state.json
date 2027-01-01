@@ -15138,7 +15138,7 @@
       "sent_at": "2027-01-01T08:26:55Z"
     },
     "Suddl3/hx-edit-unbound:pr:121": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr:121",
         "repo": "Suddl3/hx-edit-unbound",
@@ -15146,7 +15146,9 @@
         "title": "#121 Three faults found on a real Floor: a preset's former name, a lost undo, two models the Floor refuses",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/121",
         "at": "2027-01-01T03:45:25Z"
-      }
+      },
+      "message_id": "1588473602460754083",
+      "sent_at": "2027-01-01T08:26:59Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:126": {
       "status": "queued",
