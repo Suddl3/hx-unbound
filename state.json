@@ -14800,7 +14800,7 @@
       "sent_at": "2027-01-01T00:43:27Z"
     },
     "wisemandenny/hxtra:pr:494": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:494",
         "repo": "wisemandenny/hxtra",
@@ -14808,7 +14808,9 @@
         "title": "#494 Edit Keep on the HX Stomp XL: the added knobs keep their values when HX Edit rewrites the preset",
         "url": "https://github.com/wisemandenny/hxtra/pull/494",
         "at": "2026-12-31T19:59:49Z"
-      }
+      },
+      "message_id": "1588356965925527665",
+      "sent_at": "2027-01-01T00:43:31Z"
     },
     "wisemandenny/hxtra:pr:495": {
       "status": "queued",
