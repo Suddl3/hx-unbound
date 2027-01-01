@@ -15216,7 +15216,7 @@
       "sent_at": "2027-01-01T17:29:36Z"
     },
     "wisemandenny/hxtra:pr-opened:547": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:547",
         "repo": "wisemandenny/hxtra",
@@ -15224,7 +15224,9 @@
         "title": "#547 Feature tour: a Presets item for the GR meter, as the other added-knob features have",
         "url": "https://github.com/wisemandenny/hxtra/pull/547",
         "at": "2027-01-01T11:55:14Z"
-      }
+      },
+      "message_id": "1588610172572532860",
+      "sent_at": "2027-01-01T17:29:40Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:127": {
       "status": "queued",
