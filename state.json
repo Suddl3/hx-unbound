@@ -14670,7 +14670,7 @@
       "sent_at": "2027-01-01T00:42:51Z"
     },
     "wisemandenny/hxtra:pr-opened:538": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:538",
         "repo": "wisemandenny/hxtra",
@@ -14678,7 +14678,9 @@
         "title": "#538 README and setup page: the HX Stomp XL build has fewer features, and which",
         "url": "https://github.com/wisemandenny/hxtra/pull/538",
         "at": "2026-12-31T19:03:54Z"
-      }
+      },
+      "message_id": "1588356819678666753",
+      "sent_at": "2027-01-01T00:42:56Z"
     },
     "wisemandenny/hxtra:pr:532": {
       "status": "queued",
