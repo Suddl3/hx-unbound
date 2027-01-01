@@ -14826,7 +14826,7 @@
       "sent_at": "2027-01-01T00:43:34Z"
     },
     "wisemandenny/hxtra:pr:500": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr:500",
         "repo": "wisemandenny/hxtra",
@@ -14834,7 +14834,9 @@
         "title": "#500 Editor extras: set HXtra's settings over USB (0x19), and command 0x36 says a build takes them",
         "url": "https://github.com/wisemandenny/hxtra/pull/500",
         "at": "2026-12-31T19:59:49Z"
-      }
+      },
+      "message_id": "1588356995688304685",
+      "sent_at": "2027-01-01T00:43:38Z"
     },
     "wisemandenny/hxtra:pr:505": {
       "status": "queued",
