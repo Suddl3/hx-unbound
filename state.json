@@ -15320,7 +15320,7 @@
       "sent_at": "2027-01-02T06:29:23Z"
     },
     "wisemandenny/hxtra:pr-opened:549": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:549",
         "repo": "wisemandenny/hxtra",
@@ -15328,7 +15328,9 @@
         "title": "#549 Take the DSP model's lock before stock runs a pending on/off toggle",
         "url": "https://github.com/wisemandenny/hxtra/pull/549",
         "at": "2027-01-02T05:21:18Z"
-      }
+      },
+      "message_id": "1588806412354461719",
+      "sent_at": "2027-01-02T06:29:27Z"
     },
     "wisemandenny/hxtra:pr-opened:550": {
       "status": "queued",
