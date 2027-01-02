@@ -15333,7 +15333,7 @@
       "sent_at": "2027-01-02T06:29:27Z"
     },
     "wisemandenny/hxtra:pr-opened:550": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "wisemandenny/hxtra:pr-opened:550",
         "repo": "wisemandenny/hxtra",
@@ -15341,7 +15341,9 @@
         "title": "#550 feat: add standalone hum filter for stomp and xl",
         "url": "https://github.com/wisemandenny/hxtra/pull/550",
         "at": "2027-01-02T05:58:28Z"
-      }
+      },
+      "message_id": "1588806428750127275",
+      "sent_at": "2027-01-02T06:29:31Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:129": {
       "status": "queued",
