@@ -15346,7 +15346,7 @@
       "sent_at": "2027-01-02T06:29:31Z"
     },
     "Suddl3/hx-edit-unbound:pr-opened:129": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-edit-unbound:pr-opened:129",
         "repo": "Suddl3/hx-edit-unbound",
@@ -15354,7 +15354,9 @@
         "title": "#129 NAM blocks: back from a Full, assignments kept at a version change, and Auto",
         "url": "https://github.com/Suddl3/hx-edit-unbound/pull/129",
         "at": "2027-01-02T06:22:54Z"
-      }
+      },
+      "message_id": "1588806444159865023",
+      "sent_at": "2027-01-02T06:29:35Z"
     }
   }
 }
