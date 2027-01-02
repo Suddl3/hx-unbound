@@ -15307,7 +15307,7 @@
       "sent_at": "2027-01-01T23:44:24Z"
     },
     "Suddl3/hx-unbound-floor:pr-opened:142": {
-      "status": "sending",
+      "status": "sent",
       "event": {
         "key": "Suddl3/hx-unbound-floor:pr-opened:142",
         "repo": "Suddl3/hx-unbound-floor",
@@ -15315,7 +15315,9 @@
         "title": "#142 NAM: Full captures by name, Full and Pedal on the Version knob, Auto, and a double press for Version",
         "url": "https://github.com/Suddl3/hx-unbound-floor/pull/142",
         "at": "2027-01-02T06:22:56Z"
-      }
+      },
+      "message_id": "1588806391412297749",
+      "sent_at": "2027-01-02T06:29:23Z"
     },
     "wisemandenny/hxtra:pr-opened:549": {
       "status": "queued",
